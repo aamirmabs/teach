@@ -5,7 +5,14 @@
 /* Google Fonts */
 @import url("https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Lexend+Deca:wght@500&display=swap");
 
-/* UGM Brand Color Palette */
+/* UGM Brand Color Palette
+   ------------------------------------------------------------------------
+   THEME TOKENS - the only block a different domain theme should change.
+   A new theme (AI, finance, ...) is this file with a new @theme name and new
+   values here; every layout, section and component rule below is shared.
+   Aspect ratios: only the default 16:9 is handled today. 9:16, 16:10 and 1:1
+   are planned for social video - do not add layout rules that assume 16:9.
+   ------------------------------------------------------------------------ */
 :root {
   --ox-blue: #1d263b;
   --electric-blue: #00dcf9;
@@ -170,7 +177,7 @@ code {
 
 pre {
   background-color: var(--white);
-  color: #e8f8ff;
+  color: var(--grey-dark);
   padding: 0.8em 1em;
   border-radius: 6px;
   box-shadow: 2px;
@@ -607,7 +614,7 @@ footer {
   background-color: var(--cambridge);
   color: var(--white);
 }
-bg-naples {
+.bg-naples {
   background-color: var(--naples);
   color: var(--ox-blue);
 }
@@ -857,7 +864,7 @@ section.ugm-invert code {
 
 section.ugm-invert pre {
   background-color: #cee9ff;
-  color: #e5f4ff;
+  color: #003662;
   border-left-color: var(--electric-blue);
   transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);

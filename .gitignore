@@ -183,15 +183,11 @@ coverage/
 .nyc_output/
 .jest/
 
-# Package managers
-package-lock.json
+# Package managers (lockfiles are committed on purpose - they pin the build)
 npm-debug.log*
-yarn.lock
 yarn-debug.log*
 yarn-error.log*
-pnpm-lock.yaml
 pnpm-debug.log*
-bun.lockb
 
 # Misc tool cache
 .eslintcache
@@ -332,3 +328,23 @@ docker-compose.override.yml
 *.gcda
 *.gcno
 *.gcov
+
+################################################################################
+# Teaching artefacts
+################################################################################
+
+# Office lock files (Word/Excel caught mid-edit)
+~$*
+*.pptx~
+*.docx~
+
+# Marp / CLI build cache
+.marp/
+
+# Ruff linter cache
+.ruff_cache/
+
+# Exported slides are regenerated from the .md source. If you would rather
+# keep the repository to markdown only, uncomment the two lines below.
+# *.html
+# *.pdf
