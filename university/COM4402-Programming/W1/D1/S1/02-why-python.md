@@ -1,7 +1,7 @@
 ---
 marp: true
-header: "University of Greater Manchester"
-footer: "COM4402: Programming"
+header: "**University of Greater Manchester** (COM4402: Programming)"
+footer: "What is Code? Why Python?"
 paginate: true
 theme: ugm
 size: 16:9
@@ -13,7 +13,7 @@ size: 16:9
 
 ## What is Code? Why Python?
 
-**Week 1: Session 1**
+**Week 1, Day 1**
 
 ---
 
@@ -109,127 +109,6 @@ For each, discuss:
 - Weather app (data processing? API calls?)
 - Slack (backend server? real-time messaging?)
 
-<!-- Set up PyCharm/Google CoLab to demo code.
-Google Colab Edit Access link: https://colab.research.google.com/drive/1m3W99EnZwNA_VH2up5aDYq2cB_Sst91Q?usp=sharing
-The flask app needs to be run on local. -->
-
----
-
-<!-- _class: invert -->
-
-## Python Use Cases: See What’s Possible!
-
-### No Need to Code Along
-
-- **Just watch and listen** – these demos show Python’s power.
-- Don’t worry if it looks complex; you’ll learn these skills step by step.
-- Think: _“Python can do this? Cool!”_
-- Questions are welcome, but no pressure to understand everything now.
-
----
-
-## What We’ll See Today
-
-1. **Data Analysis** – Turning numbers into insights
-2. **Sentiment Analysis** – Understanding emotions in text
-3. **Web Apps** – Building interactive websites
-
-Some demos run in Google Colab – no setup needed!
-
----
-
-<!-- _class: funky -->
-
-## Use Case 1: Data Analysis with Pandas
-
-**What it does:** Reads a CSV file of student scores, calculates averages, finds top/bottom performers.
-
-**Why it matters:**
-
-- Businesses analyze sales data to spot trends
-- Researchers process survey results
-- Universities track student performance
-
-**Real-world example:** A company uses Python to analyze customer feedback scores and identify improvement areas.
-
----
-
-## Demo: Student Scores Analysis
-
-_Show Colab running the pandas code_
-
-**Watch what happens:**
-
-- CSV loads into a table
-- Python adds new columns (total, average)
-- It finds highest/lowest scores automatically
-- Output shows insights in seconds
-
-**Key takeaway:** Python handles hundreds of rows of data effortlessly.
-
----
-
-<!-- _class: funky -->
-
-## Use Case 2: Sentiment Analysis with AI
-
-**What it does:** Reads text and determines if it’s positive, negative, or neutral.
-
-**Why it matters:**
-
-- Social media companies monitor brand sentiment
-- Customer service analyzes reviews
-- News outlets gauge public opinion
-
-**Real-world example:** A hotel chain uses Python to scan TripAdvisor reviews and prioritize fixes for negative feedback.
-
----
-
-## Demo: AI Sentiment Analysis
-
-_Show Colab running the transformers code_
-
-**Watch what happens:**
-
-- Type a sentence like “This course is fantastic!”
-- Python analyzes it in seconds
-- Returns: “POSITIVE” with confidence score
-
-**Key takeaway:** Python + AI understands human language – no manual reading required.
-
----
-
-<!-- _class: funky -->
-
-## Use Case 3: Web Apps with Flask
-
-**What it does:** Creates interactive websites with clickable pages.
-
-**Why it matters:**
-
-- Companies build customer portals
-- Universities create student dashboards
-- Startups launch MVPs quickly
-
-**Real-world example:** A small business uses Python to build an online booking system that handles appointments and emails confirmations.
-
-_Refer to [Basic Flask App]() and [Flask App with Routing]()._
-
----
-
-## Demo: Simple Web App
-
-_Show PyCharm running the Flask app_
-
-**Watch what happens:**
-
-- Home page loads with a link
-- Click “Contact” – navigates to new page
-- Click “Back to Home” – returns
-- All built with ~20 lines of Python!
-
-**Key takeaway:** Python creates professional websites without HTML/CSS expertise.
-
 ---
 
 <!-- _class: invert -->
@@ -250,7 +129,7 @@ _Show PyCharm running the Flask app_
 
 ## What Questions Do You Have?
 
-- Which demo interests you most?
+- Which use of Python interests you most?
 - Where do you already see Python in your daily life?
 - What companies in your field might use these skills?
 
@@ -264,4 +143,4 @@ _Show PyCharm running the Flask app_
 
 **Remember:** Every expert started where you are now – curious but unsure.
 
-What’s one thing from today’s demos that surprised you or made you think “I want to learn that”?
+What’s one thing from today’s session that surprised you or made you think “I want to learn that”?

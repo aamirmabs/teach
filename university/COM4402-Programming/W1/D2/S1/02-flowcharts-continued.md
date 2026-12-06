@@ -9,7 +9,7 @@ size: 16:9
 
 <!-- _class: title -->
 
-# COM4402 – Session 3: Advanced Flowcharts
+# COM4402 – Advanced Flowcharts
 
 ## Flowcharts & Complex Problem Solving
 
@@ -19,7 +19,7 @@ size: 16:9
 
 <!-- _class: funky -->
 
-## Session 3 Goals
+## Session Goals
 
 Today you'll:
 
@@ -48,7 +48,7 @@ Today you'll:
 
 ## Warm-up: Transfer Your Flowcharts (30 min)
 
-**Task:** Recreate your **three Session 2 flowcharts** in [draw.io](https://app.diagrams.net/)
+**Task:** Recreate your **three flowcharts from the practice session** in [draw.io](https://app.diagrams.net/)
 
 ### Steps:
 
@@ -322,7 +322,7 @@ Answer in Moodle (2 min):
 
 ## Next Session Preview
 
-**Session 4:** Flowcharts → Pseudocode → Python
+**Next session:** Flowcharts → Pseudocode → Python
 
 You'll:
 

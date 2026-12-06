@@ -23,7 +23,7 @@ Level: HE4 • Credits: 20 • Block teaching (5 weeks)
 
 | Lecturer          | Email                                                                               |
 | ----------------- | ----------------------------------------------------------------------------------- |
-| Aamir Abbas       | [A.Abbas@greatermanchester.ac.uk](mailto:A.Stephenson@greatermanchester.ac.uk)      |
+| Aamir Abbas       | [aamyear@gmail.com](mailto:aamyear@gmail.com)                                       |
 | Andrew Stephenson | [A.Stephenson@greatermanchester.ac.uk](mailto:A.Stephenson@greatermanchester.ac.uk) |
 
 **Office hours**
@@ -162,7 +162,7 @@ Your final **module mark** is based on A + B.
 **Week 1 – Introduction & Basics**
 
 - **Day 1:** What is programming?
-  - Python, IDE setup (VS Code / PyCharm)
+  - Python and PyCharm setup
   - First script: `print("Hello, world!")`
   - Intro to **flowcharts**
 - **Day 2:** Flowcharts continued, **pseudocode**
@@ -184,7 +184,8 @@ Your final **module mark** is based on A + B.
   - Type conversion (`int()`, `float()`)
   - f‑strings for formatted output
   - Decisions: `if`, `elif`, `else`
-  - (Note: Python has **no** `switch` statement)
+  - Multi-way branching: Python has no `switch` keyword;
+    any `if/elif/else` chain can also be written with `match-case`
 
 ---
 
@@ -269,33 +270,10 @@ Your final **module mark** is based on A + B.
 
 ---
 
-## Accessing Reading & Lesson Materials
+## Accessing Lesson Materials
 
-- All **reading material links** in this module will point to: [readahub.app](https://readahub.app/)
-- The platform show us (lecturers) **analytics** on how materials are being accessed.
-
-- For each lesson:
-  - All files (slides, code, worksheets) are bundled as a **ZIP file on Moodle**.
-  - You can download the ZIP and work **offline** if you prefer.
-- Recommended workflow:
-  - Use **Readahub** for reading and tracking your progress.
-  - Use the **Moodle ZIP** to keep your own local copy of code and notes.
-
----
-
-<!-- _class: invert -->
-
-## Sign up to ReadaHub (5 minutes)
-
-Please do this now (5 minutes):
-
-1. Open [https://readahub.app/login](https://readahub.app/login).
-2. Sign up / log in using your **University of Greater Manchester** account.
-3. Once logged in, go to [https://readahub.app/courses](https://readahub.app/courses)
-4. Enrol in the course: **"COM4402: Programming"**
-5. Check that **COM4402: Programming** appears in your **My Courses** list.
-
-We’ll use Readahub links so you can find readings easily and we can see **how and when** students are engaging with the material.
+- For each lesson, all files (slides, code, worksheets) are bundled as a **ZIP file on Moodle**.
+- Download the ZIP to keep your own local copy of code and notes, and to work **offline** if you prefer.
 
 ---
 

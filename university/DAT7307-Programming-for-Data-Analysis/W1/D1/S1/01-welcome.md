@@ -462,33 +462,10 @@ You will finish with **practical, portfolio‑ready Python analytics skills**.
 
 ---
 
-## Accessing Reading & Lesson Materials
+## Accessing Lesson Materials
 
-- All **reading material links** in this module will point to: [readahub.app](https://readahub.app/)
-- The platform show us (lecturers) **analytics** on how materials are being accessed.
-
-- For each lesson:
-  - All files (slides, code, worksheets) are bundled as a **ZIP file on Moodle**.
-  - You can download the ZIP and work **offline** if you prefer.
-- Recommended workflow:
-  - Use **Readahub** for reading and tracking your progress.
-  - Use the **Moodle ZIP** to keep your own local copy of code and notes.
-
----
-
-<!-- _class: invert -->
-
-## Sign up to ReadaHub (5 minutes)
-
-Please do this now (5 minutes):
-
-1. Open [https://readahub.app/login](https://readahub.app/login).
-2. Sign up / log in using your **University of Greater Manchester** account.
-3. Once logged in, go to [https://readahub.app/courses](https://readahub.app/courses)
-4. Enrol in the course: **"COM4402: Programming"**
-5. Check that **COM4402: Programming** appears in your **My Courses** list.
-
-We’ll use Readahub links so you can find readings easily and we can see **how and when** students are engaging with the material.
+- For each lesson, all files (slides, code, worksheets) are bundled as a **ZIP file on Moodle**.
+- Download the ZIP to keep your own local copy of code and notes, and to work **offline** if you prefer.
 
 ---
 

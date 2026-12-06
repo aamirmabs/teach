@@ -44,7 +44,7 @@ COM4402-Programming/
         01-flowcharts-practice.md
     D2/
       S1/
-        01-pycharm-plugin.md
+        01-flowchart-tools.md
         02-flowcharts-continued.md
 ```
 

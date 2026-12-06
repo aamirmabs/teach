@@ -47,9 +47,10 @@ Algorithms are everywhere, not just in computers!
 
 ## Installing Flowgorithm
 
-- Free tool for designing and running flowcharts
-- Download here: [https://www.flowgorithm.org/](https://www.flowgorithm.org/)
-- Direct Windows installer: [https://www.flowgorithm.org/download/index.html](https://www.flowgorithm.org/download/index.html)
+- Free tool for designing and running flowcharts (Windows)
+- Download page: [https://www.flowgorithm.org/download/](https://www.flowgorithm.org/download/)
+  - **Installer** (recommended), or **Executable only** (runs without installing)
+- Not on Windows? Use [FlowRun](https://flowrun.io/) in your browser instead
 
 **Activity:**
 Download and open Flowgorithm. Confirm you see a blank flowchart with Start and End symbols.

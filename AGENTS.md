@@ -62,7 +62,7 @@ COM4402-Programming/
         01-flowcharts-practice.md
     D2/
       S1/
-        01-pycharm-plugin.md
+        01-flowchart-tools.md
         02-flowcharts-continued.md
 ```
 
@@ -124,6 +124,9 @@ theme swap: change `theme: <name>` in the deck front matter.
 Registered themes (in `.vscode/settings.json`):
   - `ugm` — University of Greater Manchester (Ox Blue palette)
   - `midnight-console` — dark, technical (cyan/amber on navy)
+
+Theme test deck: `style-guide/midnight-console-test.md` (one slide per layout
+type). Test decks live in `style-guide/`, never inside a module session.
 
 To add a new theme: copy `.vscode/themes/midnight-console.css`, change
 `@theme` name, fonts, and `:root` tokens. Layout core is shared.

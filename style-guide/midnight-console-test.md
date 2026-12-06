@@ -1,7 +1,7 @@
 ---
 marp: true
 header: "**University of Greater Manchester** (COM4402: Programming)"
-footer: "Welcome to the Course!"
+footer: "Midnight Console theme test"
 paginate: true
 theme: midnight-console
 size: 16:9

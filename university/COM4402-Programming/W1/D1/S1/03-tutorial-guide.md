@@ -1,7 +1,7 @@
 ---
 marp: true
-header: "University of Greater Manchester"
-footer: "COM4402: Programming - Setting up PyCharm and Git"
+header: "**University of Greater Manchester** (COM4402: Programming)"
+footer: "Setting up PyCharm and Git"
 paginate: true
 theme: ugm
 size: 16:9
