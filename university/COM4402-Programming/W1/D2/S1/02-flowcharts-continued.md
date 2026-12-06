@@ -72,7 +72,7 @@ Today you'll:
 
 **Use standard shapes ONLY:**
 
-![width:550px](../../D1/S1/images/01-basic-symbols-table.jpg)
+![width:550px](../../D1/S2/images/01-basic-symbols-table.jpg)
 
 </div>
 <div>

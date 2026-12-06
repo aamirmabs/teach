@@ -33,18 +33,11 @@ Working branch: `first-round-fixes` (main untouched). Last updated 2026-12-06.
       commits should be required, given they were hard for students to set up and
       maintain in the past.
 
-## C. Fix plan (next round, to be done on this branch)
+## C. Done on this branch (2026-12-06)
 
-1. **Flowchart deadline:** `assignments/FlowchartTemplate.docx` 21 December 2025
-   -> Sunday 20 December 2026, 3:00 PM.
-2. **Coursework A wording:** intro deck focus "Initial Python" -> "Programmatic thinking".
-3. **Remove live quizzes:** intro deck "Automated checks (Kahoot/Menti, MS Forms,
-   GitHub Classroom)".
-4. **Move flowcharts to session 2:** `W1/D1/S1/05-flowcharts-intro.md` and its four
-   images (00-running-flowgarithm, 01-basic-symbols-table, 02/03 flowcharts) -> `W1/D1/S2/01-flowcharts-intro.md`; practice becomes
-   `02-flowcharts-practice.md`; fix the image path in `W1/D2/S1/02-flowcharts-continued.md`.
-5. **Clear `W1/D1/S1/code-w1-s1/`:** delete `main.py`, `source_code.py`,
-   `test_atm_refactor.py` and the folder.
-6. **Setup guide folder caveat:** university labs use the `M:\code\` drive; at home,
-   students choose their own folder.
-7. Update `AGENTS.md` / `README.md` examples if file names change.
+- Flowchart template deadline set to Sunday 20 December 2026, 3:00 PM.
+- Coursework A focus now "Programmatic thinking"; split shown as 15% + 15%.
+- Live quiz line removed from the intro deck.
+- Flowcharts intro moved to `W1/D1/S2/01-flowcharts-intro.md` (practice is `02`).
+- `W1/D1/S1/code-w1-s1/` removed.
+- Setup guide and worksheet note: M: drive at university, own folder at home.

@@ -57,9 +57,10 @@ COM4402-Programming/
         02-why-python.md
         03-tutorial-guide.md
         images/
-        code-w1-s1/
       S2/
-        01-flowcharts-practice.md
+        01-flowcharts-intro.md
+        02-flowcharts-practice.md
+        images/
     D2/
       S1/
         01-flowchart-tools.md
@@ -206,7 +207,7 @@ Imported 2026-12-05. Source repositories untouched and frozen:
   C:\Code\uni\COM4402-Sessions  →  university/COM4402-Programming
     32 session decks → W1-W4 / D1-D2 / S1-S2
     18 images → their session `images/` folders
-    code → W1/D1/S1/code-w1-s1, W2/D1/S1/code-w2-s1
+    code → W2/D1/S1/code-w2-s1
     W2/errors.md (plain markdown handout, no Marp front matter) → references/
     assignments/ (md + docx + txt templates)
     NOT copied: .venv, .idea, __pycache__, .pytest_cache, *.pdf, *.html, *.zip

@@ -100,7 +100,6 @@ Each session mixes:
 - Short **concept introductions**
 - **Live coding** demos
 - Hands‑on **labs**
-- Automated checks (Kahoot/Menti, MS Forms, GitHub Classroom)
 
 ---
 
@@ -132,7 +131,7 @@ By the end of the module you will be able to:
 - Focus:
   - Problem analysis
   - Flowcharts/pseudocode
-  - Initial Python (variables, selection, iteration)
+  - Programmatic thinking
 - Feedback:
   - Tutor comments
 

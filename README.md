@@ -39,9 +39,10 @@ COM4402-Programming/
         02-why-python.md
         03-tutorial-guide.md
         images/
-        code-w1-s1/
       S2/
-        01-flowcharts-practice.md
+        01-flowcharts-intro.md
+        02-flowcharts-practice.md
+        images/
     D2/
       S1/
         01-flowchart-tools.md

@@ -12,6 +12,8 @@
 
 4. All code for this module should live somewhere inside this `code` folder.
 
+> **At home:** there is no M: drive. Choose your own folder (e.g. `Documents\code\`) and use it wherever this worksheet says `M:\code\`.
+
 ## Part 1 – Create the COM4402 Project in PyCharm
 
 1. Open **PyCharm Community Edition**

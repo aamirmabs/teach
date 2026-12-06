@@ -110,6 +110,8 @@ Target structure:
 - `M:\code\`
 - Inside it: `M:\code\COM4402\`
 
+> **At home:** there is no M: drive. Choose your own folder (e.g. `Documents\code\`) and use it in place of `M:\code\`.
+
 ---
 
 <!-- _class: default -->
