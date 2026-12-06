@@ -6,8 +6,8 @@
 Before creating any new module plan, weekly syllabus, daily lesson plan, or student activity sheet in this repository:
 1. **Read this document first**, alongside `AGENTS.md` (for folder nesting, Marp themes, and file naming).
 2. **Design from all three entity perspectives** (University, Lecturer, Student) at both the **Module Level** and **Daily Plan Level**.
-3. **Follow the Mandatory Daily Plan Structure** below—always opening with the upfront **Supporting Documents & Content Specifications** manifest.
-4. **Self-score your output** using the **Quality Evaluation Metric (Section 5)** before committing. Any plan scoring below the **High Bar (80/100)** must be revised before handoff.
+3. **Follow the Mandatory Daily Plan Structure** below—always opening with the upfront **Supporting Documents & Content Specifications** manifest, including **progressive Simple -> Complex reference applications** in atomic cheat sheets, applying **Cross-Platform & Environment Resilience (Windows / macOS / Linux)**, and using the **Downloadable Starter `.zip` + `pytest` Standard** from Week 2 onward.
+4. **Self-score your output** using the **Quality Evaluation Metric (Section 7)** before committing. Any plan scoring below the **High Bar (80/100)** must be revised before handoff.
 
 ---
 
@@ -34,10 +34,10 @@ Before creating any new module plan, weekly syllabus, daily lesson plan, or stud
     - *Week 2:* Transitional (~50% guided / 50% practice).
     - *Weeks 3–5:* Independently managed lab time (~30% concise instruction / 70% active coding, debugging, and clinic support).
   - Use **formal, consistent session labels** (*Part 1* and *Part 2*, never informal labels like "before/after break") and predictable weekly rhythms.
-  - Eliminate submission fatigue: avoid 10 micro-dropboxes per session; consolidate hands-on work into downloadable `.md` activity sheets backed by end-of-session solution releases.
+  - Eliminate submission fatigue: avoid 10 micro-dropboxes per session; consolidate hands-on work into downloadable `.md` activity sheets and starter `.zip` packs backed by automated `pytest` checks and end-of-session solution releases.
 - **Daily Plan Level:**
-  - Open with a complete **Supporting Documents & Content Specifications** manifest so every cheat sheet, activity sheet, and solution file is scoped before writing slides.
-  - Keep cheat sheets **atomic and topic-specific** (placed right next to the concept being taught, always including a *"Common Drawbacks / Beginner Traps"* section).
+  - Open with a complete **Supporting Documents & Content Specifications** manifest so every cheat sheet, activity sheet, starter `.zip`, and solution file is scoped before writing slides.
+  - Keep cheat sheets **atomic and topic-specific** (placed right next to the concept being taught, always including **progressive Simple -> Complex reference applications** and a *"Common Drawbacks / Beginner Traps"* section).
   - Include a **Chronological Lesson Flow Table** mapping every block to the 6 verticals (*Pre-Session Prep, Core Content & Walkthrough, Atomic Cheat Sheets, Tiered Activities & Solutions, Take-Home/Portfolio, Bridge to Next Session*).
 
 ---
@@ -58,17 +58,47 @@ Before creating any new module plan, weekly syllabus, daily lesson plan, or stud
 
 ## 4. Mandatory Daily Plan Blueprint
 Every daily plan (`W<n>_D<n>_Granular_Lesson_Plan.md`) must contain these exact sections in order:
-1. **Header & Metadata** (Schedule, Delivery Mode, Scaffolding Ratio, Tooling, Aligned LOs).
-2. **Supporting Documents & Content Specifications (Upfront Manifest)** — Exact filename + extensive bulleted content spec for every cheat sheet, setup guide, activity sheet, and solution file.
-3. **Chronological Lesson Flow Table** — Block-by-block timeline mapped to the 6 verticals.
-4. **Part 1 & Part 2 Granular Teaching Content** — Talking points, code/pseudocode snippets, common drawbacks, and step-by-step follow-along walkthroughs.
-5. **Expanded Tiered Activities (Easy / Medium / Hard)** — Minimum 3 varied problems per tier.
-6. **Additional Independent Practice Bank (Take-Home)** — Minimum 3 self-study problems.
-7. **End-of-Session Solutions Summary, Portfolio Milestone & Bridge to Next Session.**
+1. **Header & Metadata** (Schedule, Delivery Mode, Scaffolding Ratio, Tooling, Aligned LOs, Category B AI Reminder).
+2. **Supporting Documents & Content Specifications (Upfront Manifest)** — Exact filename + extensive bulleted content spec for every cheat sheet (with progressive Simple -> Complex reference applications), setup guide, starter `.zip`, activity sheet, and solution file.
+3. **How to Work With the Starter `.zip` & Automated Tests** *(De facto standard from Week 2 Day 1 Part 2 onward)*.
+4. **Chronological Lesson Flow Table** — Block-by-block timeline mapped to the 6 verticals.
+5. **Part 1 & Part 2 Granular Teaching Content** — Talking points, code/pseudocode snippets, common drawbacks, and step-by-step follow-along walkthroughs.
+6. **Expanded Tiered Activities (Easy / Medium / Hard)** — Minimum 3 varied problems per tier.
+7. **Additional Independent Practice Bank (Take-Home)** — Minimum 3 self-study problems.
+8. **End-of-Session Solutions Summary, Portfolio Milestone & Bridge to Next Session.**
 
 ---
 
-## 5. Quality Evaluation Metric & Numeric Scoring Rubric (0–100)
+## 5. De Facto Standard: Downloadable Starter `.zip` Packs with `pytest` (Week 2 Onward)
+Because students may not yet be proficient with GitHub, all coding sessions from **Week 2, Day 1 (Part 2)** onward use **downloadable starter `.zip` folders** for in-session and take-home practice.
+
+### Required `.zip` Structure
+- `requirements.txt` — Contains `pytest` (and any session-specific packages).
+- Starter `.py` files — Pre-named files with function stubs and docstrings (`# TODO: implement`).
+- `test_*.py` files — Pre-written automated `pytest` checks matching the starter stubs.
+- **CRITICAL RULE:** **Never** include a `.venv/` folder inside the `.zip` (virtual environments are OS- and path-specific and break across Windows/macOS/Linux).
+
+### Standard Student Workflow in PyCharm
+1. Download and **extract (unzip)** the session `.zip` folder to a normal directory (do not open files directly inside the compressed archive).
+2. Open **PyCharm** -> **File -> Open** -> select the unzipped folder.
+3. PyCharm automatically creates a local project `.venv` and detects `requirements.txt`.
+4. Click the **"Install requirements"** banner at the top of the editor (or open PyCharm's **Python Packages** tab and install `pytest`).
+5. Complete the `# TODO` code in the starter `.py` files, then click the **green Play button** next to any `test_*.py` file to run automated tests and verify green checkmarks.
+
+---
+
+## 6. Cross-Platform & Environment Resilience (Windows / macOS / Linux)
+Students on personal machines run heterogeneous OS setups (Windows 10/11, macOS Intel/Apple Silicon, Linux). Every module and daily plan must design defensively for cross-platform parity:
+
+- **IDE-First Workflows Over Raw Shell Commands:** Prefer PyCharm's GUI tools (**Python Packages** panel, 1-click **"Install requirements"** banner, green **Play** button) over raw terminal commands so students are insulated from PowerShell vs. `zsh` vs. `bash` differences.
+- **Explicit OS Command & Shortcut Parity:** Whenever terminal commands or shortcuts appear in cheat sheets, list Windows/Linux and macOS equivalents side-by-side (`python` / `py` vs. `python3`; `Ctrl+/` vs. `Cmd+/`; `Shift+F10` vs. `Ctrl+R`).
+- **OS-Agnostic Paths & Archives:** Never hardcode OS-specific paths (`C:\Users\...` or `/Users/...`) in starter code or tests; use relative paths or `pathlib.Path`. Exclude `.venv/`, `__pycache__/`, and `.DS_Store` from all `.zip` packs.
+- **Common OS Pitfalls Documented Upfront:** Address Windows *"Add Python to PATH"* and hidden file extensions (`script.py.txt`), macOS Command Line Tools prompts, and Linux `python3-venv` / `pip3` packages in Week 1 setup guides.
+- **Emergency Browser Fallback:** Maintain a zero-install fallback (e.g., Google Colab for analytics weeks) so a student hitting a local OS/admin-permission blocker can still participate live and troubleshoot during extended support hours.
+
+---
+
+## 7. Quality Evaluation Metric & Numeric Scoring Rubric (0–100)
 
 Run this rubric against any generated module plan, weekly plan, or daily lesson plan. Score each of the **10 categories from 0 to 10**, then sum the scores for a **Total Quality Score (out of 100)**.
 
@@ -80,9 +110,9 @@ Run this rubric against any generated module plan, weekly plan, or daily lesson 
 | 4 | **Chronological Flow & Pacing** | Lecturer | Unordered topic list | Rough sequence without timing/verticals | Crisp block-by-block chronological table (Part 1 / Part 2) mapped to 6 verticals | ___ / 10 |
 | 5 | **Graduated Scaffolding Accuracy** | Lecturer | Same handholding level every week | Mentions scaffolding but tasks don't reflect it | Instruction-to-practice ratio matches the week (W1 70/30 -> W2 50/50 -> W3–5 30/70) | ___ / 10 |
 | 6 | **Upfront Supporting Docs Manifest** | Lecturer | No document list or bundled mega-handout | Lists filenames with 1-line labels | Complete upfront manifest naming atomic, topic-specific files with extensive content specs | ___ / 10 |
-| 7 | **Atomic Cheat Sheets & Drawbacks** | Student | Generic syntax copy-paste, no traps | Covers syntax with minor notes | Dedicated per-topic cheat sheets highlighting exact beginner traps & drawbacks | ___ / 10 |
+| 7 | **Atomic Cheat Sheets & Progressive Apps** | Student | Generic syntax copy-paste, no traps | Covers syntax with minor notes | Per-topic cheat sheets with Simple -> Complex reference applications, OS parity & exact beginner traps | ___ / 10 |
 | 8 | **Walkthrough Depth & Clarity** | Student | High-level summary ("demo a script") | Partial code/steps | Full step-by-step follow-along walkthroughs (plus deliberate error-fixing where appropriate) | ___ / 10 |
-| 9 | **Tiered Variety & Self-Study Bank** | Student | 1–2 generic exercises | 1–2 per tier, limited variety | 3+ varied domain problems per tier (Easy/Medium/Hard) + 3+ take-home self-study tasks | ___ / 10 |
+| 9 | **Tiered Variety, Starter `.zip` & Self-Study** | Student | 1–2 generic exercises | 1–2 per tier, limited variety | 3+ varied domain problems per tier + 3+ self-study tasks + cross-platform Starter `.zip` (`pytest` + `requirements.txt`) from W2+ | ___ / 10 |
 | 10 | **Pre-Session Prep & Next-Session Bridge** | Student | Starts cold, ends abruptly | Basic homework note | Clear pre-session checklist, end-of-session solution release, and 5-min bridge to next class | ___ / 10 |
 
 ### Sum Total & Performance Bars

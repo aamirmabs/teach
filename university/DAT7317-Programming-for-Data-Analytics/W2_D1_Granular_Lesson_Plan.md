@@ -13,41 +13,34 @@
 
 1. **`W2_D1_CheatSheet_Conditionals_and_Booleans.md`**
    - *Purpose:* Atomic reference for branching logic and boolean expressions with progressive real-world application ladders.
-   - *Must Include:*
-     - Comparison operator table (`==`, `!=`, `<`, `>`, `<=`, `>=`) and truth tables for `and`, `or`, `not`.
-     - **Progressive Branching Logic Applications (Simple -> Complex):**
-       1. *Level 1 (Single `if`):* Simple threshold check (e.g., `if temp >= 38.0: print("Fever")`).
-       2. *Level 2 (`if / else`):* Binary decision (e.g., pass/fail exam score).
-       3. *Level 3 (`if / elif / else`):* Multi-band classification (e.g., Distinction / Merit / Pass / Fail or WHO BMI bands).
-       4. *Level 4 (Nested / Compound Branching):* Combining thresholds with secondary checks (e.g., retail discount tier + membership status).
-     - **Progressive Boolean Expression Applications (Simple -> Complex):**
-       1. *Level 1 (Single Comparison):* `age >= 18`, `status == "Active"`.
-       2. *Level 2 (Two-Condition `and` / `or`):* `amount > 1000 and is_intl == "Y"` (fraud flag); `temp >= 39.0 or pain >= 8` (urgent triage).
-       3. *Level 3 (Range & Negation):* `0 <= score <= 100`, `not is_locked`.
-       4. *Level 4 (Parenthesised Multi-Condition):* `(amount > 1000 and is_intl == "Y") or amount > 5000` (showing why parentheses prevent logic bugs).
-     - *"Common Drawbacks"* box: confusing `=` with `==`; forgetting `:`; unreachable `elif` ordering; `if x == 1 or 2:` bug.
+   - *Must Include:* Comparison operator table (`==`, `!=`, `<`, `>`, `<=`, `>=`); truth tables (`and`, `or`, `not`); **Progressive Branching Logic Applications (Simple -> Complex)** (Single `if` -> `if/else` -> `if/elif/else` -> Nested/Compound); **Progressive Boolean Expression Applications (Simple -> Complex)** (Single comparison -> Two-condition `and`/`or` -> Range & `not` -> Parenthesised multi-condition); *"Common Drawbacks"* box (`=` vs `==`, missing `:`, unreachable `elif` ordering, `if x == 1 or 2:` bug).
 2. **`W2_D1_CheatSheet_Loops_and_Range.md`**
    - *Purpose:* Atomic reference for definite (`for`) and indefinite (`while`) iteration with progressive application ladders.
-   - *Must Include:*
-     - `for i in range(start, stop, step)` reference (`stop` is exclusive) and `break` vs `continue`.
-     - **Progressive Loop Applications (Simple -> Complex):**
-       1. *Level 1 (Simple Counter):* Printing 1–10 with `for i in range(1, 11)`.
-       2. *Level 2 (Accumulator Pattern):* Summing daily sales with `total = 0` and `total += sale`.
-       3. *Level 3 (`while` Input Validation):* Re-prompting until a positive number is entered (`while n <= 0:`).
-       4. *Level 4 (Sentinel / Menu Loop + `break`):* Looping until `"quit"` or 3-attempt PIN lockout.
-     - *"Common Drawbacks"* box: off-by-one `range()` errors; infinite `while` loops when forgetting to update the loop variable; stopping an infinite loop in PyCharm (red Stop square); note that `int(input())` still raises `ValueError` on text input (handled with `try/except` later).
-3. **`W2_D1_Activities_Control_Flow.md`**
-   - *Purpose:* Consolidated student coding worksheet for Week 2, Day 1.
-   - *Must Include:* 9 tiered coding problems (**E1–E3**, **M1–M3**, **H1–H3**) across health, retail, and finance domains with sample inputs/outputs, plus 4 **Additional Independent Practice Bank** tasks (`Self-Study 1–4`).
-4. **`W2_D1_Solutions_Control_Flow.md`** *(Released at end of Day 1)*
-   - *Purpose:* Self-checking PEP 8-compliant solutions unlocked after students attempt the tasks.
-   - *Must Include:* Complete, commented `.py` solutions for E1–E3, M1–M3, H1–H3, and Self-Study 1–4, plus brief notes on edge-case inputs tested.
-5. **`W2_D2_PreRead_Functions.md`** *(Bridge to Day 2)*
-   - *Purpose:* 5-minute pre-read introducing `def`, parameters, and `return` vs `print()` ahead of Saturday's Functions & Modularity session.
+   - *Must Include:* `range(start, stop, step)` reference and `break`/`continue`; **Progressive Loop Applications (Simple -> Complex)** (Simple counter -> Accumulator -> `while` input validation -> Sentinel/Menu loop + `break`); *"Common Drawbacks"* box (off-by-one `range()`, infinite `while` loop + stopping in PyCharm, `ValueError` on text input).
+3. **`W2_D1_Part2_Starter.zip`** *(Introduced in Part 2 — De Facto Standard Moving Forward)*
+   - *Purpose:* Downloadable starter project folder for Part 2 loop activities and take-home practice (no GitHub required).
+   - *Must Include:* `requirements.txt` (`pytest`), starter `.py` files with `# TODO` stubs, and pre-written `test_*.py` checks. **Exclude `.venv/`.**
+4. **`W2_D1_Activities_Control_Flow.md`**
+   - *Purpose:* Consolidated student coding worksheet for Week 2, Day 1 (9 tiered problems **E1–E3**, **M1–M3**, **H1–H3** + 4 **Self-Study** tasks).
+5. **`W2_D1_Solutions_Control_Flow.md`** *(Released at end of Day 1)*
+   - *Purpose:* Self-checking PEP 8-compliant solutions unlocked at the end of Monday's session.
+6. **`W2_D2_PreRead_Functions.md`** *(Bridge to Day 2)*
+   - *Purpose:* 5-minute pre-read introducing `def`, parameters, and `return` vs `print()` ahead of Saturday's session.
 
 ---
 
-## 1. Chronological Lesson Flow (Day 1)
+## 1. How to Work With the Starter `.zip` & Automated Tests (Introduced in Part 2)
+
+Starting in **Part 2 of Week 2, Day 1**, activities are provided as a downloadable **Starter `.zip` pack** (`W2_D1_Part2_Starter.zip`) so you can verify your code automatically in PyCharm without needing GitHub:
+
+1. **Download & Unzip:** Download `W2_D1_Part2_Starter.zip` from Moodle and **extract** it to a normal folder on your computer.
+2. **Open in PyCharm:** Go to **File -> Open** and select the extracted folder.
+3. **Install `pytest` in `.venv`:** PyCharm automatically creates a project-level `.venv` and detects `requirements.txt`. Click the **"Install requirements"** banner at the top of the editor.
+4. **Code & Run Tests:** Fill in the `# TODO` sections in the starter `.py` files, then click the **green Play button** next to the matching `test_*.py` file to run automated checks.
+
+---
+
+## 2. Chronological Lesson Flow (Day 1)
 
 | Block | Duration | Focus | Vertical |
 | --- | --- | --- | --- |
@@ -56,14 +49,14 @@
 | **Part 1 — Block 2** | 25 mins | **Walkthrough 3A:** Upgrade Week 1's `bmi_calc.py` with full WHO categories + deliberate `elif` ordering bug | 2. Core Content (Walkthrough) |
 | **Part 1 — Block 3** | 25 mins | Independent Practice Sprint 1: Easy & Medium Conditionals (`E1`, `M1`) | 4. Tiered Activities |
 | **Break** | 15 mins | Screen break | — |
-| **Part 2 — Block 4** | 20 mins | `for` Loops, `range()`, `while` Validation & `break`/`continue` + Open `Loops` Cheat Sheet | 2. Core Content + 3. Cheat Sheet |
+| **Part 2 — Block 4** | 20 mins | `for` Loops, `range()`, `while` Validation + Demo opening `W2_D1_Part2_Starter.zip` in PyCharm | 2. Core Content + 3. Cheat Sheet |
 | **Part 2 — Block 5** | 25 mins | **Walkthrough 3B:** `clinic_batch_intake.py` (`while` validation + `for` summary) + deliberate infinite loop stop | 2. Core Content (Walkthrough) |
-| **Part 2 — Block 6** | 40 mins | Independent Practice Sprint 2: Remaining Easy / Medium / Hard Tasks + Live Q&A | 4. Tiered Activities |
+| **Part 2 — Block 6** | 40 mins | Independent Practice Sprint 2 (using `W2_D1_Part2_Starter.zip` + automated tests) + Live Q&A | 4. Tiered Activities |
 | **Wrap-Up** | 10 mins | Release `W2_D1_Solutions_Control_Flow.md` + Portfolio Milestone + Bridge to Day 2 | 4. Solutions + 5. Portfolio + 6. Bridge |
 
 ---
 
-## 2. Part 1 & Part 2 Granular Teaching Content
+## 3. Part 1 & Part 2 Granular Teaching Content
 
 ### Walkthrough 3A: `bmi_classifier.py` (Part 1)
 ```python
@@ -103,7 +96,7 @@ print(f"Logged {num_patients} patients | High BP alerts: {high_bp_count}")
 
 ---
 
-## 3. Expanded Tiered Activities (`W2_D1_Activities_Control_Flow.md`)
+## 4. Expanded Tiered Activities (`W2_D1_Activities_Control_Flow.md`)
 
 ### Easy Tier (Single Conditionals & Simple `for` Loops)
 1. **E1 — Exam Grade Band (`grade_band.py`):** Prompt for a score (0–100) and output `"Distinction"` (>=70), `"Merit"` (>=60), `"Pass"` (>=50), or `"Fail"`.
@@ -122,7 +115,7 @@ print(f"Logged {num_patients} patients | High BP alerts: {high_bp_count}")
 
 ---
 
-## 4. Additional Independent Practice Bank (Take-Home)
+## 5. Additional Independent Practice Bank (Take-Home)
 1. **Self-Study 1 — FizzBuzz Analytics:** Print 1–50, replacing multiples of 3 with `"Data"`, multiples of 5 with `"Flow"`, and both with `"DataFlow"`.
 2. **Self-Study 2 — Leap Year Checker:** Write a boolean expression determining if a given year is a leap year (`(year % 4 == 0 and year % 100 != 0) or year % 400 == 0`).
 3. **Self-Study 3 — Menu-Driven Calculator:** Build a `while True` console menu (`1. Add`, `2. Subtract`, `3. Quit`) that repeats until the user selects `3`.
@@ -130,6 +123,6 @@ print(f"Logged {num_patients} patients | High BP alerts: {high_bp_count}")
 
 ---
 
-## 5. Portfolio Milestone & Bridge to Day 2
+## 6. Portfolio Milestone & Bridge to Day 2
 - **Portfolio Milestone:** Identify where decision logic and loops will sit in your **Assessment 001** prototype (e.g., menu loop + input validation).
 - **Bridge to Day 2 (Saturday, 9:00 AM):** Read `W2_D2_PreRead_Functions.md` (5 mins) to see how we package repeated code blocks into reusable functions.
