@@ -28,7 +28,7 @@ Working branch: `first-round-fixes` (main untouched). Last updated 2026-12-06.
 
 - [ ] **Git/GitHub in COM4402 (kept for now).** The setup guide and worksheet
       (Parts 3-8: GitHub account, enable Git, commits, share, clone at home) stay.
-      Students used the Git lessons, were pointed to a Programming with Mosh style
+      Students used the Git lessons, were pointed to a Code with Mosh style
       Git tutorial, and have made commits this academic year. Revisit whether
       commits should be required, given they were hard for students to set up and
       maintain in the past.
