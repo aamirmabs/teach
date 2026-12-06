@@ -86,7 +86,7 @@ COM4402-Programming/
 `.vscode/ugm.css`, hooked in by `.vscode/settings.json`:
 
 ```json
-{ "markdown.marp.themes": [".vscode/ugm.css"] }
+{ "markdown.marp.themes": [".vscode/core.css", ".vscode/ugm.css", ".vscode/themes/midnight-console.css"] }
 ```
 
 `/* @theme ugm */` → imports Marp `default` → imports Fraunces + Lexend Deca
@@ -94,11 +94,14 @@ from Google Fonts (so a first offline render falls back to Georgia/Arial).
 
 Tokens (the `:root` band at the top of the file):
 
-  --ox-blue #1d263b  --electric-blue #00dcf9  --azul #106fbd
-  --cambridge #82ac9f  --naples #fecb68
-  --grey-light #f5f5f5  --grey-medium #cccccc  --grey-dark #666666
+  Colour roles (7): --color-ground --color-surface --color-ink --color-primary
+  --color-deep --color-highlight --color-accent
+  Supporting: --color-accent-1 --color-accent-2
+  Numeric grey scale: --grey-50 .. --grey-900
+  Legacy aliases: --color-black --color-white
+  Font tokens: --font-heading --font-body --font-mono --font-display --font-script
 
-Slide classes: `title`, `ugm-default`, `ugm-invert`, `ugm-gradient`, `ugm-funky`,
+Slide classes: `title`, `default`, `invert`, `gradient`, `funky`,
 `split`, `heading-minimal`, `heading-funky`, `heading-formal`, `heading-modern`.
 (`lead` comes from Marp default, not from this file.)
 
@@ -108,6 +111,22 @@ Atoms: `.card` (+ `accent-cambridge` / `accent-naples` / `accent-azul`),
 Image sizing by alt-text keyword, no class needed:
 `center` `left` `right` `top-right` `bottom-center`
 `small` 200px · `medium` 400px · `large` 80% max 800px · `square` 300×300 cover
+
+---
+
+## 3b. Theme architecture (core + palettes)
+
+Layout core lives in `.vscode/core.css` (`@theme core`). Theme files
+(`.vscode/ugm.css`, `.vscode/themes/*.css`) declare `@theme <name>`,
+`@import-theme "core"`, Google Fonts, and a `:root` token band. One-line
+theme swap: change `theme: <name>` in the deck front matter.
+
+Registered themes (in `.vscode/settings.json`):
+  - `ugm` — University of Greater Manchester (Ox Blue palette)
+  - `midnight-console` — dark, technical (cyan/amber on navy)
+
+To add a new theme: copy `.vscode/themes/midnight-console.css`, change
+`@theme` name, fonts, and `:root` tokens. Layout core is shared.
 
 ---
 
@@ -208,7 +227,7 @@ Changes made during the import, all deliberate:
     converted to `class="cols cols-2-eq"`.
   - master-layout.md converted, plus a "Column Grid" reference slide.
   - `.bg-naples` regained its missing leading dot.
-  - `pre` and `section.ugm-invert pre` text colour aligned with their `pre code`
+  - `pre` and `section.invert pre` text colour aligned with their `pre code`
     colour, so bare text in a `<pre>` is no longer near-invisible.
   - DAT7307 welcome deck: mailto corrected from A.Stephenson to A.Abbas.
   - COM4402's two uncommitted .py files committed in the source repo first

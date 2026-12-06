@@ -23,7 +23,7 @@ We’re teaching different cohorts but working as **one team**.
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Expectations & Ground Rules
 
@@ -89,7 +89,7 @@ We will have:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## What You’ll Learn
 
@@ -126,7 +126,7 @@ By the end of the module you will be able to:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Learning Outcomes (Mapped)
 
@@ -148,7 +148,7 @@ On completion, you will be able to:
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 ## Assessment Overview
 
@@ -160,7 +160,7 @@ On completion, you will be able to:
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 ## Assessment 1 – Small Python Programs (20%)
 
@@ -186,7 +186,7 @@ Feedback is designed to **prepare you for Assignment 2**.
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 ## Assessment 2 – CRUD Application (40%)
 
@@ -213,7 +213,7 @@ This consolidates **core programming skills** before full analytics.
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 ## Assessment 3 – Data Analysis & Visualisation (40%)
 
@@ -240,7 +240,7 @@ This consolidates **core programming skills** before full analytics.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Block Teaching Model
 
@@ -262,7 +262,7 @@ You are expected to **code in every session**.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Session Roadmap (15 Sessions)
 
@@ -287,7 +287,7 @@ You are expected to **code in every session**.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Session Roadmap (cont.)
 
@@ -313,7 +313,7 @@ You are expected to **code in every session**.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Session Roadmap (cont.)
 
@@ -339,7 +339,7 @@ You are expected to **code in every session**.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Session Roadmap (cont.)
 
@@ -365,7 +365,7 @@ You are expected to **code in every session**.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Session Roadmap (cont.)
 
@@ -392,7 +392,7 @@ You are expected to **code in every session**.
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 ## How the Sessions Fit Together
 
@@ -415,7 +415,7 @@ Each week blends **concepts, live coding, and labs** to support your assignments
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## What You Need to Do to Succeed
 
@@ -433,7 +433,7 @@ You will finish with **practical, portfolio‑ready Python analytics skills**.
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## How We’ll Learn
 
@@ -476,7 +476,7 @@ You will finish with **practical, portfolio‑ready Python analytics skills**.
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Sign up to ReadaHub (5 minutes)
 
@@ -507,7 +507,7 @@ Please have the module guide open while we review it.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Your Responsibility as Learners
 

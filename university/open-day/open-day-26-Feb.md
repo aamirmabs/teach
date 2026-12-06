@@ -288,7 +288,7 @@ We’ll look at a few volunteer examples.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## What are Your Thoughts?
 
@@ -334,7 +334,7 @@ Properties:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Example: Tea in Pseudocode
 
@@ -394,7 +394,7 @@ This matches the **Pass/Fail flowchart** you’ve seen before.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Mapping to Code (Preview)
 

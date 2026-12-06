@@ -15,7 +15,7 @@ size: 16:9
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Session Focus
 
@@ -134,7 +134,7 @@ We are combining:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Guidelines – Thinking About Menus
 
@@ -216,7 +216,7 @@ UNTIL user chooses "0"
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## ATM – Translating to `while` + `if`
 
@@ -286,7 +286,7 @@ We now have:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Activity 1 – Complete the ATM Skeleton
 
@@ -385,7 +385,7 @@ OUTPUT "Account locked"
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Limited Login – Code
 
@@ -463,7 +463,7 @@ No new syntax – just **larger problems** built from small pieces.
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Guidelines – Step-by-Step Problem Solving
 
@@ -503,7 +503,7 @@ Task:
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Summary – Today’s Concepts
 
@@ -522,7 +522,7 @@ You practised:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Reflection Question
 

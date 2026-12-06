@@ -39,14 +39,20 @@ function arg(name, def) {
   return i >= 0 && i+1 < process.argv.length ? process.argv[i+1] : def;
 }
 
-const themePath = arg('--theme', null);
+const themePaths = [];
+let ti = process.argv.indexOf('--theme');
+while (ti >= 0) {
+  if (ti + 1 < process.argv.length) themePaths.push(process.argv[ti + 1]);
+  ti = process.argv.indexOf('--theme', ti + 1);
+}
+if (themePaths.length === 0) { console.error('missing --theme <path-to-css>'); process.exit(2); }
 const tag = arg('--tag', 'p');
 const unit = arg('--unit', 'M');
 const width = parseInt(arg('--width', '1280'), 10);
 const browserPath = arg('--browser', process.env.CHROME_PATH || '/usr/bin/google-chrome');
 
-if (!themePath) { console.error('missing --theme'); process.exit(2); }
-const css = fs.readFileSync(themePath, 'utf8');
+if (themePaths.length === 0) { console.error('missing --theme'); process.exit(2); }
+const css = themePaths.map(p => fs.readFileSync(p, 'utf8')).join('\n');
 
 (async () => {
   const browser = await puppeteer.launch({ executablePath: browserPath, headless: 'new', args: ['--no-sandbox'] });
@@ -54,7 +60,7 @@ const css = fs.readFileSync(themePath, 'utf8');
   await page.setViewport({ width, height: 720 });
   async function w(n) {
     const body = `<${tag}><span style="white-space:nowrap">${unit.repeat(n)}</span></${tag}>`;
-    const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><style>${css}</style></head><body style="margin:0;"><section class="ugm-default" style="width:${width}px;box-sizing:border-box;margin:0;">${body}</section></body></html>`;
+    const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><style>${css}</style></head><body style="margin:0;"><section class="default" style="width:${width}px;box-sizing:border-box;margin:0;">${body}</section></body></html>`;
     await page.setContent(html, { waitUntil: 'domcontentloaded' });
     await new Promise(r => setTimeout(r, 2000));
     return await page.evaluate(() => {

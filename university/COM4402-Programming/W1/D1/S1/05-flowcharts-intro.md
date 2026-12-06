@@ -7,7 +7,7 @@ theme: ugm
 size: 16:9
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 # Flowcharts with Flowgorithm
 
@@ -43,7 +43,7 @@ Algorithms are everywhere, not just in computers!
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Installing Flowgorithm
 
@@ -80,7 +80,7 @@ When you first start Flowgorithm, it should look something like this.
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Flowchart Symbols & Conventions
 
@@ -115,7 +115,7 @@ What is happening here?
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Variables in Flowgorithm
 
@@ -128,7 +128,7 @@ Variables are like labeled boxes that hold data during execution.
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Demo: Greeting Program
 
@@ -154,7 +154,7 @@ Build and run these in Flowgorithm. Try different inputs!
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Practice: Create a Flowchart (2 of 3)
 
@@ -166,7 +166,7 @@ Build and run these in Flowgorithm. Try different inputs!
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Practice: Create a Flowchart (3 of 3)
 
@@ -190,7 +190,7 @@ In one sentence, what is a flowchart used for?
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Next Session Preview
 

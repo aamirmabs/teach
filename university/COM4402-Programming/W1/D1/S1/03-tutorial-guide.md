@@ -15,7 +15,7 @@ size: 16:9
 
 ---
 
-<!-- _class: ugm-gradient -->
+<!-- _class: gradient -->
 
 # Today’s Goal
 
@@ -28,7 +28,7 @@ By the end of this session you will:
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Roadmap for This Session
 
@@ -53,7 +53,7 @@ You will **follow the worksheet step‑by‑step** as we go.
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Why Use PyCharm?
 
@@ -73,7 +73,7 @@ Less time fighting the editor, more time thinking about **logic**.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 # PyCharm at Home
 
@@ -85,7 +85,7 @@ You can repeat **exactly** the same workflow on your own machine.
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ![bg right](./images/01-bgFolderSetup.png)
 
@@ -95,7 +95,7 @@ You can repeat **exactly** the same workflow on your own machine.
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Part 0 – `M:\code\` Folder
 
@@ -112,7 +112,7 @@ Target structure:
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Activity: Part 0 (Worksheet)
 
@@ -127,7 +127,7 @@ Then pause.
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ![bg right](./images/01-2-bgHelloWorld.png)
 
@@ -137,7 +137,7 @@ Then pause.
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Part 1 – COM4402 Project in PyCharm
 
@@ -154,7 +154,7 @@ Project name & location:
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Activity: Part 1 (Worksheet)
 
@@ -171,7 +171,7 @@ Wait until PyCharm finishes creating/indexing the project.
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ![bg right](./images/02-bgFirstFile.png)
 
@@ -181,7 +181,7 @@ Wait until PyCharm finishes creating/indexing the project.
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # What Is a Python File?
 
@@ -193,7 +193,7 @@ We’ll start with a very small example.
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Part 2 – `hello.py`
 
@@ -211,7 +211,7 @@ This shows:
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Activity: Part 2 (Worksheet)
 
@@ -242,7 +242,7 @@ Pause once you see the output.
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # What Is Git?
 
@@ -259,7 +259,7 @@ Think of it like an **infinite undo history** you control.
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Why Use Git in COM4402?
 
@@ -274,7 +274,7 @@ We want to see **continuous commits**, not just one big “final” commit.
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # What Is GitHub?
 
@@ -289,7 +289,7 @@ GitHub lets you:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ![bg right](./images/03-bgGitHubAccountCreation.png)
 
@@ -299,7 +299,7 @@ GitHub lets you:
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Part 3 – GitHub Account (Personal Email)
 
@@ -319,7 +319,7 @@ Save your password:
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Activity: Part 3 (Worksheet)
 
@@ -336,7 +336,7 @@ Make sure you know your password.
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ![bg right](./images/04-bgGitInitialization.png)
 
@@ -346,7 +346,7 @@ Make sure you know your password.
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Part 4 – Enable Git in Your Project
 
@@ -361,7 +361,7 @@ This:
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Activity: Part 4 (Worksheet)
 
@@ -375,7 +375,7 @@ You might notice small colour markers on files (Git tracking).
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ![bg right](./images/05-bg-GitCommit.png)
 
@@ -385,7 +385,7 @@ You might notice small colour markers on files (Git tracking).
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # What Is a Commit?
 
@@ -404,7 +404,7 @@ We want **many small commits**, not one big one.
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Part 5 – First Commit
 
@@ -415,7 +415,7 @@ We’ll record our first snapshot:
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Activity: Part 5 (Worksheet)
 
@@ -440,7 +440,7 @@ If PyCharm shows warnings, read them; for now, you can still commit.
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 ![bg right](./images/06-bg-PushToRemote.png)
 
@@ -453,7 +453,7 @@ Now we’ll create a **remote copy** of your Git repository on GitHub.
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Activity: Part 6 (Worksheet)
 
@@ -471,7 +471,7 @@ All code for this module should be saved in this **COM4402 repository**.
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 # Part 7
 
@@ -479,7 +479,7 @@ All code for this module should be saved in this **COM4402 repository**.
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Part 7 – Check on GitHub
 
@@ -492,7 +492,7 @@ You should now have:
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Activity: Part 7 (Worksheet)
 
@@ -517,7 +517,7 @@ This is now visible from **any** computer with internet.
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Working From Home: Overview
 
@@ -532,7 +532,7 @@ Same Git / PyCharm workflow, just a different folder.
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Tools to Install at Home
 
@@ -547,7 +547,7 @@ You may need:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ![bg right](./images/07-bgGitCloneAtHome.png)
 
@@ -557,7 +557,7 @@ You may need:
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Part 8 – Clone at Home
 
@@ -573,7 +573,7 @@ You can then:
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Activity: Part 8 (Worksheet)
 
@@ -591,7 +591,7 @@ You now have a local copy to work on at home.
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Part 9 – Keep Working and Syncing
 
@@ -609,7 +609,7 @@ We will see:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 # Wrap-Up & Reflection
 

@@ -15,7 +15,7 @@ size: 16:9
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Welcome Back – After the Break
 
@@ -75,7 +75,7 @@ Today we’ll **repeat** actions over many values.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Today’s Goals – `for` Loops
 
@@ -152,7 +152,7 @@ Key points:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Step 1 – Understanding `range()`
 
@@ -201,7 +201,7 @@ Here:
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Activity 1 – Simple Repetition
 
@@ -281,7 +281,7 @@ We can combine this with conditions, e.g. to count vowels.
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Activity 2 – Count Vowels in a Word
 
@@ -326,7 +326,7 @@ for n in numbers:
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Activity 3 – Total and Average
 
@@ -420,7 +420,7 @@ for n in range(5, 0, -1):
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Activity 4 – Countdown Timer
 
@@ -485,7 +485,7 @@ Stretch goal:
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Summary – Today’s Concepts
 
@@ -500,7 +500,7 @@ You learned to:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Reflection Question
 

@@ -9,15 +9,21 @@ Agent instructions live in AGENTS.md — read that before editing anything here.
 
 ```
 teaching/
-├── .vscode/                 ugm.css (the theme) + settings.json (the hook)
+├── .vscode/
+│   ├── core.css             shared layout core (@theme core)
+│   ├── ugm.css              UGM theme (@theme ugm)
+│   ├── themes/              per-domain themes (midnight-console, ...)
+│   └── settings.json        markdown.marp.themes hook
 ├── style-guide/             master-layout.md — living "copy this slide" reference
-├── shared/                  gifs images logos memes, used by any deck
+├── shared/                   gifs images logos memes, used by any deck
 ├── university/
 │   ├── BLOCK-MASTER/        scaffold — duplicate this per module
 │   ├── open-day/
 │   ├── COM4402-Programming/
 │   └── DAT7307-Programming-for-Data-Analysis/
-└── independent/             self-run teaching, own themes
+├── independent/             self-run teaching, own themes
+├── tools/build.py           batch PDF/HTML export via marp-cli
+└── tools/measure/           slide capacity measurement
 ```
 
 ## Module structure — three levels, then files

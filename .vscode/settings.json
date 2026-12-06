@@ -1,3 +1,7 @@
 {
-  "markdown.marp.themes": [".vscode/ugm.css"]
+  "markdown.marp.themes": [
+    ".vscode/core.css",
+    ".vscode/ugm.css",
+    ".vscode/themes/midnight-console.css"
+  ]
 }

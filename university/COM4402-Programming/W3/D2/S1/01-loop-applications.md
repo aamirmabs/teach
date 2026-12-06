@@ -15,7 +15,7 @@ size: 16:9
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Session Goals
 
@@ -92,7 +92,7 @@ Sample output:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Tracing Example 1
 
@@ -139,7 +139,7 @@ for i in range(1, rows + 1):
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Tracing Example 2 (First 3 Rows)
 
@@ -255,7 +255,7 @@ for row in range(1, size + 1):
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Tracing Example 3 (Row 1)
 
@@ -349,7 +349,7 @@ for r in range(size):
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Tracing Example 4 (Middle Row)
 
@@ -394,7 +394,7 @@ for i in range(1, rows + 1):
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Tracing Example 5 (Row 1 & 2)
 
@@ -491,7 +491,7 @@ for i in range(1, rows + 1):
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Tracing Example 6 (Row 1 & 2)
 
@@ -584,7 +584,7 @@ for _ in range(rows):
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Tracing Example 7 (First 3 Rows)
 
@@ -626,7 +626,7 @@ Nested loops are used for:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Summary – Today’s Concepts
 

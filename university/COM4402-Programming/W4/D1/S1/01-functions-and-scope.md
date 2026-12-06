@@ -15,7 +15,7 @@ size: 16:9
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Session Goals
 
@@ -29,7 +29,7 @@ By the end of this session, you should be able to:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## What Is a Function?
 
@@ -158,7 +158,7 @@ Notes:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Using Functions to Organise a Program
 
@@ -250,7 +250,7 @@ We can call `classify_mark()` from inside a loop for many marks.
 
 ## Why Scope Matters
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 Scope = **where** a variable is recognised.
 
@@ -281,7 +281,7 @@ print(message)  # What happens here?
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Local Scope – Key Idea
 
@@ -313,7 +313,7 @@ Here:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Global Scope – Key Idea
 
@@ -409,7 +409,7 @@ print(x)
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Activity 1 – Predict the Output
 
@@ -552,7 +552,7 @@ def show_balance(balance):
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Step 5 – Main ATM Loop Using Functions
 
@@ -611,7 +611,7 @@ Compared to one huge block:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Activity 2 – Add a Daily Limit with Scope in Mind
 
@@ -666,7 +666,7 @@ When writing functions:
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Summary – Today’s Concepts
 

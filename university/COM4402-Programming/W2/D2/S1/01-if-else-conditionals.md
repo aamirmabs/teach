@@ -17,7 +17,7 @@ size: 16:9
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Session Goals
 
@@ -48,7 +48,7 @@ This is where **`if` statements** come in.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Pseudocode: Basic Decision
 
@@ -91,7 +91,7 @@ Notes:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Activity 1 – Even or Odd
 
@@ -161,7 +161,7 @@ Python checks conditions **top to bottom**
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Activity 2 – Finer Grade Classification
 
@@ -218,7 +218,7 @@ This is called a **nested `if`**.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Pseudocode: Nested Example
 
@@ -257,7 +257,7 @@ Indentation shows **which `if` belongs to which block**.
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Activity 3 – Login System (Logic)
 
@@ -346,7 +346,7 @@ else:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Activity 4 – Login Variants (Pairs)
 
@@ -440,7 +440,7 @@ Task:
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Summary – Today’s Concepts
 
@@ -455,7 +455,7 @@ You learned to:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Reflection Question
 

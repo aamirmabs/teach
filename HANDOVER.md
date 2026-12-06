@@ -23,10 +23,12 @@ work. AGENTS.md is the standing rulebook; this is the state of play.
 
 ```
 teaching/
-  .vscode/ugm.css           the ONLY theme (16:9 only today)
-  .vscode/settings.json     markdown.marp.themes -> .vscode/ugm.css
-  style-guide/              master-layout.md, every slide class + the column grid
-  shared/                   gifs images logos memes; referenced ../../shared/ from a module
+  .vscode/core.css            layout core (@theme core) — shared by all themes
+  .vscode/ugm.css             UGM theme (@theme ugm) — token band + font import
+  .vscode/themes/             per-domain themes (midnight-console, ...)
+  .vscode/settings.json       markdown.marp.themes -> core.css, ugm.css, midnight-console.css
+  style-guide/                master-layout.md, every slide class + the column grid
+  shared/                     gifs images logos memes; referenced ../../shared/ from a module
   university/
     BLOCK-MASTER/           scaffold, cp -r per module; README explains what to rename
     open-day/               open-day-26-Feb.md (up to date), test.md (throwaway probe)
@@ -34,6 +36,7 @@ teaching/
     DAT7307-Programming-for-Data-Analysis/   full W1-W5 scaffold, welcome deck in W1/D1/S1
   independent/              empty + README describing the theme plan
   tools/build.py            batch PDF/HTML export via marp-cli
+  tools/measure/            slide capacity measurement (measure.js, chars.js, report.py)
 ```
 
   49 exportable decks in total (markdown with `marp: true`), plus ~60 scaffold
@@ -120,7 +123,7 @@ W1/D1/S1/code-w1-s1/
     a Windows Save-As or browser download dialog, or a OneDrive conflict copy.
     Disk evidence: the old COM4402 repo has 34 PDFs and zero `-1` files.
   - `bg-naples` had no leading dot for months and never worked. Fixed. Keep the dot.
-  - `pre` and `section.ugm-invert pre` must keep their text colour aligned with
+  - `pre` and `section.invert pre` must keep their text colour aligned with
     their `pre code` colour. Do not "darken the invert block" on its own — `pre
     code` is dark navy, so that would break it.
   - Marp `size:` and the CSS have no shared source of truth.
@@ -161,11 +164,17 @@ W1/D1/S1/code-w1-s1/
   - Aspect-ratio variants (9:16, 16:10, 1:1) are wanted for social video. Not
     started. Note the CSS says 16:9 in several places and front matter carries
     `size: 16:9`.
-  - Core/theme split (shared layout core + per-domain palette) is planned, not
-    done. Today it is one file with the token band at the top.
   - BLOCK-MASTER assumes 5 weeks x 2 days x 3 sessions. A third evening session is
     allowed; a module needing 3 teaching days would need the scaffold extending.
   - Nothing is pushed. Push only after Aamir confirms.
+
+Completed in this pass (2026-12-06):
+  - Phase 1: semantic variable rename, numeric grey scale, font tokens, class
+    rename (ugm-* -> default/invert/gradient/funky), tokenised hardcoded colours.
+  - Phase 2: core.css + theme files (ugm.css, midnight-console.css).
+  - Phase 3: Midnight Console dark theme (cyan/amber on navy).
+  - Phase 4: AGENTS.md, HANDOVER.md, README.md updated.
+  - tools/measure/ upgraded for multi-theme injection.
 
 ---
 

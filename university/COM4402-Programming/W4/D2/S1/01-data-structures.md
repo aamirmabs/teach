@@ -15,7 +15,7 @@ size: 16:9
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Why Do We Need Data Structures?
 
@@ -94,7 +94,7 @@ Python gives us built‑in data structures:
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## 1. Lists
 
@@ -162,7 +162,7 @@ deleted = marks.pop()  # remove last item and return it
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## List Example – Average Mark
 
@@ -186,7 +186,7 @@ Using a list:
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## 2. Tuples
 
@@ -242,7 +242,7 @@ Tuples are useful when:
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## 3. Sets
 
@@ -281,7 +281,7 @@ if "COM4402" in modules:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Set Example – Unique Names
 
@@ -299,7 +299,7 @@ print("Number of unique names:", len(unique_names))
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## 4. Dictionaries (`dict`)
 
@@ -371,7 +371,7 @@ Advantages:
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Comparison – When to Use Each?
 
@@ -443,7 +443,7 @@ With data structures:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Summary – Today’s Concepts
 

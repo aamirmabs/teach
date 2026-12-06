@@ -17,7 +17,17 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 NODE = "node"
 
 def run_node(script, *args):
-    cmd = [NODE, os.path.join(HERE, script)] + list(args)
+    # For split themes, inject core.css before the theme file
+    cmd = [NODE, os.path.join(HERE, script)]
+    # Insert core.css before --theme if the theme is not core.css itself
+    args = list(args)
+    if "--theme" in args:
+        idx = args.index("--theme")
+        theme_val = args[idx + 1] if idx + 1 < len(args) else None
+        core = os.path.join(ROOT, ".vscode", "core.css")
+        if theme_val and os.path.abspath(theme_val) != os.path.abspath(core) and os.path.exists(core):
+            args = args[:idx] + ["--theme", core] + args[idx:]
+    cmd = cmd + args
     r = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
     if r.returncode != 0:
         raise SystemExit(f"{script} failed:\n{r.stderr or r.stdout}")

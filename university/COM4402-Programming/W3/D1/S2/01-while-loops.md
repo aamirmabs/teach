@@ -17,7 +17,7 @@ size: 16:9
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Recap – Where Are We?
 
@@ -127,7 +127,7 @@ while count <= 5:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Activity 1 – Simple Counter
 
@@ -170,7 +170,7 @@ Rule of thumb:
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Example – Menu with `while`
 
@@ -236,7 +236,7 @@ Python:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Do-While Style Pattern in Python
 
@@ -274,7 +274,7 @@ Pattern:
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Example – Guess the Number (While Loop)
 
@@ -342,7 +342,7 @@ print("Total is:", total)
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Activity 3 – Average Until 0
 
@@ -398,7 +398,7 @@ but `for` is shorter when we know the range.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Activity 4 – Convert `for` to `while`
 
@@ -432,7 +432,7 @@ Checklist:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Mini Design Task – Simple Login Menu
 
@@ -454,7 +454,7 @@ Use a **do-while style** pattern for the login attempts.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Summary – Today’s Concepts
 
@@ -471,7 +471,7 @@ You learned to:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Reflection Question
 

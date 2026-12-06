@@ -15,7 +15,7 @@ size: 16:9
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Default Layout: Text & Headings
 
@@ -34,7 +34,7 @@ This is a standard content slide with the default white background and Ox Blue t
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Default Layout: Bullet Points
 
@@ -54,7 +54,7 @@ Use bullet lists for:
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Default Layout: Ordered Lists
 
@@ -73,7 +73,7 @@ Numbered lists work best for:
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Default Layout: Cards & Boxes
 
@@ -91,7 +91,7 @@ Numbered lists work best for:
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Default Layout: Two-Column Layout
 
@@ -125,7 +125,7 @@ The right side works well for:
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Layout System: The Column Grid
 
@@ -153,7 +153,7 @@ The old flex `.columns` class no longer exists. Any slide still using it renders
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Default Layout: Blockquotes
 
@@ -170,7 +170,7 @@ Blockquotes automatically render with the Cambridge left border and grey text.
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Default Layout: Tables
 
@@ -190,7 +190,7 @@ Tables use:
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Default Layout: Code & Technical Content
 
@@ -216,7 +216,7 @@ Code blocks feature:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 # Inverted Layout: High-Contrast Mode
 
@@ -233,7 +233,7 @@ Notice how the Electric Blue and Naples yellow pop against the dark background.
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 # Inverted Layout: Content with Cards
 
@@ -252,7 +252,7 @@ The inverted style is excellent for creating visual breaks and directing attenti
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 # Inverted Layout: Lists & Tables
 
@@ -271,7 +271,7 @@ Use inverted layouts strategically:
 
 ---
 
-<!-- _class: ugm-gradient -->
+<!-- _class: gradient -->
 
 # Gradient Layout: Vibrant & Dynamic
 
@@ -292,7 +292,7 @@ Use gradient slides for:
 
 ---
 
-<!-- _class: ugm-gradient -->
+<!-- _class: gradient -->
 
 # Gradient Layout: Feature Showcase
 
@@ -307,7 +307,7 @@ Use gradient slides sparingly—perhaps one every 4-5 slides—to maintain impac
 
 ---
 
-<!-- _class: ugm-gradient -->
+<!-- _class: gradient -->
 
 # Gradient Layout: Data Visualization
 
@@ -358,23 +358,23 @@ Best practices:
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Using Accent Color Classes
 
-<span class="text-ox-blue">Ox Blue text</span> for standard content
+<span class="text-primary">Ox Blue text</span> for standard content
 
-<span class="text-electric-blue">Electric Blue text</span> for highlighting technology
+<span class="text-accent-1">Electric Blue text</span> for highlighting technology
 
-<span class="text-azul">Azul text</span> for links and interactive elements
+<span class="text-accent">Azul text</span> for links and interactive elements
 
-<span class="text-cambridge">Cambridge text</span> for nature/balance concepts
+<span class="text-accent-2">Cambridge text</span> for nature/balance concepts
 
-<span class="text-naples">Naples text</span> for warmth and attention
+<span class="text-highlight">Naples text</span> for warmth and attention
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Using Background Color Classes
 
@@ -392,18 +392,18 @@ Best practices:
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Quick Style Guide
 
-### Default Layout (ugm-default)
+### Default Layout (default)
 
 - General content slides
 - Most bullet points
 - Text-heavy explanations
 - Introductions and conclusions
 
-### Inverted Layout (ugm-invert)
+### Inverted Layout (invert)
 
 - Code demonstrations
 - High-contrast emphasis
@@ -412,11 +412,11 @@ Best practices:
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Quick Style Guide
 
-### Gradient Layout (ugm-gradient)
+### Gradient Layout (gradient)
 
 - Section headers
 - Key announcements
@@ -432,7 +432,7 @@ Best practices:
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Copy This Section: Basic Content Template
 
@@ -450,7 +450,7 @@ Replace this with your own content. Keep the structure:
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Copy This Section: Card-Heavy Layout
 
@@ -480,7 +480,7 @@ Additional context or technical details. Cards are excellent for organizing mult
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Copy This Section: Two-Column Format
 
@@ -516,7 +516,7 @@ This is a paragraph of explanatory text on the right side. You can also use:
 
 ---
 
-<!-- _class: ugm-default -->
+<!-- _class: default -->
 
 # Final Tips for Effective Presentations
 
@@ -530,7 +530,7 @@ This is a paragraph of explanatory text on the right side. You can also use:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 # Questions?
 

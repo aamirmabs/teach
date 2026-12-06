@@ -15,7 +15,7 @@ size: 16:9
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Session Goals
 
@@ -46,7 +46,7 @@ We’ll look at a few volunteer examples.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## What are Your Thoughts?
 
@@ -92,7 +92,7 @@ Properties:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Example: Tea in Pseudocode
 
@@ -152,7 +152,7 @@ This matches the **Pass/Fail flowchart** you’ve seen before.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Mapping to Code (Preview)
 
@@ -223,7 +223,7 @@ To keep things consistent in COM4402:
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Recommended Pseudocode Commands
 
@@ -278,7 +278,7 @@ We’ll share a few examples after you’re done.
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Activity B – Numeric Pseudocode (Pairs)
 
@@ -314,7 +314,7 @@ You will need **chained or nested IFs**.
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Activity D – Menu Outline (Pairs)
 
@@ -392,7 +392,7 @@ Notice how each **symbol** in the flowchart maps to **one or more lines** of pse
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## In-Class Conversion Task
 
@@ -447,7 +447,7 @@ Focus on:
 
 ---
 
-<!-- _class: ugm-gradient -->
+<!-- _class: gradient -->
 
 ## Why This Practice Matters
 

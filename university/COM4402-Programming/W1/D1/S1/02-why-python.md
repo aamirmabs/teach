@@ -32,7 +32,7 @@ size: 16:9
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Let's Define: What is a Program?
 
@@ -49,7 +49,7 @@ Both need to be **exact, ordered, and unambiguous**.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Let's Define: What is a Programming Language?
 
@@ -92,7 +92,7 @@ Python is:
 
 ---
 
-<!-- _class: ugm-gradient -->
+<!-- _class: gradient -->
 
 ## Activity: Pair Work (5 mins)
 
@@ -115,7 +115,7 @@ The flask app needs to be run on local. -->
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Python Use Cases: See What’s Possible!
 
@@ -138,7 +138,7 @@ Some demos run in Google Colab – no setup needed!
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Use Case 1: Data Analysis with Pandas
 
@@ -169,7 +169,7 @@ _Show Colab running the pandas code_
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Use Case 2: Sentiment Analysis with AI
 
@@ -199,7 +199,7 @@ _Show Colab running the transformers code_
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Use Case 3: Web Apps with Flask
 
@@ -232,7 +232,7 @@ _Show PyCharm running the Flask app_
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Why These Skills Matter for Your Career
 
@@ -246,7 +246,7 @@ _Show PyCharm running the Flask app_
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## What Questions Do You Have?
 

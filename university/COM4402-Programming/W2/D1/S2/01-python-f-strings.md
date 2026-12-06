@@ -16,7 +16,7 @@ Concatenation, Escape characters and Common string methods
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Session Goals
 
@@ -76,7 +76,7 @@ Be careful: invalid input (e.g. `"abc"`) will cause an error.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Activity 1 – Simple Receipt
 
@@ -151,7 +151,7 @@ print(f"Total cost: £{price * quantity}")
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Activity 2 – Compare Styles
 
@@ -195,7 +195,7 @@ print("C:\Users\student\Documents")
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Activity 3 – Multi-line Message
 
@@ -255,7 +255,7 @@ print(f"Stripped: '{name.strip()}'")
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Activity 4 – Tidy Name
 
@@ -336,7 +336,7 @@ print(letter)
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Activity 5 – Customise the Letter
 
@@ -381,7 +381,7 @@ You have learned to:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Reflection Task
 

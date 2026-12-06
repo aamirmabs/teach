@@ -17,7 +17,7 @@ size: 16:9
 
 ---
 
-<!-- _class: ugm-funky-->
+<!-- _class: funky>
 
 ## Session Goals
 
@@ -175,7 +175,7 @@ Same idea, different syntax – `match`/`case` behaves like a modern switch.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Activity 1 – Static Menu
 
@@ -227,7 +227,7 @@ Then write the Python version using `if/elif/else`.
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Python: Static Menu Example
 
@@ -549,7 +549,7 @@ What extra check do we need for **division**?
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Activity 2 – Complete the Calculator
 
@@ -613,7 +613,7 @@ This is a more “switch-like” pattern.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Activity 3 – Small “Switch” with Dictionary (Optional)
 
@@ -633,7 +633,7 @@ This is an alternative to a long `if/elif/else` ladder.
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## When to Use Multi-way Branching?
 
@@ -651,7 +651,7 @@ In Python:
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Summary – Today’s Concepts
 

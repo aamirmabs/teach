@@ -34,7 +34,7 @@ We’re teaching different cohorts but working as **one team**.
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Expectations & Ground Rules
 
@@ -104,7 +104,7 @@ Each session mixes:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## What You’ll Learn
 
@@ -155,7 +155,7 @@ Your final **module mark** is based on A + B.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Session Roadmap (20 Sessions)
 
@@ -170,7 +170,7 @@ Your final **module mark** is based on A + B.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Session Roadmap (cont.)
 
@@ -188,7 +188,7 @@ Your final **module mark** is based on A + B.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Session Roadmap (cont.)
 
@@ -206,7 +206,7 @@ Your final **module mark** is based on A + B.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Session Roadmap (cont.)
 
@@ -223,7 +223,7 @@ Your final **module mark** is based on A + B.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Session Roadmap (cont.)
 
@@ -240,7 +240,7 @@ Your final **module mark** is based on A + B.
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## How We’ll Learn
 
@@ -283,7 +283,7 @@ Your final **module mark** is based on A + B.
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Sign up to ReadaHub (5 minutes)
 
@@ -314,7 +314,7 @@ Please have the module guide open while we review it.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Your Responsibility as Learners
 

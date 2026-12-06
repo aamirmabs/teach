@@ -16,7 +16,7 @@ Dynamic typing and Naming rules
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Session Goals
 
@@ -60,7 +60,7 @@ END
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Python: Name Greeting
 
@@ -79,7 +79,7 @@ Notes:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Activity 1 – Name & Age (Individual)
 
@@ -169,7 +169,7 @@ Run and see what Python prints.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## `input()` Always Returns a String
 
@@ -207,7 +207,7 @@ age_next_year = age + 1
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Activity 2 – Simple Calculator (Pairs)
 
@@ -302,7 +302,7 @@ What happens if you try `x + 1` after `x = "Hello"`?
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Activity 3 – Type Confusion (Whole Class)
 
@@ -442,7 +442,7 @@ Use:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Activity 4 – Rename the Variables (Pairs)
 
@@ -464,7 +464,7 @@ Example purpose: “total exam marks for two tests”.
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Activity 5 – User Profile Program
 
@@ -527,7 +527,7 @@ Check:
 
 ---
 
-<!-- _class: ugm-invert -->
+<!-- _class: invert -->
 
 ## Activity 6 – Product Cost (Pairs)
 
@@ -586,7 +586,7 @@ Try different values and see the result.
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Summary – What You Learned Today
 

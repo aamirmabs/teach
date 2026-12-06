@@ -17,7 +17,7 @@ size: 16:9
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Session 3 Goals
 
@@ -44,7 +44,7 @@ Today you'll:
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Warm-up: Transfer Your Flowcharts (30 min)
 
@@ -155,7 +155,7 @@ score >= 70?
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Bigger Problem 2: Login System (25 min)
 
@@ -191,7 +191,7 @@ After 3 fails → Account Locked
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Login System: Variable Strategy
 
@@ -336,7 +336,7 @@ You'll:
 
 ---
 
-<!-- _class: ugm-funky -->
+<!-- _class: funky -->
 
 ## Quick Reference Links
 
