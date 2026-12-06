@@ -35,18 +35,14 @@ Working branch: `first-round-fixes` (main untouched). Last updated 2026-12-06.
    - `W1/D1/S1/04-tutorial-worksheet.md`: same parts, retitle to PyCharm setup.
    - `W1/D2/S1/01-flowchart-tools.md` and `W1/D2/S1/02-flowcharts-continued.md`:
      drop "keep files in your GitHub repo" and "commit/push" checklist items.
-   - Delete the Git screenshots used only by those slides.
+   - Delete the Git screenshots used only by those slides (03 to 07 in `W1/D1/S1/images/`).
 4. **Remove live quizzes:** intro deck "Automated checks (Kahoot/Menti, MS Forms,
    GitHub Classroom)".
-5. **Move flowcharts to session 2:** `W1/D1/S1/05-flowcharts-intro.md` and its three
-   images -> `W1/D1/S2/01-flowcharts-intro.md`; practice becomes
+5. **Move flowcharts to session 2:** `W1/D1/S1/05-flowcharts-intro.md` and its four
+   images (00-running-flowgarithm, 01-basic-symbols-table, 02/03 flowcharts) -> `W1/D1/S2/01-flowcharts-intro.md`; practice becomes
    `02-flowcharts-practice.md`; fix the image path in `W1/D2/S1/02-flowcharts-continued.md`.
 6. **Clear `W1/D1/S1/code-w1-s1/`:** delete `main.py`, `source_code.py`,
    `test_atm_refactor.py` and the folder.
 7. **Setup guide folder caveat:** university labs use the `M:\code\` drive; at home,
    students choose their own folder.
-8. **Broken images:** `03-tutorial-guide.md` points to seven `images/*.png` files
-   that are not in the repo (01-bgFolderSetup, 01-2-bgHelloWorld, 02-bgFirstFile,
-   03 to 07 Git images). After step 3 only the first three remain needed; add them
-   back or drop the image tags.
-9. Update `AGENTS.md` / `README.md` examples if file names change.
+8. Update `AGENTS.md` / `README.md` examples if file names change.
