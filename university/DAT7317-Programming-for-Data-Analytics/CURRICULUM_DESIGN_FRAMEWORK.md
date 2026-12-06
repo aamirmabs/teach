@@ -1,0 +1,92 @@
+# Computing Curriculum Design Framework & Quality Evaluation Rubric
+
+**Purpose:** This is a module- and subject-agnostic reference specification for designing university computing modules, weekly plans, and granular daily lesson plans.
+
+## Instructions for Future Agents
+Before creating any new module plan, weekly syllabus, daily lesson plan, or student activity sheet in this repository:
+1. **Read this document first**, alongside `AGENTS.md` (for folder nesting, Marp themes, and file naming).
+2. **Design from all three entity perspectives** (University, Lecturer, Student) at both the **Module Level** and **Daily Plan Level**.
+3. **Follow the Mandatory Daily Plan Structure** below—always opening with the upfront **Supporting Documents & Content Specifications** manifest.
+4. **Self-score your output** using the **Quality Evaluation Metric (Section 5)** before committing. Any plan scoring below the **High Bar (80/100)** must be revised before handoff.
+
+---
+
+## 1. Entity 1 — The University / Higher Education Body Perspective
+*Focus: Governance, academic standards, constructive alignment, and defensibility.*
+
+- **Module Level:**
+  - Anchor every week and assessment component directly to the validated **Learning Outcomes (LOs)** and credit/hour allocation (e.g., 200 total hours split between scheduled online/in-person hours and independent study).
+  - Apply **selective indicative coverage**: teach core foundational skills synchronously; delegate secondary or contextual indicative topics (e.g., NoSQL, Git, ethics) to guided independent study rather than cramming lectures.
+  - Bake in **Assessment Integrity & AI Governance** from Day 1 (e.g., Category B Generative AI boundaries, mandatory disclosure statements, and scalable authentication such as MP4 screencasts or `pytest` suites).
+  - Ensure **levelness**: Level 7 (PGT) modules must progress beyond syntax into design justification, critical evaluation, and reflective practice.
+- **Daily Plan Level:**
+  - Explicitly state which LOs and Indicative Content items (IC1–IC5) the session serves.
+  - Align reading lists directly with the approved module specification (no broken or unlinked LTI assumptions).
+
+---
+
+## 2. Entity 2 — The Lecturer Perspective
+*Focus: Live delivery flow, sustainable pacing, reusability, and marking efficiency.*
+
+- **Module Level:**
+  - Apply **Graduated Scaffolding (Fading Handholding)**:
+    - *Week 1:* High handholding (~70% guided walkthroughs / 30% practice).
+    - *Week 2:* Transitional (~50% guided / 50% practice).
+    - *Weeks 3–5:* Independently managed lab time (~30% concise instruction / 70% active coding, debugging, and clinic support).
+  - Use **formal, consistent session labels** (*Part 1* and *Part 2*, never informal labels like "before/after break") and predictable weekly rhythms.
+  - Eliminate submission fatigue: avoid 10 micro-dropboxes per session; consolidate hands-on work into downloadable `.md` activity sheets backed by end-of-session solution releases.
+- **Daily Plan Level:**
+  - Open with a complete **Supporting Documents & Content Specifications** manifest so every cheat sheet, activity sheet, and solution file is scoped before writing slides.
+  - Keep cheat sheets **atomic and topic-specific** (placed right next to the concept being taught, always including a *"Common Drawbacks / Beginner Traps"* section).
+  - Include a **Chronological Lesson Flow Table** mapping every block to the 6 verticals (*Pre-Session Prep, Core Content & Walkthrough, Atomic Cheat Sheets, Tiered Activities & Solutions, Take-Home/Portfolio, Bridge to Next Session*).
+
+---
+
+## 3. Entity 3 — The Student Perspective
+*Focus: Cognitive load management, clarity, just-in-time rescue, and visible progress.*
+
+- **Module Level:**
+  - **Zero-friction onboarding:** Start with language-agnostic problem solving (everyday analogies, IPO tables, execution sheets) before introducing IDE setup and syntax.
+  - **Incremental portfolio momentum:** Every week ends with a concrete **Portfolio Milestone** so students build their summative assessment piece by piece.
+- **Daily Plan Level:**
+  - Answer *"What do I do before, during, and after class?"* at a glance.
+  - Provide **step-by-step follow-along walkthroughs** (including deliberate error-tracing exercises so tracebacks feel normal).
+  - Offer **tiered differentiation** (**Easy** for confidence, **Medium** for core competence, **Hard** for stretch) plus an **Additional Independent Practice Bank** for self-study.
+  - Release **Solution Documents** at the end of each session for immediate self-checking, and include a 5-minute **Bridge to Next Session** pre-read/setup task.
+
+---
+
+## 4. Mandatory Daily Plan Blueprint
+Every daily plan (`W<n>_D<n>_Granular_Lesson_Plan.md`) must contain these exact sections in order:
+1. **Header & Metadata** (Schedule, Delivery Mode, Scaffolding Ratio, Tooling, Aligned LOs).
+2. **Supporting Documents & Content Specifications (Upfront Manifest)** — Exact filename + extensive bulleted content spec for every cheat sheet, setup guide, activity sheet, and solution file.
+3. **Chronological Lesson Flow Table** — Block-by-block timeline mapped to the 6 verticals.
+4. **Part 1 & Part 2 Granular Teaching Content** — Talking points, code/pseudocode snippets, common drawbacks, and step-by-step follow-along walkthroughs.
+5. **Expanded Tiered Activities (Easy / Medium / Hard)** — Minimum 3 varied problems per tier.
+6. **Additional Independent Practice Bank (Take-Home)** — Minimum 3 self-study problems.
+7. **End-of-Session Solutions Summary, Portfolio Milestone & Bridge to Next Session.**
+
+---
+
+## 5. Quality Evaluation Metric & Numeric Scoring Rubric (0–100)
+
+Run this rubric against any generated module plan, weekly plan, or daily lesson plan. Score each of the **10 categories from 0 to 10**, then sum the scores for a **Total Quality Score (out of 100)**.
+
+| # | Evaluation Category | Entity | 0–3 (Weak) | 4–7 (Adequate) | 8–10 (Exemplary) | Score (/10) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | **Constructive Alignment (LOs & Spec)** | University | No LO links or misaligned topics | LOs listed but loosely tied to tasks | Every block, walkthrough, and task explicitly maps to LOs & Portfolio | ___ / 10 |
+| 2 | **Selective Indicative & FDL Balance** | University | Tries to cram 100% live or ignores independent hours | Reasonable pacing but unclear independent study | Clear split between live core teaching and guided independent study | ___ / 10 |
+| 3 | **Assessment & AI Integrity** | University | No assessment link or AI guidance | Mentions portfolio or AI briefly | Concrete weekly portfolio milestone + clear Category B AI & authentication links | ___ / 10 |
+| 4 | **Chronological Flow & Pacing** | Lecturer | Unordered topic list | Rough sequence without timing/verticals | Crisp block-by-block chronological table (Part 1 / Part 2) mapped to 6 verticals | ___ / 10 |
+| 5 | **Graduated Scaffolding Accuracy** | Lecturer | Same handholding level every week | Mentions scaffolding but tasks don't reflect it | Instruction-to-practice ratio matches the week (W1 70/30 -> W2 50/50 -> W3–5 30/70) | ___ / 10 |
+| 6 | **Upfront Supporting Docs Manifest** | Lecturer | No document list or bundled mega-handout | Lists filenames with 1-line labels | Complete upfront manifest naming atomic, topic-specific files with extensive content specs | ___ / 10 |
+| 7 | **Atomic Cheat Sheets & Drawbacks** | Student | Generic syntax copy-paste, no traps | Covers syntax with minor notes | Dedicated per-topic cheat sheets highlighting exact beginner traps & drawbacks | ___ / 10 |
+| 8 | **Walkthrough Depth & Clarity** | Student | High-level summary ("demo a script") | Partial code/steps | Full step-by-step follow-along walkthroughs (plus deliberate error-fixing where appropriate) | ___ / 10 |
+| 9 | **Tiered Variety & Self-Study Bank** | Student | 1–2 generic exercises | 1–2 per tier, limited variety | 3+ varied domain problems per tier (Easy/Medium/Hard) + 3+ take-home self-study tasks | ___ / 10 |
+| 10 | **Pre-Session Prep & Next-Session Bridge** | Student | Starts cold, ends abruptly | Basic homework note | Clear pre-session checklist, end-of-session solution release, and 5-min bridge to next class | ___ / 10 |
+
+### Sum Total & Performance Bars
+- **Total Score = Sum of Categories 1–10 (Max 100)**
+- **Low Bar (0–59) — Reject / Major Rework:** Missing core verticals, weak alignment, or insufficient detail for an agent or lecturer to execute. Do not commit.
+- **Medium Bar (60–79) — Acceptable / Needs Polish:** Structurally sound but lacks depth in problem variety, atomic cheat sheet specs, or walkthrough granularity. Revise targeted weak categories before delivery.
+- **High Bar (80–100) — Production-Ready:** Fully aligned across University, Lecturer, and Student perspectives; ready for immediate Moodle deployment or downstream agent content generation.

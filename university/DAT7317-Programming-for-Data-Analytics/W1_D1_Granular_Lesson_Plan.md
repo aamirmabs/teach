@@ -3,36 +3,72 @@
 **Schedule:** Monday, 5:00 PM (Purely Online via Zoom)  
 **Topic:** Computational Thinking, Decomposition, IPO Tables, Execution Sheets, Flowcharts & Pseudocode  
 **Scaffolding Level:** High (~70% guided walkthroughs & handholding / 30% independent practice)  
-**Aligned Outcomes:** IC1, LO1
+**Tooling:** Draw.io (or pen/paper) — 100% code-free onboarding  
+**Aligned Outcomes:** IC1, LO1 (*Formulate and justify design specifications using appropriate programming methodologies*)
 
 ---
 
-## PART 1: COMPUTATIONAL THINKING, IPO & EXECUTION SHEETS
+## 0. Supporting Documents & Content Specifications (Upfront Manifest)
 
-### 1.1 Orientation & Everyday Algorithmic Analogies
+All supporting Markdown documents for Week 1, Day 1 are listed below with exact specifications of what must be written inside each file:
+
+1. **`W1_D1_CheatSheet_IPO_and_Decomposition.md`**
+   - *Purpose:* Quick reference for breaking a word problem into Inputs, Processes, and Outputs.
+   - *Must Include:* 3-column IPO template table; 2 worked mini-examples (1 health, 1 business); checklist for spotting hidden/implicit inputs (e.g., fixed VAT rate `0.20`, consultation time `12` mins); *"Common Drawbacks"* box (putting outputs inside the Process column; forgetting units).
+2. **`W1_D1_CheatSheet_Execution_Sheets.md`**
+   - *Purpose:* Step-by-step guide to hand-tracing variable state before writing code.
+   - *Must Include:* Blank 5-column trace table template (`Step`, `Action`, `Var1`, `Var2`, `Output`); worked trace showing how values overwrite previous values; rule for testing at least 1 normal case and 1 edge case (`0` or boundary); *"Common Drawbacks"* box (updating variables out of order; skipping initialization).
+3. **`W1_D1_CheatSheet_Flowcharts.md`**
+   - *Purpose:* Atomic reference for standard flowchart symbols and layout hygiene.
+   - *Must Include:* Plain-text table of the 5 core symbols (Oval = Start/End, Parallelogram = Input/Output, Rectangle = Process, Diamond = Decision, Arrows = Flowlines); Draw.io quick-start tips; *"Common Drawbacks"* box (unlabelled Yes/No arrows on diamonds, crossing flowlines, dangling branches that never reach End, cramming two actions into one box).
+4. **`W1_D1_CheatSheet_Pseudocode.md`**
+   - *Purpose:* Atomic reference for writing structured, language-agnostic pseudocode.
+   - *Must Include:* Standard uppercase keyword bank (`START`, `END`, `INPUT`, `SET`, `IF ... THEN ... ELSE ... ENDIF`, `OUTPUT`); indentation rules; 1-to-1 comparison table showing how a flowchart shape maps to a pseudocode line; *"Common Drawbacks"* box (writing vague English prose like "calculate discount" instead of explicit formulas; mixing in premature Python syntax).
+5. **`W1_D1_Activities_Program_Design.md`**
+   - *Purpose:* Consolidated student worksheet for Day 1 in-session and take-home practice.
+   - *Must Include:* All 9 tiered problems (**E1–E3**, **M1–M3**, **H1–H3**) with clear input/output expectations, plus the 3 **Additional Independent Practice Bank** problems (`Self-Study 1–3`) and the 150-word LO1 design justification prompt.
+6. **`W1_D1_Solutions_Program_Design.md`** *(Released at end of Day 1)*
+   - *Purpose:* Self-checking answer key unlocked after students attempt the tasks.
+   - *Must Include:* Completed execution sheet tables, full structured pseudocode solutions for every Easy/Medium/Hard task, expected boundary trace outputs, and a model 150-word LO1 design justification.
+7. **`W1_Setup_PyCharm_Guide.md`** *(Bridge to Day 2)*
+   - *Purpose:* Step-by-step visual/text guide to installing Python 3 and **PyCharm** before Saturday 9:00 AM.
+   - *Must Include:* Download links for Python 3 and PyCharm Community/Professional (JetBrains educational license note); step-by-step project creation (`DAT7417_W1`); verification script (`print("Ready for Day 2")`); troubleshooting checklist for common Windows/macOS PATH issues.
+
+---
+
+## 1. Chronological Lesson Flow (Day 1)
+
+| Block | Duration | Focus | Vertical |
+| --- | --- | --- | --- |
+| **Pre-Session** | 10–15 mins | Read Module Welcome & Category B AI Policy; test Monday Zoom link | 1. Pre-Session Prep |
+| **Part 1 — Block 1** | 20 mins | Orientation + Everyday Algorithmic Analogies (Tea, Water Bottle) | 2. Core Content |
+| **Part 1 — Block 2** | 25 mins | IPO Tables & Execution Sheets + Open Atomic Cheat Sheets | 2. Core Content + 3. Cheat Sheet |
+| **Part 1 — Block 3** | 25 mins | **Walkthrough 1A:** Clinic Waiting-Time Calculator (IPO + Execution Sheet) | 2. Core Content (Walkthrough) |
+| **Break** | 15 mins | Screen break | — |
+| **Part 2 — Block 4** | 25 mins | Flowcharts + Structured Pseudocode + LO1 Justification + Cheat Sheets | 2. Core Content + 3. Cheat Sheet |
+| **Part 2 — Block 5** | 25 mins | **Walkthrough 1B:** BMI Check (IPO -> Flowchart Steps -> Pseudocode) | 2. Core Content (Walkthrough) |
+| **Part 2 — Block 6** | 35 mins | Tiered In-Session Activities (Easy / Medium / Hard) + Live Q&A | 4. Tiered Activities |
+| **Wrap-Up** | 10 mins | Release Solutions + Mandatory PyCharm Setup Bridge for Saturday | 4. Solutions + 6. Bridge |
+
+---
+
+## 2. Part 1 — Computational Thinking, IPO & Execution Sheets
+
+### 2.1 Orientation & Everyday Algorithmic Analogies
 - **Orientation:** Zero prior coding experience required; Monday 5:00 PM / Saturday 9:00 AM (+ optional 60-min support); feeds directly into **Assessment 001 Part 1 (Design Specification, 15%, LO1)**.
 - **Analogy 1 (Making Tea):** Computers cannot guess missing steps. An algorithm is finite, unambiguous, and ordered.
 - **Analogy 2 (Water Bottle Problem):** Decomposing 3.2 L into 500 ml bottles (`3200 / 500 = 6.4` -> need **7** whole bottles) shows unit conversion, division, and remainder handling.
 
-### 1.2 IPO Tables & Execution Sheets
-- **IPO Table (`W1_D1_CheatSheet_IPO_and_Decomposition.md`):** Columns for **Input**, **Process**, **Output**. *Drawback:* Forgetting implicit constants (e.g., VAT rate `0.20`).
-- **Execution Sheets (`W1_D1_CheatSheet_Execution_Sheets.md`):** Step-by-step memory trace table. Always test one **normal** case and one **edge** case (`0` or boundary).
-
-### 1.3 Walkthrough 1A: Clinic Waiting-Time Calculator
+### 2.2 Walkthrough 1A: Clinic Waiting-Time Calculator
 - **IPO:** Input `patients_ahead` -> Process `wait_time = patients_ahead * 12` -> Output `wait_time`.
 - **Trace (`patients_ahead = 4`):** Step 1 (`4`), Step 2 (`48`), Step 3 (`"Estimated wait: 48 minutes"`).
 - **Edge Case (`patients_ahead = 0`):** Motivates decision logic in Part 2.
 
 ---
 
-## PART 2: FLOWCHARTS, PSEUDOCODE & LO1 DESIGN JUSTIFICATION
+## 3. Part 2 — Flowcharts, Pseudocode & LO1 Design Justification
 
-### 2.1 Flowcharts & Structured Pseudocode
-- **Flowcharts (`W1_D1_CheatSheet_Flowcharts.md`):** Oval (Start/End), Parallelogram (Input/Output), Rectangle (Process), Diamond (Decision), Arrows. *Drawbacks:* Unlabelled Yes/No branches, dangling paths.
-- **Pseudocode (`W1_D1_CheatSheet_Pseudocode.md`):** `START`, `INPUT`, `SET`, `IF ... THEN ... ELSE ... ENDIF`, `OUTPUT`, `END`. *Drawbacks:* Vague English or premature Python syntax.
-- **LO1 Justification:** Flowcharts clarify branching for non-technical stakeholders; pseudocode maps 1-to-1 into Python code.
-
-### 2.2 Walkthrough 1B: BMI Check
+### 3.1 Walkthrough 1B: BMI Check
 ```text
 START
     INPUT weight_kg
@@ -48,7 +84,7 @@ END
 
 ---
 
-## EXPANDED TIERED IN-SESSION ACTIVITIES (`W1_D1_Activities_Program_Design.md`)
+## 4. Expanded Tiered In-Session Activities (`W1_D1_Activities_Program_Design.md`)
 
 ### Easy Tier (Foundational Tracing & Linear Flow)
 1. **E1 — Retail VAT Execution Sheet:** Hand-trace `price = 25`, `qty = 3` through `subtotal = price * qty`, `vat = subtotal * 0.20`, `total = subtotal + vat`.
@@ -67,12 +103,12 @@ END
 
 ---
 
-## ADDITIONAL INDEPENDENT PRACTICE BANK (TAKE-HOME)
+## 5. Additional Independent Practice Bank (Take-Home)
 1. **Self-Study 1 (Energy Bill Estimator):** Build an IPO table + pseudocode taking `kwh_used` and `unit_rate` plus a fixed £0.55 daily standing charge over 30 days.
 2. **Self-Study 2 (Library Late Fine):** £0.50/day for the first 7 days overdue, £1.00/day beyond 7 days. Write pseudocode and trace `days_late = 5` and `days_late = 10`.
 3. **Self-Study 3 (Spot the Bug):** Given a broken flowchart with an unlabelled decision diamond and a missing `End` node, list 3 defects and redraw it cleanly.
 
 ---
 
-## BRIDGE TO DAY 2 (BEFORE SATURDAY 9:00 AM)
-- Install **Python 3** and **PyCharm** using `W1_Setup_PyCharm_Guide.md`, create project `DAT7417_W1`, and verify `print("Ready for Day 2")` runs cleanly.
+## 6. Bridge to Day 2 (Before Saturday 9:00 AM)
+- Follow `W1_Setup_PyCharm_Guide.md` to install **Python 3** and **PyCharm**, create project `DAT7417_W1`, and verify `print("Ready for Day 2")` runs cleanly.

@@ -4,18 +4,63 @@
 **Topic:** PyCharm Setup, Variables, Data Types, PEP 8, Arithmetic Operators, `input()`, Type Casting, f-Strings & String Cleaning  
 **Scaffolding Level:** High (~70% guided walkthroughs & handholding / 30% independent practice)  
 **Tooling:** **PyCharm** (exclusively)  
-**Aligned Outcomes:** IC2, LO2
+**Aligned Outcomes:** IC2, LO2 (*Systematic understanding of programming techniques using a high-level language*)
 
 ---
 
-## PART 1: PYCHARM, VARIABLES, DATA TYPES & OPERATORS
+## 0. Supporting Documents & Content Specifications (Upfront Manifest)
 
-### 1.1 PyCharm Orientation & Core Python Basics
-- **PyCharm (`W1_D2_CheatSheet_PyCharm_Shortcuts.md`):** Project tree, editor, Run button, reading tracebacks (bottom line first).
-- **Variables & Types (`W1_D2_CheatSheet_Variables_and_Types.md`):** `int`, `float`, `str`, `bool`, `type()`, PEP 8 `snake_case`. *Drawback:* Never overwrite built-ins (`str`, `int`, `list`).
-- **Operators (`W1_D2_CheatSheet_Operators_Drawbacks.md`):** `+`, `-`, `*`, `/` (always `float`), `//`, `%`, `**`. *Drawbacks:* `"10" + "5" == "105"`, `10 / 2 == 5.0`.
+All supporting Markdown documents for Week 1, Day 2 are listed below with exact specifications of what must be written inside each file:
 
-### 1.2 Walkthrough 2A: `clinic_stats.py`
+1. **`W1_D2_CheatSheet_PyCharm_Shortcuts.md`**
+   - *Purpose:* Quick-start reference for navigating PyCharm without friction.
+   - *Must Include:* Creating a new `.py` file, running the current file (`Shift+F10` / `Ctrl+R`), opening the Run console, commenting/uncommenting lines (`Ctrl+/`), and a 3-step guide to reading a red Python **Traceback** (read bottom line first -> check line number -> inspect typo/syntax).
+2. **`W1_D2_CheatSheet_Variables_and_Types.md`**
+   - *Purpose:* Atomic reference for core Python types and PEP 8 naming.
+   - *Must Include:* Examples of `int`, `float`, `str`, `bool`, and `type()`; PEP 8 `snake_case` naming rules (valid vs. invalid identifiers); *"Common Drawbacks"* box (overwriting built-in names like `str`, `int`, `list`, `print`; case sensitivity `Total` vs `total`).
+3. **`W1_D2_CheatSheet_Operators_Drawbacks.md`**
+   - *Purpose:* Atomic reference for arithmetic operators and beginner pitfalls.
+   - *Must Include:* Full operator table (`+`, `-`, `*`, `/`, `//`, `%`, `**`) with worked examples; operator precedence (PEMDAS) and using parentheses for clarity; *"Common Drawbacks"* box (`/` always returning `float` e.g. `10 / 2 == 5.0`, `"10" + "5" == "105"` string concatenation, `TypeError` when adding `str + int`, floating-point rounding quirks).
+4. **`W1_D2_CheatSheet_Input_and_Casting.md`**
+   - *Purpose:* Atomic reference for capturing user input and converting types safely.
+   - *Must Include:* `input()` syntax; explicit casting with `int()`, `float()`, `str()`; side-by-side Wrong vs. Right examples; *"Common Drawbacks"* box (forgetting `input()` always returns `str`; `ValueError` when casting non-numeric text or decimals like `int("12.5")`).
+5. **`W1_D2_CheatSheet_FStrings.md`**
+   - *Purpose:* Dedicated quick reference solely for Python f-string formatting.
+   - *Must Include:* Basic interpolation `f"Hello {name}"`; decimal precision `:.2f`; thousands separators `:,.2f`; percentage formatting `:.1%`; column alignment (`:<20`, `:>10`); *"Common Drawbacks"* box (forgetting the leading `f`, mismatched quotes inside braces, putting commas in the wrong order).
+6. **`W1_D2_CheatSheet_String_Methods.md`**
+   - *Purpose:* Atomic reference for cleaning messy text input.
+   - *Must Include:* `.strip()`, `.lower()`, `.upper()`, `.title()`, `.replace()`, and method chaining (`input(...).strip().title()`); *"Common Drawbacks"* box (strings are immutable—calling `name.strip()` without reassigning `name = name.strip()` does nothing).
+7. **`W1_D2_Activities_Python_Basics.md`**
+   - *Purpose:* Consolidated student coding worksheet for Day 2.
+   - *Must Include:* All 9 tiered coding problems (**E1–E3**, **M1–M3**, **H1–H3**) with sample inputs and expected console outputs, plus the 4 **Additional Independent Practice Bank** tasks (`Self-Study 1–4`).
+8. **`W1_D2_Solutions_Python_Basics.md`** *(Released at end of Day 2)*
+   - *Purpose:* Self-checking PEP 8-compliant Python solutions unlocked at the end of Saturday's session.
+   - *Must Include:* Complete, commented `.py` solutions for E1–E3, M1–M3, H1–H3, and Self-Study 1–4.
+9. **`W2_PreRead_Comparison_Operators.md`** *(Bridge to Week 2)*
+   - *Purpose:* 5-minute pre-read introducing `==`, `!=`, `<`, `>`, `<=`, `>=` and boolean results (`True`/`False`) ahead of Week 2 Day 1 (Conditionals).
+
+---
+
+## 1. Chronological Lesson Flow (Day 2)
+
+| Block | Duration | Focus | Vertical |
+| --- | --- | --- | --- |
+| **Pre-Session** | 10 mins | Open PyCharm (`DAT7417_W1` project); have Day 1 pseudocode ready | 1. Pre-Session Prep |
+| **Part 1 — Block 1** | 15 mins | Guided PyCharm Tour + Open `PyCharm_Shortcuts` Cheat Sheet | 2. Core Content + 3. Cheat Sheet |
+| **Part 1 — Block 2** | 25 mins | Variables, Types, PEP 8 & Operators + Open Atomic Cheat Sheets | 2. Core Content + 3. Cheat Sheet |
+| **Part 1 — Block 3** | 25 mins | **Walkthrough 2A:** `clinic_stats.py` + Deliberate `NameError` Fix | 2. Core Content (Walkthrough) |
+| **Break** | 15 mins | Screen break | — |
+| **Part 2 — Block 4** | 25 mins | `input()`, Casting, **f-Strings** & String Cleaning + Atomic Cheat Sheets | 2. Core Content + 3. Cheat Sheet |
+| **Part 2 — Block 5** | 25 mins | **Walkthrough 2B:** `profit_calc.py` (Interactive Margin Calculator) | 2. Core Content (Walkthrough) |
+| **Part 2 — Block 6** | 35 mins | Tiered In-Session Activities (Easy / Medium / Hard) | 4. Tiered Activities |
+| **Wrap-Up** | 10 mins | Release Solutions + Week 1 Portfolio Milestone + Bridge to Week 2 | 5. Portfolio + 6. Bridge |
+| **Extended Support** | +60 mins | Optional individualised troubleshooting (PyCharm, casting, Medium/Hard tasks) | Extended Support |
+
+---
+
+## 2. Part 1 — PyCharm, Variables, Data Types & Operators
+
+### 2.1 Walkthrough 2A: `clinic_stats.py`
 ```python
 clinic_name = "Northside Health"
 patients_seen = 18
@@ -30,14 +75,9 @@ print("Clinic:", clinic_name, "| Revenue:", total_revenue, "| Avg/hr:", avg_per_
 
 ---
 
-## PART 2: USER INPUT, TYPE CASTING, f-STRINGS & STRING CLEANING
+## 3. Part 2 — User Input, Type Casting, f-Strings & String Cleaning
 
-### 2.1 `input()`, Casting, f-Strings & String Cleaning
-- **Input & Casting (`W1_D2_CheatSheet_Input_and_Casting.md`):** `input()` always returns `str`; cast with `int()` or `float()`.
-- **f-Strings (`W1_D2_CheatSheet_FStrings.md`):** `f"£{price:,.2f}"`, `f"{margin:.1%}"`, alignment `f"{item:<20}"`.
-- **String Methods (`W1_D2_CheatSheet_String_Methods.md`):** `.strip()`, `.lower()`, `.upper()`, `.title()`, `.replace()`.
-
-### 2.2 Walkthrough 2B: `profit_calc.py`
+### 3.1 Walkthrough 2B: `profit_calc.py`
 ```python
 product_name = input("Enter product name: ").strip().title()
 revenue = float(input("Enter total revenue (£): "))
@@ -51,7 +91,7 @@ print(f"\n{product_name}: Profit = £{profit:,.2f} ({margin_pct:.1f}% margin)")
 
 ---
 
-## EXPANDED TIERED IN-SESSION ACTIVITIES (`W1_D2_Activities_Python_Basics.md`)
+## 4. Expanded Tiered In-Session Activities (`W1_D2_Activities_Python_Basics.md`)
 
 ### Easy Tier (Variables, `input()`, Clean f-Strings)
 1. **E1 — Student Profile Card (`profile_card.py`):** Prompt for full name, module code, and target score; clean name with `.strip().title()` and code with `.strip().upper()`; print a 3-line f-string card.
@@ -70,14 +110,14 @@ print(f"\n{product_name}: Profit = £{profit:,.2f} ({margin_pct:.1f}% margin)")
 
 ---
 
-## ADDITIONAL INDEPENDENT PRACTICE BANK (TAKE-HOME)
-1. **Self-Study 1 — BMI Calculator in Python:** Convert Day 1's BMI pseudocode into `bmi_calc.py` (just the calculation + formatted f-string output to 1 decimal place; we add the `if` check in Week 2).
-2. **Self-Study 2 — Time Converter:** Ask for a total number of minutes (e.g., `145`) and use `//` and `%` to print `"2 hours and 25 minutes"`.
-3. **Self-Study 3 — Split the Bill:** Ask for total restaurant bill, tip percentage (e.g., `12.5`), and number of diners; print each person's share formatted to 2 decimal places.
+## 5. Additional Independent Practice Bank (Take-Home)
+1. **Self-Study 1 — BMI Calculator in Python:** Convert Day 1's BMI pseudocode into `bmi_calc.py` (calculation + formatted f-string output to 1 decimal place).
+2. **Self-Study 2 — Time Converter:** Ask for total minutes (e.g., `145`) and use `//` and `%` to print `"2 hours and 25 minutes"`.
+3. **Self-Study 3 — Split the Bill:** Ask for total restaurant bill, tip percentage, and number of diners; print each person's share to 2 decimal places.
 4. **Self-Study 4 — Debug Challenge:** Fix a 6-line script containing 3 deliberate bugs (missing `f` in an f-string, uncast `input()` string addition, and a `NameError`).
 
 ---
 
-## PORTFOLIO MILESTONE & BRIDGE TO WEEK 2
+## 6. Portfolio Milestone & Bridge to Week 2
 - **Portfolio Milestone (Week 1):** Draft **Part 1 of Assessment 001 (Design Specification, 15%)**.
-- **Bridge to Week 2:** Read `W2_PreRead_Comparison_Operators.md` (`==`, `!=`, `<`, `>`, `<=`, `>=`) before next Monday 5:00 PM.
+- **Bridge to Week 2:** Read `W2_PreRead_Comparison_Operators.md` before next Monday 5:00 PM.
