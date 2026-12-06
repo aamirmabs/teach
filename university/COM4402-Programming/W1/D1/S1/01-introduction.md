@@ -23,7 +23,7 @@ Level: HE4 • Credits: 20 • Block teaching (5 weeks)
 
 | Lecturer          | Email                                                                               |
 | ----------------- | ----------------------------------------------------------------------------------- |
-| Aamir Abbas       | [aamyear@gmail.com](mailto:aamyear@gmail.com)                                       |
+| Aamir Abbas       | [a.abbas@greatermanchester.ac.uk](mailto:a.abbas@greatermanchester.ac.uk)         |
 | Andrew Stephenson | [A.Stephenson@greatermanchester.ac.uk](mailto:A.Stephenson@greatermanchester.ac.uk) |
 
 **Office hours**
@@ -118,8 +118,8 @@ By the end of the module you will be able to:
   - Input/output
   - Decisions (if/elif/else)
   - Loops (for, while)
-  - Functions and lists
-  - Other collections (tuples, sets, dictionaries)
+  - Functions
+  - Data structures (lists, tuples, sets, dictionaries)
 
 ---
 
@@ -211,16 +211,16 @@ Your final **module mark** is based on A + B.
 
 ## Session Roadmap (cont.)
 
-**Week 4 – Functions & Lists**
+**Week 4 – Functions & Data Structures**
 
 - **Day 7:**
   - Functions with `def`
   - Parameters, return values
   - Scope & modular programming
 - **Day 8:**
-  - Lists (dynamic arrays)
-  - Indexing, slicing, iteration
-  - Common operations: `append`, `remove`, `len`
+  - Built-in data structures: lists, tuples, sets, dictionaries
+  - Accessing, modifying and looping over each
+  - Choosing the right structure for the job
 
 ---
 
@@ -228,11 +228,11 @@ Your final **module mark** is based on A + B.
 
 ## Session Roadmap (cont.)
 
-**Week 5 – Advanced Structures & Integration**
+**Week 5 – Assignment Support & Integration**
 
 - **Day 9:**
-  - Tuples, sets, dictionaries
   - Workshop practice
+  - Assignment support
 - **Day 10:**
   - Review
   - Mini‑project workshop
