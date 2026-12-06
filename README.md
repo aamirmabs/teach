@@ -1,8 +1,7 @@
 # teaching
 
 Everything taught, in one repository. Marp markdown decks, one shared theme,
-deployed to Moodle for university modules and exported to PDF/HTML for
-everything else.
+regenerated to PDF/HTML per session as needed.
 
 Agent instructions live in AGENTS.md — read that before editing anything here.
 
@@ -14,39 +13,52 @@ teaching/
 ├── style-guide/             master-layout.md — living "copy this slide" reference
 ├── shared/                  gifs images logos memes, used by any deck
 ├── university/
-│   ├── BLOCK-MASTER/        5-week block scaffold — duplicate this per module
+│   ├── BLOCK-MASTER/        scaffold — duplicate this per module
 │   ├── open-day/
-│   ├── COM4402-Programming-with-Python/
+│   ├── COM4402-Programming/
 │   └── DAT7307-Programming-for-Data-Analysis/
 └── independent/             self-run teaching, own themes
 ```
 
-## Module structure
-
-A module is weeks, days, sessions, topics — in that order:
+## Module structure — three levels, then files
 
 ```
-W1/D1/S1/01-introduction/01-introduction.md
-W1/D1/S1/02-why-python/02-why-python.md
-W1/D1/S1/code/                     ← code used in the session
-W1/D1/S2/01-flowcharts-practice/01-flowcharts-practice.md
-W1/D2/S1/01-pycharm-plugin/01-pycharm-plugin.md
+COM4402-Programming/
+  assignments/               briefs + templates, one folder per assignment
+  references/                handouts and cheat sheets (plain markdown, not decks)
+  W1/
+    D1/
+      S1/
+        01-introduction.md
+        02-why-python.md
+        03-tutorial-guide.md
+        images/
+        code-w1-s1/
+      S2/
+        01-flowcharts-practice.md
+    D2/
+      S1/
+        01-pycharm-plugin.md
+        02-flowcharts-continued.md
 ```
 
-A day normally holds two sessions (pre-lunch, post-lunch), occasionally a third.
-A session can hold several topics; each topic is a folder holding its deck and
-its own `images/`, so the topic folder is the unit you can move, export or reuse.
+  - Three levels: week / day / session. No folder per deck.
+  - Decks inside a session are numbered in teaching order: 01, 02, 03.
+  - A day normally holds two sessions (pre-lunch, post-lunch), occasionally a
+    third in the evening.
+  - The session folder is the unit you can copy, reuse or export whole.
+  - Code folders are `code-w<week>-s<session>`; images sit in `images/`.
 
 ## Starting a new module
 
 ```
-cp -r university/BLOCK-MASTER university/<CODE>-<Module-Name>
+cp -r university/BLOCK-MASTER university/<CODE>-<Short-Name>
 ```
 
-BLOCK-MASTER ships 5 weeks × 2 days × 3 sessions, each with one `01-topic`
-placeholder deck already carrying the correct front matter. Rename the topic
-folders, delete the days you do not use. There is a generator at the bottom of
-this file if you would rather regenerate the shape.
+BLOCK-MASTER ships 5 weeks × 2 days × 3 sessions with a placeholder deck in each,
+plus `assignments/` and `references/`. Its README explains exactly what to rename
+and delete. Rename the module folder to the university's code, e.g.
+`COM4402-Programming`.
 
 ## Deck front matter
 
@@ -64,7 +76,8 @@ size: 16:9
 ## Building
 
 Exports run from the VS Code Marp extension (preview sidebar → export). PDF needs
-the extension's bundled Chrome. There is no CLI build and no CI.
+the extension's bundled Chrome. No CLI, no CI. PDFs and HTML are gitignored —
+they are regenerated from the markdown, never edited.
 
 ---
 
@@ -74,7 +87,7 @@ the extension's bundled Chrome. There is no CLI build and no CI.
 for W in 1 2 3 4 5; do
   for D in 1 2; do
     for S in 1 2 3; do
-      DIR="BLOCK-MASTER/W${W}/D${D}/S${S}/01-topic"
+      DIR="BLOCK-MASTER/W${W}/D${D}/S${S}"
       mkdir -p "$DIR"
       cat > "$DIR/01-topic.md" <<EOF
 ---

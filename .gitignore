@@ -344,7 +344,7 @@ docker-compose.override.yml
 # Ruff linter cache
 .ruff_cache/
 
-# Exported slides are regenerated from the .md source. If you would rather
-# keep the repository to markdown only, uncomment the two lines below.
-# *.html
-# *.pdf
+# Exported slides are regenerated from the .md source and are never edited,
+# so they stay out of git. Un-ignore deliberately if a handout must ship.
+*.html
+*.pdf
