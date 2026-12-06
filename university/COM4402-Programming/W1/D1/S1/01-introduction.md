@@ -76,7 +76,7 @@ We will have:
 <div>
 
 - **Summative coursework** (graded)
-  - Coursework A (30%)
+  - Coursework A (30%): flowchart 15% + pseudocode 15%
   - Coursework B (70%)
   - These determine your **module mark**
 
@@ -125,7 +125,7 @@ By the end of the module you will be able to:
 
 ## Assessment Structure
 
-**Coursework A – 30%**
+**Coursework A – 30%** (flowchart 15% + pseudocode 15%)
 
 - Released **Week 1**
 - Submitted **Week 3**

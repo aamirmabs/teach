@@ -7,8 +7,6 @@ Items noted during the first round of fixes, parked for later.
       (currently outside this repo and not yet in Notion).
 
 ## Assessment (Aamir)
-- [ ] Reconcile the assessment weights. The intro deck says Coursework A 30% and
-      B 70%; `assignments/PseudocodeTemplate.txt` says the pseudocode is 15%.
 - [ ] Add the Coursework A and B briefs to `assignments/`.
 
 ## Code
