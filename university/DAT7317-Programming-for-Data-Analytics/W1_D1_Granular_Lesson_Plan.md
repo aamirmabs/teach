@@ -30,9 +30,22 @@ All supporting Markdown documents for Week 1, Day 1 are listed below with exact 
 6. **`W1_D1_Solutions_Program_Design.md`** *(Released at end of Day 1)*
    - *Purpose:* Self-checking answer key unlocked after students attempt the tasks.
    - *Must Include:* Completed execution sheet tables, full structured pseudocode solutions for every Easy/Medium/Hard task, expected boundary trace outputs, and a model 150-word LO1 design justification.
-7. **`W1_Setup_PyCharm_Guide.md`** *(Bridge to Day 2)*
-   - *Purpose:* Step-by-step visual/text guide to installing Python 3 and **PyCharm** before Saturday 9:00 AM.
-   - *Must Include:* Download links for Python 3 and PyCharm Community/Professional (JetBrains educational license note); step-by-step project creation (`DAT7417_W1`); verification script (`print("Ready for Day 2")`); troubleshooting checklist for common Windows/macOS PATH issues.
+7. **`W1_Setup_PyCharm_Guide.md`** *(Bridge to Day 2 — Expanded with Pitfalls & Official Links)*
+   - *Purpose:* Step-by-step guide to installing Python 3 and **PyCharm** before Saturday 9:00 AM.
+   - *Must Include:*
+     - **Python vs. Python 3 Distinction:** Explain why macOS/Linux terminals use `python3` / `pip3` while Windows uses `python` / `py`, and note how to do a manual install from `python.org` (checking *"Add Python to PATH"* on Windows) if installing outside PyCharm.
+     - **PyCharm Community Edition vs. Professional (Enterprise) Edition:** Explain that Community Edition is 100% free and sufficient for Weeks 1–3, while Professional (Enterprise) adds database/Jupyter/web tools and is **free for university students** via the JetBrains Educational License (`@university` email).
+     - **Project-Level Virtual Environments (`.venv`) & Common Pitfalls:**
+       - Explain that PyCharm creates a separate `.venv` per project by default (a best practice, not a bug).
+       - *Pitfall 1:* Installing packages (`pip install pytest`) into the global/system Python instead of the project `.venv` (show how to use PyCharm's **Python Packages** tool window or verify `(.venv)` appears in the PyCharm Terminal).
+       - *Pitfall 2:* Opening a subfolder or wrong interpreter causing *"No Python interpreter configured"* errors.
+       - *Pitfall 3:* Missing PATH on Windows or macOS Command Line Tools prompt.
+     - **Official PyCharm Documentation & Support Links:**
+       - [PyCharm Installation Guide](https://www.jetbrains.com/help/pycharm/installation-guide.html)
+       - [Configuring a Virtual Environment in PyCharm](https://www.jetbrains.com/help/pycharm/creating-virtual-environment.html)
+       - [JetBrains Free Educational Licenses](https://www.jetbrains.com/community/education/#students)
+       - [JetBrains / PyCharm Support Portal](https://intellij-support.jetbrains.com/hc/en-us)
+     - **Verification Step:** Create project `DAT7417_W1` and verify `print("Ready for Day 2")` runs cleanly.
 
 ---
 
