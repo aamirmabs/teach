@@ -9,8 +9,8 @@ size: 16:9
 
 <!-- _class: title -->
 
-# Pseudocode & Design Justification
-## From Diagrams to Structured, Language-Agnostic Steps
+# Structured Pseudocode & Design Justification
+## Turning Visual Flow into Readable Logic (LO1)
 
 **Week 1, Day 1 · Part 2**
 
@@ -18,83 +18,97 @@ size: 16:9
 
 <!-- _class: default -->
 
-## What Is Structured Pseudocode?
+## Where We Are Going in This Deck
 
-Pseudocode is **plain, structured English** that reads like code without tying you to a specific programming language.
-
-| Flowchart Shape | Pseudocode Keyword |
-| --- | --- |
-| Oval (Start / End) | `START` ... `END` |
-| Parallelogram (Input / Output) | `INPUT` / `OUTPUT` |
-| Rectangle (Process) | `SET variable = expression` |
-| Diamond (Decision) | `IF ... THEN ... ELSE ... ENDIF` |
+1. **Introduce** pseudocode through an everyday analogy
+2. **Learn** the 6 standard keywords used in DAT7417
+3. **Apply (Simple):** write 5-line pseudocode for the Water Bottle Packer
+4. **Apply (Complex):** translate Part 1's Clinic Invoice (with discount & VAT) into indented pseudocode
+5. **Justify:** structure a concise 250–300 word design justification for Portfolio Part 1 (LO1)
 
 ---
 
 <!-- _class: default -->
 
-## Walkthrough 1B: BMI Check in Pseudocode
+## Introduce: What Is Pseudocode?
+
+**Everyday analogy:** An **architect's written brief**—structured English halfway between a human recipe and Python.
+
+- **No syntax errors:** you don't worry about colons, brackets, or Python libraries yet.
+- **Unambiguous:** any developer can translate your pseudocode directly into Python, SQL, or Java.
+- **Indented:** indentation visually shows which lines belong inside an `IF` or a loop.
+
+---
+
+<!-- _class: default -->
+
+## Standard Pseudocode Keywords
+
+| Keyword | Purpose | Example |
+| --- | --- | --- |
+| `START` / `END` | Marks boundaries of the algorithm | `START` ... `END` |
+| `INPUT` | Captures data from the user or file | `INPUT total_ml` |
+| `SET` | Stores or calculates a variable | `SET vat = subtotal * 0.20` |
+| `IF ... THEN ... ELSE ... ENDIF` | Makes a decision | `IF visits >= 3 THEN` |
+| `WHILE` / `FOR EACH` | Repeats steps | `FOR EACH row IN sales` |
+| `OUTPUT` | Displays or saves a result | `OUTPUT grand_total` |
+
+Write keywords in **UPPERCASE** and variable names in `snake_case`.
+
+---
+
+<!-- _class: default -->
+
+## Apply (Simple): Water Bottle Packer
+
+Compare this directly with our Part 1 IPO table and straight-line flowchart:
 
 ```text
 START
-    INPUT weight_kg
-    INPUT height_m
-    SET bmi = weight_kg / (height_m * height_m)
-    IF bmi >= 25 THEN
-        OUTPUT "Elevated BMI"
-    ELSE
-        OUTPUT "Normal/Below 25"
-    ENDIF
+    INPUT total_ml
+    SET full_bottles = total_ml // 500
+    SET remainder_ml = total_ml % 500
+    OUTPUT full_bottles, remainder_ml
 END
 ```
 
-Notice the **uppercase keywords**, **clear indentation** inside `IF`/`ELSE`, and **explicit formula**—no vague phrases like *"calculate BMI"*.
+Clean, readable, and ready to become 4 lines of Python on Saturday.
 
 ---
 
 <!-- _class: default -->
 
-## Flowcharts vs Pseudocode (LO1)
+## Apply (Complex): Clinic Invoice (Discount & VAT)
 
-<div class="cols cols-2-eq">
-<div class="card accent-azul">
+Now translate Part 1's **Clinic Invoice** (10% discount for 3+ visits, then 20% VAT):
 
-### Flowcharts Excel At
-- High-level overview of branches and loops
-- Communicating logic to non-programmers
-- Spotting dead ends visually
+```text
+START
+    INPUT visits, fee
+    SET base = visits * fee
+    IF visits >= 3 THEN
+        SET subtotal = base * 0.90
+    ELSE
+        SET subtotal = base
+    ENDIF
+    SET vat_amount = subtotal * 0.20
+    SET grand_total = subtotal + vat_amount
+    OUTPUT subtotal, vat_amount, grand_total
+END
+```
 
-</div>
-<div class="card accent-cambridge">
-
-### Pseudocode Excels At
-- Fast to write, edit, and version
-- Close 1-to-1 translation into Python
-- Handling detailed formulas and nested rules cleanly
-
-</div>
-</div>
-
----
-
-<!-- _class: default -->
-
-## Justifying Your Design Choices (LO1)
-
-At Level 7, **showing a diagram is not enough**—you must justify *why* your design fits the problem.
-
-A strong 150–300 word justification answers:
-1. **Why this representation?** (e.g., flowchart for stakeholder clarity, pseudocode for direct Python translation)
-2. **How did you handle edge cases?** (e.g., `bmi == 25.0`, `patients_ahead == 0`, negative inputs)
-3. **Why this ordering of conditions?** (e.g., checking the highest threshold first to avoid unreachable branches)
+Notice how **indentation** makes the `IF / ELSE` branch unmistakable.
 
 ---
 
 <!-- _class: invert -->
 
-## Common Drawbacks to Avoid
+## Justifying Your Design Choices (LO1 — 250–300 Words)
 
-- Writing vague prose (`"apply the discount"`) instead of explicit formulas (`SET total = order_total * 0.90`)
-- Mixing in premature Python syntax (`def`, `print()`, `elif`)
-- Forgetting `ENDIF` or inconsistent indentation
-- Describing *what* your flowchart shows instead of justifying *why* you designed it that way
+For **Portfolio Part 1**, you don't just submit a diagram—you **justify** why you designed it that way:
+
+1. **Inputs & Abstraction:** Why did you choose these specific inputs and ignore others?
+2. **Control Flow:** Why did you use a flowchart, pseudocode, and `IF / ELSE` branches here?
+3. **Edge Cases & Validation:** What happens if a user enters `0`, a negative number, or blank text?
+
+> Next deck: today's **Tiered Design Activities** and your **PyCharm Setup Bridge** to Saturday.

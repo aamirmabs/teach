@@ -18,7 +18,21 @@ size: 16:9
 
 <!-- _class: default -->
 
-## Why Draw Flowcharts?
+## Where We Are Going in This Deck
+
+1. **Introduce** why visualising logic beats guessing in code
+2. **Learn** the 5 essential flowchart symbols
+3. **Recollect & Apply (Simple):** turn Part 1's Water Bottle Packer into a straight-line flowchart
+4. **Apply (Complex):** add a `Yes` / `No` decision diamond for the BMI Check
+5. **Check:** spot common layout bugs before drawing your own
+
+---
+
+<!-- _class: default -->
+
+## Introduce: Flowcharts as a Visual Map
+
+**Everyday analogy:** A **troubleshooting diagram** (e.g. *"Is the router plugged in? Yes → check Wi-Fi; No → plug it in"*).
 
 <div class="cols cols-2-eq">
 <div>
@@ -50,7 +64,26 @@ size: 16:9
 
 <!-- _class: default -->
 
-## Worked Example: BMI Check Flowchart
+## Recollect & Apply (Simple): Water Bottle Packer
+
+Remember our **Part 1 IPO** for packing `500 ml` bottles? With no decisions, the flowchart is a clean **straight line**:
+
+1. **Oval:** `START`
+2. **Parallelogram:** `INPUT total_ml`
+3. **Rectangle:** `full_bottles = total_ml // 500`
+4. **Rectangle:** `remainder_ml = total_ml % 500`
+5. **Parallelogram:** `OUTPUT full_bottles, remainder_ml`
+6. **Oval:** `END`
+
+One arrow in, one arrow out—every step flows top to bottom.
+
+---
+
+<!-- _class: default -->
+
+## Apply (Complex): BMI Check Flowchart
+
+Now we add a **Decision diamond** so the flow branches based on a condition:
 
 <div class="cols cols-2-eq">
 <div>
@@ -59,7 +92,7 @@ size: 16:9
 1. `START`
 2. `INPUT weight_kg, height_m`
 3. `SET bmi = weight_kg / (height_m * height_m)`
-4. Decision: `bmi >= 25?`
+4. **Diamond:** `bmi >= 25?`
    - **Yes:** `OUTPUT "Elevated BMI"`
    - **No:** `OUTPUT "Normal / Below 25"`
 5. `END`
@@ -79,11 +112,13 @@ size: 16:9
 
 <!-- _class: invert -->
 
-## Layout Hygiene & Common Drawbacks
+## Layout Hygiene & Quick Check
 
 - **Unlabelled decision arrows:** always label both `Yes` and `No` exits from a diamond
 - **Dangling branches:** every path must reconnect and reach `END`
 - **Crossing flowlines:** rearrange boxes so arrows stay clean and readable
 - **Overloaded boxes:** one action per rectangle—never cram three steps into one box
+
+**Quick Check:** If a diamond has only a `Yes` arrow and no `No` arrow, what happens when the condition is `False`?
 
 > Next deck: writing **Structured Pseudocode** and justifying your design choices (LO1).

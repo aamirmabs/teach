@@ -1,7 +1,7 @@
 ---
 marp: true
 header: "**University of Greater Manchester** (DAT7417: Programming for Data Analytics)"
-footer: "W1 · D1 · S2 — Activities & Bridge to Day 2"
+footer: "W1 · D1 · S2 — Activities & PyCharm Bridge"
 paginate: true
 theme: ugm
 size: 16:9
@@ -10,7 +10,7 @@ size: 16:9
 <!-- _class: title -->
 
 # Tiered Activities & Bridge to Day 2
-## Putting Program Design into Practice
+## Putting Today's Design Toolkit into Practice
 
 **Week 1, Day 1 · Part 2**
 
@@ -18,33 +18,46 @@ size: 16:9
 
 <!-- _class: default -->
 
-## Today's Tiered Activities
+## Your 4-Step Design Workflow Today
 
-Open the **Week 1 Day 1 Program Design Activities** PDF and work through the tiers at your own pace:
+For every problem you tackle today, follow the exact arc we practised:
+
+1. **IPO Table** — list Inputs, Processes, and Outputs
+2. **Execution Sheet** — dry-run 1–2 test cases on paper
+3. **Flowchart** — sketch the visual control flow (Draw.io, FlowRun, or paper)
+4. **Pseudocode** — write clean, indented keywords
+
+Start with **Easy** to build speed, then move to **Medium** and **Hard**.
+
+---
+
+<!-- _class: default -->
+
+## Today's Tiered Activities
 
 <div class="cols cols-3">
 <div class="card accent-cambridge">
 
-### Easy (Confidence)
-- **E1:** Retail VAT Execution Sheet
-- **E2:** Kilometres to Miles Flowchart
-- **E3:** Attendance % IPO & Pseudocode
+### Easy
+- **E1:** Currency Converter (IPO + Pseudocode)
+- **E2:** Simple Age Verification (Flowchart)
+- **E3:** Weekly Study Hours Total
 
 </div>
 <div class="card accent-azul">
 
-### Medium (Core)
-- **M1:** Blood Pressure Alert
-- **M2:** Pass/Fail Exam Checker
-- **M3:** Pharmacy Low-Stock Alert
+### Medium
+- **M1:** Clinic Discount & VAT (Flowchart + Trace)
+- **M2:** Student Pass/Fail/Distinction Grader
+- **M3:** Water Bottle Packer (Full 4-Step Pack)
 
 </div>
 <div class="card accent-naples">
 
-### Hard (Stretch + LO1)
-- **H1:** Retail Billing & Delivery + 150-word justification
-- **H2:** Clinic Triage Priority
-- **H3:** Fraud Risk Flagging
+### Hard
+- **H1:** Hospital Triage Priority Router
+- **H2:** Multi-Tier Electricity Bill Calculator
+- **H3:** LO1 Design Justification Draft (250 words)
 
 </div>
 </div>
@@ -53,34 +66,24 @@ Open the **Week 1 Day 1 Program Design Activities** PDF and work through the tie
 
 <!-- _class: default -->
 
-## How to Work During Lab Time
+## Portfolio Part 1 Milestone (Revised Dates)
 
-- Start with **Easy** if this is brand new, or jump straight to **Medium** if you feel confident
-- Test your flowcharts in **FlowRun** or draw them in **Draw.io**
-- Use the **IPO**, **Execution Sheets**, **Flowcharts**, and **Pseudocode** PDF cheat sheets alongside your work
-- Ask questions in the Zoom chat or unmute anytime—live Q&A is open
-- The **Solutions PDF** will be unlocked at the end of the session for self-checking
+- **Released:** Saturday, **12 December 2026** (end of Week 1)
+- **Submitted:** Saturday, **19 December 2026** (end of Week 2)
+- **Weight:** 15% (LO1 — Flowchart/Pseudocode + 250–300 word design justification)
 
----
-
-<!-- _class: default -->
-
-## Before Saturday (12 December 2026, 9:00 AM)
-
-Saturday is our first live coding session in **PyCharm**. Complete these steps before class:
-
-1. Read the **PyCharm Setup Guide** PDF
-2. Install **Python 3** and **PyCharm** (Community Edition is free and sufficient)
-3. Create a project named `DAT7417_W1`
-4. Run `print("Ready for Day 2")` and confirm it prints cleanly with no errors
-5. Optional: try the 3 take-home self-study problems on the Activities PDF
+You will receive formative feedback after submission so you can strengthen your design before building Part 2.
 
 ---
 
 <!-- _class: invert -->
 
-## See You Saturday at 9:00 AM
+## Bridge to Saturday (12 Dec 2026, 9:00 AM)
 
-- **Today's win:** You can decompose a problem, trace it on paper, map it in a flowchart, and write structured pseudocode
-- **Next session (12 Dec 2026):** PyCharm tour, variables, data types, arithmetic operators, `input()`, and f-strings
-- **Stuck on PyCharm install?** Post a screenshot in the Moodle forum before Saturday or join the optional 60-minute support hour
+Before Saturday's live coding session, complete the **PyCharm Setup Guide** PDF:
+
+1. Install **Python 3.11+** (Windows users: tick **"Add python.exe to PATH"**)
+2. Install **PyCharm Community Edition** (free)
+3. Create a project named `DAT7417_W1` and run `print("Hello DAT7417")`
+
+> Stuck on installation? Bring your laptop to the start of Saturday's session or stay for the **+60-minute support hour**.
