@@ -1,7 +1,7 @@
----
+﻿---
 marp: true
 header: "**University of Greater Manchester** (DAT7417: Programming for Data Analytics)"
-footer: "W1 · D1 · S2 — Activities & PyCharm Bridge"
+footer: "W1 · D1 · S2 - Activities & PyCharm Bridge"
 paginate: true
 theme: ugm
 size: 16:9
@@ -22,10 +22,10 @@ size: 16:9
 
 For every problem you tackle today, follow the exact arc we practised:
 
-1. **IPO Table** — list Inputs, Processes, and Outputs
-2. **Execution Sheet** — dry-run 1–2 test cases on paper
-3. **Flowchart** — sketch the visual control flow (Draw.io, FlowRun, or paper)
-4. **Pseudocode** — write clean, indented keywords
+1. **IPO Table** - list Inputs, Processes, and Outputs
+2. **Execution Sheet** - dry-run 1–2 test cases on paper
+3. **Flowchart** - sketch the visual control flow (Draw.io, FlowRun, or paper)
+4. **Pseudocode** - write clean, indented keywords
 
 Start with **Easy** to build speed, then move to **Medium** and **Hard**.
 
@@ -70,7 +70,7 @@ Start with **Easy** to build speed, then move to **Medium** and **Hard**.
 
 - **Released:** Saturday, **12 December 2026** (end of Week 1)
 - **Submitted:** Saturday, **19 December 2026** (end of Week 2)
-- **Weight:** 15% (LO1 — Flowchart/Pseudocode + 250–300 word design justification)
+- **Weight:** 15% (LO1 - Flowchart/Pseudocode + 250–300 word design justification)
 
 You will receive formative feedback after submission so you can strengthen your design before building Part 2.
 

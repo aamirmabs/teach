@@ -1,7 +1,7 @@
----
+﻿---
 marp: true
 header: "**University of Greater Manchester** (DAT7417: Programming for Data Analytics)"
-footer: "W1 · D1 · S1 — Computational Thinking & Algorithms"
+footer: "W1 · D1 · S1 - Computational Thinking & Algorithms"
 paginate: true
 theme: ugm
 size: 16:9
@@ -18,27 +18,27 @@ size: 16:9
 
 <!-- _class: default -->
 
-## Activity — Analogy 1: Make a Cup of Tea (5–10 mins)
+## Activity - Analogy 1: Make a Cup of Tea (5–10 mins)
 
 Grab a pen or open a blank note and **write a step-by-step recipe** to make a cup of tea.
 
 - Assume your reader has **never** made tea before.
 - Write down every step in order from start to finish.
-- Keep it short (6–10 steps)—we will test a few instructions together in 5 minutes!
+- Keep it short (6–10 steps) - we will test a few instructions together in 5 minutes!
 
 ---
 
 <!-- _class: default -->
 
-## Debrief — Why Vague Instructions Break
+## Debrief - Why Vague Instructions Break
 
 <div class="cols cols-2-eq">
 <div class="card accent-naples">
 
 ### Vague Human Instructions
-- *"Boil the kettle"* — is there water in it?
-- *"Add milk"* — how much? Whole, oat, or 2 litres?
-- *"Let it brew"* — for 3 seconds or 3 hours?
+- *"Boil the kettle"* - is there water in it?
+- *"Add milk"* - how much? Whole, oat, or 2 litres?
+- *"Let it brew"* - for 3 seconds or 3 hours?
 
 </div>
 <div class="card accent-cambridge">
@@ -52,7 +52,7 @@ Grab a pen or open a blank note and **write a step-by-step recipe** to make a cu
 </div>
 </div>
 
-Computers follow instructions **literally**—an **algorithm** is a finite, unambiguous sequence of steps.
+Computers follow instructions **literally** - an **algorithm** is a finite, unambiguous sequence of steps.
 
 ---
 
@@ -62,7 +62,7 @@ Computers follow instructions **literally**—an **algorithm** is a finite, unam
 
 - **Human directions:** *"Turn left after the big red shop, then go a bit further."*
 - **Algorithmic GPS:** *"In 200 metres, turn left onto Deane Road. Continue for 1.4 km."*
-- Good algorithms eliminate guesswork so **any** person—or Python—gets the exact same result every time.
+- Good algorithms eliminate guesswork so **any** person - or Python - gets the exact same result every time.
 
 ---
 
@@ -93,9 +93,9 @@ We will **revisit both problems** at the end to see all 4 pillars in action.
 
 <!-- _class: default -->
 
-## Pillar 1: Decomposition — Everyday Analogy
+## Pillar 1: Decomposition - Everyday Analogy
 
-**Real-life idea:** You don't "clean the entire house" in one giant action—you break it into **kitchen, living room, bathroom, bedroom**, and tackle one room at a time.
+**Real-life idea:** You don't "clean the entire house" in one giant action - you break it into **kitchen, living room, bathroom, bedroom**, and tackle one room at a time.
 
 - Big, intimidating problems become manageable when split into smaller, independent sub-tasks.
 - Each sub-task can be solved, checked, and even delegated separately.
@@ -104,7 +104,7 @@ We will **revisit both problems** at the end to see all 4 pillars in action.
 
 <!-- _class: default -->
 
-## Pillar 1: Decomposition — Programming Perspective
+## Pillar 1: Decomposition - Programming Perspective
 
 In software and data analytics, **decomposition** means breaking a program into smaller, focused modules or functions:
 
@@ -120,7 +120,7 @@ Each piece is easier to write, test, and fix when something breaks.
 
 <!-- _class: default -->
 
-## Pillar 2: Pattern Recognition — Everyday Analogy
+## Pillar 2: Pattern Recognition - Everyday Analogy
 
 **Real-life idea:** After commuting for a week, you notice that **the 8:15 AM bus is always 10 minutes late on rainy Mondays**.
 
@@ -131,7 +131,7 @@ Each piece is easier to write, test, and fix when something breaks.
 
 <!-- _class: default -->
 
-## Pillar 2: Pattern Recognition — Programming Perspective
+## Pillar 2: Pattern Recognition - Programming Perspective
 
 In programming, **pattern recognition** means spotting repeated logic so you can automate it with **loops** or **reusable functions**:
 
@@ -143,9 +143,9 @@ In programming, **pattern recognition** means spotting repeated logic so you can
 
 <!-- _class: default -->
 
-## Pillar 3: Abstraction — Everyday Analogy
+## Pillar 3: Abstraction - Everyday Analogy
 
-**Real-life idea:** Look at the **London Underground map**. It hides exact street distances, river curves, and building heights—keeping **only** station names, lines, and interchanges.
+**Real-life idea:** Look at the **London Underground map**. It hides exact street distances, river curves, and building heights - keeping **only** station names, lines, and interchanges.
 
 - **Abstraction** means filtering out irrelevant noise so you can focus on the details that actually matter for your decision.
 
@@ -153,7 +153,7 @@ In programming, **pattern recognition** means spotting repeated logic so you can
 
 <!-- _class: default -->
 
-## Pillar 3: Abstraction — Programming Perspective
+## Pillar 3: Abstraction - Programming Perspective
 
 In data analytics, **abstraction** means choosing which fields (variables/columns) to keep and which to ignore:
 
@@ -164,9 +164,9 @@ In data analytics, **abstraction** means choosing which fields (variables/column
 
 <!-- _class: default -->
 
-## Pillar 4: Algorithmic Design — Everyday Analogy
+## Pillar 4: Algorithmic Design - Everyday Analogy
 
-**Real-life idea:** A **flat-pack furniture manual** or **emergency evacuation plan**—a clear, ordered sequence of steps with clear `if / then` branches when a condition occurs.
+**Real-life idea:** A **flat-pack furniture manual** or **emergency evacuation plan** - a clear, ordered sequence of steps with clear `if / then` branches when a condition occurs.
 
 - Order matters: you must put the socks on *before* the shoes.
 - Every branch must have a clear next step.
@@ -175,7 +175,7 @@ In data analytics, **abstraction** means choosing which fields (variables/column
 
 <!-- _class: default -->
 
-## Pillar 4: Algorithmic Design — Programming Perspective
+## Pillar 4: Algorithmic Design - Programming Perspective
 
 In programming, **algorithmic design** means writing the exact step-by-step recipe (via **IPO tables**, **flowcharts**, and **pseudocode**) *before* opening PyCharm:
 

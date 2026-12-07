@@ -1,4 +1,4 @@
-# Week 4, Day 2 — Granular Lesson Plan & Expanded Problem Bank
+﻿# Week 4, Day 2 - Granular Lesson Plan & Expanded Problem Bank
 **Module:** DAT7417: Programming for Data Analytics (Purely Online / FDL)  
 **Schedule:** Saturday, 9:00 AM (+ Optional 60-Minute Individualised Support)  
 **Topic:** Google Colab Setup, NumPy Basics & Pandas Loading and Data Cleaning (including loading from SQLite)  
@@ -18,13 +18,13 @@
    - *Must Include:* **Analogy:** a DataFrame is an Excel sheet you can program; cleaning is tidying a messy sign-up form. Table: Excel action vs Pandas call. **Progressive Applications:** (1) `pd.read_csv()`, `.head()`, `.info()`, `.describe()` -> (2) `pd.read_sql_query()` from your SQLite file -> (3) `.isna().sum()`, `dropna`, `fillna` -> (4) `drop_duplicates`, `.str.strip().str.title()`, `astype`, `pd.to_datetime` -> (5) filtering with `loc`, derived columns, `to_csv`. *Common Drawbacks* box: forgetting to assign the result back (`df = df.dropna()`); dropping rows without counting them; `fillna(0)` hiding missing data; dates left as text.
 3. **`W4_D2_Starter_Colab.zip`** *(Exclude `.venv/`)*
    - *Must Include:* `starter_notebook.ipynb` with `# TODO` cells and self-check `assert` cells (the Colab equivalent of the `pytest` standard), `data/messy_students.csv`, `data/clinic.db`, and a short README on uploading files to Colab.
-4. **`W4_D2_Portfolio_Dataset_Guide.md`** — how to choose a dataset for **Part 3** (size, a mix of numeric and category columns, some real mess, no sensitive personal data), with five suggested sources and a checklist.
-5. **`W4_D2_Activities_Pandas_Cleaning.md`** — 9 tiered problems (**E1–E3**, **M1–M3**, **H1–H3**) + 4 **Self-Study** tasks.
+4. **`W4_D2_Portfolio_Dataset_Guide.md`** - how to choose a dataset for **Part 3** (size, a mix of numeric and category columns, some real mess, no sensitive personal data), with five suggested sources and a checklist.
+5. **`W4_D2_Activities_Pandas_Cleaning.md`** - 9 tiered problems (**E1–E3**, **M1–M3**, **H1–H3**) + 4 **Self-Study** tasks.
 6. **`W4_D2_Solutions_Pandas_Cleaning.ipynb`** *(Released at end of Day 2)*
 7. **Self-Study Support Packs** *(not taught live; part of the syllabus)*:
-   - **`W4_D2_SelfStudy_NumPy_Next_Steps.md`** — boolean masks, `np.where`, `np.nan` and simple statistics, with worked examples and 8 practice tasks with answers.
-   - **`W5_SelfStudy_NoSQL_and_Ethics_Pack.md`** — a two-page overview plus three short readings. It covers relational vs document data (one patient record as nested JSON beside three SQL tables), UK GDPR principles in plain terms, anonymisation vs pseudonymisation, bias, and sustainable data practice. It ends with five reflection prompts, one for each Part 4 theme. About 45 minutes in total.
-8. **`W5_D1_PreRead_Matplotlib_Seaborn.md`** *(Bridge to Week 5)* — 5-minute pre-read on chart types and what makes a chart honest.
+   - **`W4_D2_SelfStudy_NumPy_Next_Steps.md`** - boolean masks, `np.where`, `np.nan` and simple statistics, with worked examples and 8 practice tasks with answers.
+   - **`W5_SelfStudy_NoSQL_and_Ethics_Pack.md`** - a two-page overview plus three short readings. It covers relational vs document data (one patient record as nested JSON beside three SQL tables), UK GDPR principles in plain terms, anonymisation vs pseudonymisation, bias, and sustainable data practice. It ends with five reflection prompts, one for each Part 4 theme. About 45 minutes in total.
+8. **`W5_D1_PreRead_Matplotlib_Seaborn.md`** *(Bridge to Week 5)* - 5-minute pre-read on chart types and what makes a chart honest.
 
 ---
 
@@ -42,11 +42,11 @@
 | Block | Duration | Focus | Vertical |
 | --- | --- | --- | --- |
 | **Pre-Session** | 10 mins | Read `W4_D2_PreRead_Google_Colab_and_Pandas.md`; sign in to Colab; upload the starter notebook | 1. Pre-Session Prep |
-| **Part 1 — Block 1** | 20 mins | Colab tour (10 min) + short NumPy demo (10 min) + **Walkthrough 10A** | 2. Core Content + 3. Cheat Sheet |
-| **Part 1 — Block 2** | 50 mins | Independent lab: `E1–E3`, `M1` + live Q&A | 4. Tiered Activities |
-| **Break** | 15 mins | Screen break | — |
-| **Part 2 — Block 3** | 20 mins | Load CSV and SQLite into DataFrames; inspect; nulls and duplicates + **Walkthrough 10B** | 2. Core Content + 3. Cheat Sheet |
-| **Part 2 — Block 4** | 55 mins | Independent lab: `M2–M3`, `H1–H3` on your portfolio data + live Q&A | 4. Tiered Activities |
+| **Part 1 - Block 1** | 20 mins | Colab tour (10 min) + short NumPy demo (10 min) + **Walkthrough 10A** | 2. Core Content + 3. Cheat Sheet |
+| **Part 1 - Block 2** | 50 mins | Independent lab: `E1–E3`, `M1` + live Q&A | 4. Tiered Activities |
+| **Break** | 15 mins | Screen break | - |
+| **Part 2 - Block 3** | 20 mins | Load CSV and SQLite into DataFrames; inspect; nulls and duplicates + **Walkthrough 10B** | 2. Core Content + 3. Cheat Sheet |
+| **Part 2 - Block 4** | 55 mins | Independent lab: `M2–M3`, `H1–H3` on your portfolio data + live Q&A | 4. Tiered Activities |
 | **Wrap-Up** | 10 mins | Release Solutions + Self-Study packs + Portfolio Milestone + Bridge to Week 5 | 4. Solutions + 5. Portfolio + 6. Bridge |
 | **Extended Support** | +60 mins | Optional individualised troubleshooting (Colab, uploads, Pandas errors, choosing a dataset) | Extended Support |
 
@@ -98,27 +98,27 @@ conn.close()
 ## 4. Expanded Tiered Activities (`W4_D2_Activities_Pandas_Cleaning.md`)
 
 ### Easy Tier (Arrays and First DataFrame)
-1. **E1 — Price Uplift:** Apply 20% VAT to a NumPy array of prices and print the largest value.
-2. **E2 — First Look:** Load `messy_students.csv` and report row count, column types and missing values per column.
-3. **E3 — Tidy Text:** Strip whitespace and standardise capitalisation in the `name` and `course` columns.
+1. **E1 - Price Uplift:** Apply 20% VAT to a NumPy array of prices and print the largest value.
+2. **E2 - First Look:** Load `messy_students.csv` and report row count, column types and missing values per column.
+3. **E3 - Tidy Text:** Strip whitespace and standardise capitalisation in the `name` and `course` columns.
 
 ### Medium Tier (Nulls, Duplicates, Types)
-1. **M1 — Missing Scores:** Convert `score` to numeric, count the bad entries, and fill them with the median. Justify the choice in one sentence.
-2. **M2 — Duplicate Hunt:** Find duplicate student IDs, keep the latest record, and report how many rows were removed.
-3. **M3 — Dates and Derived Column:** Convert `enrolled` to dates and add `days_enrolled` using a fixed reference date.
+1. **M1 - Missing Scores:** Convert `score` to numeric, count the bad entries, and fill them with the median. Justify the choice in one sentence.
+2. **M2 - Duplicate Hunt:** Find duplicate student IDs, keep the latest record, and report how many rows were removed.
+3. **M3 - Dates and Derived Column:** Convert `enrolled` to dates and add `days_enrolled` using a fixed reference date.
 
 ### Hard Tier (Pipelines on Real Data)
-1. **H1 — SQL to DataFrame:** Load `appointments` and `patients` with `pd.read_sql_query()`, merge them, and report the average wait by postcode area.
-2. **H2 — Cleaning Function:** Wrap your cleaning steps in `clean_students(df)` returning a new DataFrame, then run the supplied self-check cells.
-3. **H3 — Your Portfolio Dataset:** Clean the dataset for your **Part 3** notebook, keep a short markdown log of every change, and export `clean_data.csv`.
+1. **H1 - SQL to DataFrame:** Load `appointments` and `patients` with `pd.read_sql_query()`, merge them, and report the average wait by postcode area.
+2. **H2 - Cleaning Function:** Wrap your cleaning steps in `clean_students(df)` returning a new DataFrame, then run the supplied self-check cells.
+3. **H3 - Your Portfolio Dataset:** Clean the dataset for your **Part 3** notebook, keep a short markdown log of every change, and export `clean_data.csv`.
 
 ---
 
 ## 5. Additional Independent Practice Bank (Take-Home)
-1. **Self-Study 1 — NumPy Next Steps:** Work through `W4_D2_SelfStudy_NumPy_Next_Steps.md`.
-2. **Self-Study 2 — Before and After:** Show row counts and missing-value counts before and after cleaning in a small table.
-3. **Self-Study 3 — Outlier Check:** Use `.describe()` and a simple rule (values beyond 1.5 times the interquartile range) to list suspicious rows.
-4. **Self-Study 4 — NoSQL and Ethics Pack:** Read `W5_SelfStudy_NoSQL_and_Ethics_Pack.md` and write 3 sentences for each reflection prompt.
+1. **Self-Study 1 - NumPy Next Steps:** Work through `W4_D2_SelfStudy_NumPy_Next_Steps.md`.
+2. **Self-Study 2 - Before and After:** Show row counts and missing-value counts before and after cleaning in a small table.
+3. **Self-Study 3 - Outlier Check:** Use `.describe()` and a simple rule (values beyond 1.5 times the interquartile range) to list suspicious rows.
+4. **Self-Study 4 - NoSQL and Ethics Pack:** Read `W5_SelfStudy_NoSQL_and_Ethics_Pack.md` and write 3 sentences for each reflection prompt.
 
 ---
 

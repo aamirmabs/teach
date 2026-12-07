@@ -1,7 +1,7 @@
----
+﻿---
 marp: true
 header: "**University of Greater Manchester** (DAT7417: Programming for Data Analytics)"
-footer: "W1 · D1 · S2 — Flowcharts"
+footer: "W1 · D1 · S2 - Flowcharts"
 paginate: true
 theme: ugm
 size: 16:9
@@ -45,8 +45,8 @@ size: 16:9
 <div class="card accent-azul">
 
 ### Tools You Can Use Today
-- **Draw.io** (`app.diagrams.net`) — quick drag-and-drop diagramming
-- **FlowRun** — build and **run** flowcharts directly in your browser to test your logic live
+- **Draw.io** (`app.diagrams.net`) - quick drag-and-drop diagramming
+- **FlowRun** - build and **run** flowcharts directly in your browser to test your logic live
 - Pen and paper for fast rough sketches
 
 </div>
@@ -75,7 +75,7 @@ Remember our **Part 1 IPO** for packing `500 ml` bottles? With no decisions, the
 5. **Parallelogram:** `OUTPUT full_bottles, remainder_ml`
 6. **Oval:** `END`
 
-One arrow in, one arrow out—every step flows top to bottom.
+One arrow in, one arrow out - every step flows top to bottom.
 
 ---
 
@@ -102,7 +102,7 @@ Now we add a **Decision diamond** so the flow branches based on a condition:
 
 ### Flowchart Diagram
 
-<!-- [IMAGE PLACEHOLDER: images/bmi-flowchart.png — Complete BMI Check flowchart] -->
+<!-- [IMAGE PLACEHOLDER: images/bmi-flowchart.png - Complete BMI Check flowchart] -->
 *[Image placeholder: Complete BMI Check flowchart]*
 
 </div>
@@ -117,7 +117,7 @@ Now we add a **Decision diamond** so the flow branches based on a condition:
 - **Unlabelled decision arrows:** always label both `Yes` and `No` exits from a diamond
 - **Dangling branches:** every path must reconnect and reach `END`
 - **Crossing flowlines:** rearrange boxes so arrows stay clean and readable
-- **Overloaded boxes:** one action per rectangle—never cram three steps into one box
+- **Overloaded boxes:** one action per rectangle - never cram three steps into one box
 
 **Quick Check:** If a diamond has only a `Yes` arrow and no `No` arrow, what happens when the condition is `False`?
 

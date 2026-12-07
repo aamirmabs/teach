@@ -1,7 +1,7 @@
-# Week 4, Day 1 — Granular Lesson Plan & Expanded Problem Bank
+﻿# Week 4, Day 1 - Granular Lesson Plan & Expanded Problem Bank
 **Module:** DAT7417: Programming for Data Analytics (Purely Online / FDL)  
 **Schedule:** Monday, 5:00 PM (Purely Online via Zoom)  
-**Topic:** SQL Only — `SELECT`, `WHERE`, `ORDER BY`, `LIMIT`, `GROUP BY`, `HAVING`, One Simple `INNER JOIN`, CSV Import & Keys  
+**Topic:** SQL Only - `SELECT`, `WHERE`, `ORDER BY`, `LIMIT`, `GROUP BY`, `HAVING`, One Simple `INNER JOIN`, CSV Import & Keys  
 **Scaffolding Level:** Independent Lab Focus (~30% concise instruction / 70% handout-driven query practice)  
 **Tooling:** **DB Browser for SQLite** (free, open source; Windows, macOS, Linux) for everything live. **PyCharm** is used only to open the starter folder and run the optional self-check tests. No Python database code in the live session.  
 **Aligned Outcomes:** IC5, LO3 (*Apply database query techniques to extract, manipulate, and interpret data from relational databases*)  
@@ -22,15 +22,15 @@
 4. **`W4_D1_CheatSheet_CSV_Import_and_Keys.md`**
    - *Purpose:* Straightforward CSV-to-table and the key ideas behind it.
    - *Must Include:* **Analogy:** moving house; the CSV is every box in one pile, the database is labelled rooms with an inventory. DB Browser steps: **File -> Import -> Table from CSV file**, tick *Column names in first line*, check the detected types, then **Write Changes**. Excel route: save as CSV (UTF-8) first. **Keys in 10 minutes:** a primary key identifies one row (like a student ID); a foreign key points to another table's primary key (like a clinician ID on an appointment); a worked example of splitting a repeated clinician name into its own table. *Common Drawbacks* box: everything arrives as text; empty cells are not always `NULL`; importing twice makes duplicates; using a name as a key.
-5. **`W4_D1_Starter.zip`** *(De Facto Standard — Exclude `.venv/`)*
+5. **`W4_D1_Starter.zip`** *(De Facto Standard - Exclude `.venv/`)*
    - *Must Include:* `data/clinic.db` with `patients`, `clinicians`, `appointments`; `data/retail.db` with `customers`, `products`, `orders`, `order_items`; `data/source_csv/` (the CSV each database was built from, plus `library_loans.csv` for the import task); `query_packs/` with Question Cards Pack A (Read, Filter, Sort; 12 cards) and Pack B (Group and Join; 12 cards), each with the question, expected columns and first three expected rows; `answers/` with one empty `.sql` file per activity; optional `test_sql_answers.py` + `requirements.txt` (`pytest`) that runs each answer file against the database. Students do not write Python.
-6. **`W4_D1_Activities_SQL_Queries.md`** — 9 tiered problems (**E1–E3**, **M1–M3**, **H1–H3**) + 4 **Self-Study** tasks.
-7. **`W4_D1_Solutions_SQL_Queries.md`** *(Released at end of Day 1)* — model `.sql` answers with a one-line explanation per clause.
+6. **`W4_D1_Activities_SQL_Queries.md`** - 9 tiered problems (**E1–E3**, **M1–M3**, **H1–H3**) + 4 **Self-Study** tasks.
+7. **`W4_D1_Solutions_SQL_Queries.md`** *(Released at end of Day 1)* - model `.sql` answers with a one-line explanation per clause.
 8. **Self-Study Support Packs** *(not taught live; part of the syllabus)*:
-   - **`W4_D1_SelfStudy_More_Joins.md`** — `LEFT JOIN`, joining three tables, and join-then-group, each with analogy, worked example, 6 practice cards and answers.
-   - **`W4_D1_SelfStudy_Constraints_and_Types.md`** — `NOT NULL`, `UNIQUE`, `CHECK`, data types, `CREATE TABLE`, and `PRAGMA foreign_keys = ON`, with try-it-yourself steps in DB Browser and a short quiz-style checklist.
-   - **`W4_SelfStudy_Python_and_SQLite_Pack.md`** + **`W4_SelfStudy_Python_SQLite_Starter.zip`** *(optional extension)* — connect, `?` placeholders, insert/read/update/delete, why f-strings in SQL are dangerous (two-line demo), and three in-memory `pytest` examples. PyCharm only; stubs and tests included.
-9. **`W4_D2_PreRead_Google_Colab_and_Pandas.md`** *(Bridge to Day 2)* — 5-minute pre-read: what Google Colab is (a notebook in the browser), how to open it with your Google account, and what a Pandas DataFrame looks like (an Excel sheet you can program).
+   - **`W4_D1_SelfStudy_More_Joins.md`** - `LEFT JOIN`, joining three tables, and join-then-group, each with analogy, worked example, 6 practice cards and answers.
+   - **`W4_D1_SelfStudy_Constraints_and_Types.md`** - `NOT NULL`, `UNIQUE`, `CHECK`, data types, `CREATE TABLE`, and `PRAGMA foreign_keys = ON`, with try-it-yourself steps in DB Browser and a short quiz-style checklist.
+   - **`W4_SelfStudy_Python_and_SQLite_Pack.md`** + **`W4_SelfStudy_Python_SQLite_Starter.zip`** *(optional extension)* - connect, `?` placeholders, insert/read/update/delete, why f-strings in SQL are dangerous (two-line demo), and three in-memory `pytest` examples. PyCharm only; stubs and tests included.
+9. **`W4_D2_PreRead_Google_Colab_and_Pandas.md`** *(Bridge to Day 2)* - 5-minute pre-read: what Google Colab is (a notebook in the browser), how to open it with your Google account, and what a Pandas DataFrame looks like (an Excel sheet you can program).
 
 ---
 
@@ -47,14 +47,14 @@
 | Block | Duration | Focus | Vertical |
 | --- | --- | --- | --- |
 | **Pre-Session** | 10 mins | Install DB Browser; open `clinic.db`; run `SELECT * FROM patients LIMIT 5;` | 1. Pre-Session Prep |
-| **Part 1 — Block 1** | 15 mins | **Start at the End:** `patients.csv` beside `clinic.db`; tables, primary and foreign keys in plain terms | 2. Core Content + 3. Cheat Sheet |
-| **Part 1 — Block 2** | 15 mins | **Walkthrough 8A:** `SELECT` -> `WHERE` -> `ORDER BY` / `LIMIT` | 2. Core Content (Walkthrough) |
-| **Part 1 — Block 3** | 45 mins | Independent practice: Question Card Pack A + `E1–E3`, `M1` + live Q&A | 4. Tiered Activities |
-| **Break** | 15 mins | Screen break | — |
-| **Part 2 — Block 4** | 12 mins | **Walkthrough 8B:** `GROUP BY` / `HAVING` | 2. Core Content (Walkthrough) |
-| **Part 2 — Block 5** | 12 mins | **Walkthrough 8C:** one `INNER JOIN` | 2. Core Content (Walkthrough) |
-| **Part 2 — Block 6** | 12 mins | **Walkthrough 8D:** import a CSV into a table with the wizard | 2. Core Content (Walkthrough) |
-| **Part 2 — Block 7** | 40 mins | Independent practice: Question Card Pack B + `M2–M3`, `H1–H3` + live Q&A | 4. Tiered Activities |
+| **Part 1 - Block 1** | 15 mins | **Start at the End:** `patients.csv` beside `clinic.db`; tables, primary and foreign keys in plain terms | 2. Core Content + 3. Cheat Sheet |
+| **Part 1 - Block 2** | 15 mins | **Walkthrough 8A:** `SELECT` -> `WHERE` -> `ORDER BY` / `LIMIT` | 2. Core Content (Walkthrough) |
+| **Part 1 - Block 3** | 45 mins | Independent practice: Question Card Pack A + `E1–E3`, `M1` + live Q&A | 4. Tiered Activities |
+| **Break** | 15 mins | Screen break | - |
+| **Part 2 - Block 4** | 12 mins | **Walkthrough 8B:** `GROUP BY` / `HAVING` | 2. Core Content (Walkthrough) |
+| **Part 2 - Block 5** | 12 mins | **Walkthrough 8C:** one `INNER JOIN` | 2. Core Content (Walkthrough) |
+| **Part 2 - Block 6** | 12 mins | **Walkthrough 8D:** import a CSV into a table with the wizard | 2. Core Content (Walkthrough) |
+| **Part 2 - Block 7** | 40 mins | Independent practice: Question Card Pack B + `M2–M3`, `H1–H3` + live Q&A | 4. Tiered Activities |
 | **Wrap-Up** | 10 mins | Release Solutions + Self-Study packs + Portfolio Milestone + Bridge to Day 2 | 4. Solutions + 5. Portfolio + 6. Bridge |
 
 Live instruction totals about 65 minutes of a roughly 185-minute session.
@@ -108,27 +108,27 @@ Steps shown live in DB Browser: **File -> Import -> Table from CSV file** with `
 ## 4. Expanded Tiered Activities (`W4_D1_Activities_SQL_Queries.md`)
 
 ### Easy Tier (Read, Filter, Sort on `clinic.db`)
-1. **E1 — Patient Roll (`answers/e1.sql`):** List the name and birth year of every patient, sorted by name.
-2. **E2 — Missed Appointments (`answers/e2.sql`):** List all appointments with `status = 'Missed'`, newest first.
-3. **E3 — Long Waits (`answers/e3.sql`):** Show the five appointments with the longest `wait_minutes`.
+1. **E1 - Patient Roll (`answers/e1.sql`):** List the name and birth year of every patient, sorted by name.
+2. **E2 - Missed Appointments (`answers/e2.sql`):** List all appointments with `status = 'Missed'`, newest first.
+3. **E3 - Long Waits (`answers/e3.sql`):** Show the five appointments with the longest `wait_minutes`.
 
 ### Medium Tier (Filter Combinations & Aggregates)
-1. **M1 — Postcode Search (`answers/m1.sql`):** Find patients whose `postcode_area` starts with `N` and who were born between 1980 and 1995.
-2. **M2 — Average Wait by Clinician (`answers/m2.sql`):** Return each clinician's ID and average wait, highest first.
-3. **M3 — Product Categories (`answers/m3.sql`, `retail.db`):** Return each category with its number of products and average `unit_price`.
+1. **M1 - Postcode Search (`answers/m1.sql`):** Find patients whose `postcode_area` starts with `N` and who were born between 1980 and 1995.
+2. **M2 - Average Wait by Clinician (`answers/m2.sql`):** Return each clinician's ID and average wait, highest first.
+3. **M3 - Product Categories (`answers/m3.sql`, `retail.db`):** Return each category with its number of products and average `unit_price`.
 
 ### Hard Tier (Join, Rank and Import)
-1. **H1 — Clinic Income by Specialty (`answers/h1.sql`):** Join `appointments` to `clinicians`, count only `'Attended'` visits, and rank specialties by total fee.
-2. **H2 — Import Your Own CSV:** Import `library_loans.csv` (or a CSV from your own portfolio idea) with the wizard, check the column types, sketch which columns would become keys, and write three queries about it.
-3. **H3 — Repeat Missers (`answers/h3.sql`):** List patients with two or more missed appointments, with names and miss counts (one join + `GROUP BY` + `HAVING`).
+1. **H1 - Clinic Income by Specialty (`answers/h1.sql`):** Join `appointments` to `clinicians`, count only `'Attended'` visits, and rank specialties by total fee.
+2. **H2 - Import Your Own CSV:** Import `library_loans.csv` (or a CSV from your own portfolio idea) with the wizard, check the column types, sketch which columns would become keys, and write three queries about it.
+3. **H3 - Repeat Missers (`answers/h3.sql`):** List patients with two or more missed appointments, with names and miss counts (one join + `GROUP BY` + `HAVING`).
 
 ---
 
 ## 5. Additional Independent Practice Bank (Take-Home)
-1. **Self-Study 1 — Your Own Questions:** Write five plain-English questions about `retail.db` and answer each with a query. Swap questions with a classmate on the forum.
-2. **Self-Study 2 — Spot the Bug:** Fix three broken queries in `query_packs/broken_queries.sql` (missing `GROUP BY`, `WHERE` instead of `HAVING`, join with no `ON`).
-3. **Self-Study 3 — More Joins:** Work through `W4_D1_SelfStudy_More_Joins.md`.
-4. **Self-Study 4 — Constraints and Types:** Work through `W4_D1_SelfStudy_Constraints_and_Types.md`.
+1. **Self-Study 1 - Your Own Questions:** Write five plain-English questions about `retail.db` and answer each with a query. Swap questions with a classmate on the forum.
+2. **Self-Study 2 - Spot the Bug:** Fix three broken queries in `query_packs/broken_queries.sql` (missing `GROUP BY`, `WHERE` instead of `HAVING`, join with no `ON`).
+3. **Self-Study 3 - More Joins:** Work through `W4_D1_SelfStudy_More_Joins.md`.
+4. **Self-Study 4 - Constraints and Types:** Work through `W4_D1_SelfStudy_Constraints_and_Types.md`.
 
 ---
 

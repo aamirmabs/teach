@@ -1,7 +1,7 @@
----
+﻿---
 marp: true
 header: "**University of Greater Manchester** (DAT7417: Programming for Data Analytics)"
-footer: "W1 · D1 · S2 — Pseudocode & Design Justification"
+footer: "W1 · D1 · S2 - Pseudocode & Design Justification"
 paginate: true
 theme: ugm
 size: 16:9
@@ -32,7 +32,7 @@ size: 16:9
 
 ## Introduce: What Is Pseudocode?
 
-**Everyday analogy:** An **architect's written brief**—structured English halfway between a human recipe and Python.
+**Everyday analogy:** An **architect's written brief** - structured English halfway between a human recipe and Python.
 
 - **No syntax errors:** you don't worry about colons, brackets, or Python libraries yet.
 - **Unambiguous:** any developer can translate your pseudocode directly into Python, SQL, or Java.
@@ -103,9 +103,9 @@ Notice how **indentation** makes the `IF / ELSE` branch unmistakable.
 
 <!-- _class: invert -->
 
-## Justifying Your Design Choices (LO1 — 250–300 Words)
+## Justifying Your Design Choices (LO1 - 250–300 Words)
 
-For **Portfolio Part 1**, you don't just submit a diagram—you **justify** why you designed it that way:
+For **Portfolio Part 1**, you don't just submit a diagram - you **justify** why you designed it that way:
 
 1. **Inputs & Abstraction:** Why did you choose these specific inputs and ignore others?
 2. **Control Flow:** Why did you use a flowchart, pseudocode, and `IF / ELSE` branches here?

@@ -1,7 +1,7 @@
----
+﻿---
 marp: true
 header: "**University of Greater Manchester** (CODE: Module Name)"
-footer: "W2 · D1 · S1 — Topic"
+footer: "W2 · D1 · S1 - Topic"
 paginate: true
 theme: ugm
 size: 16:9

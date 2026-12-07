@@ -1,4 +1,4 @@
-# Cheat Sheet: Arithmetic Operators & Drawbacks
+﻿# Cheat Sheet: Arithmetic Operators & Drawbacks
 **Module:** DAT7417 | **Week 1, Day 2**
 
 ## Operator Reference
@@ -24,5 +24,5 @@ When in doubt, add parentheses to make your formula unmistakable: `(profit / rev
 ## Common Drawbacks
 - **`/` always returns a `float`:** `10 / 2` produces `5.0`, not `5`.
 - **String concatenation:** `"10" + "5"` gives `"105"`, not `15`.
-- **Mixing `str` and `int`:** `"Total: " + 15` raises `TypeError`—use an f-string instead.
+- **Mixing `str` and `int`:** `"Total: " + 15` raises `TypeError` - use an f-string instead.
 - **Floating-point quirks:** `0.1 + 0.2` produces `0.30000000000000004`; format output with `:.2f` or `round(val, 2)`.

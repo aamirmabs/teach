@@ -1,4 +1,4 @@
-# DAT7417: Programming for Data Analytics (FDL) — Moodle Copy-Paste & Session Plan
+﻿# DAT7417: Programming for Data Analytics (FDL) - Moodle Copy-Paste & Session Plan
 
 **How to Use This Document:** Every section below is formatted for direct copy-paste into your Moodle course editor. Each of the **5 weeks** is structured into **2 Online Teaching Days** (**Day 1: Mondays at 5:00 PM**; **Day 2: Saturdays at 9:00 AM**, extendable by 60 minutes for individualised support), with each day split into **Part 1** and **Part 2**. Quizzes are omitted; all hands-on work is supported by downloadable **PDF** cheat sheets, starter `.zip` packs (with automated `pytest` tests in Weeks 2–3), tiered problem statements (**Easy / Medium / Hard**), and end-of-session solution documents. Detailed lesson plans for each session live in the matching `W<n>_D<n>_Granular_Lesson_Plan.md` files.
 
@@ -35,7 +35,7 @@ Welcome to **DAT7417: Programming for Data Analytics**, a 5-week purely online F
 ### How Supporting Activities Work
 - Every session provides atomic, topic-specific **Cheat Sheets / Quick References (PDF)**, each with real-life analogies, progressive Simple-to-Complex examples and a *Common Drawbacks* section, plus a **Problem Statement & Tiered Activities (PDF)** sheet structured across **Easy**, **Medium**, and **Hard** levels.
 - From **Week 2, Day 1 (Part 2)** onward, Python coding activities come as a downloadable **Starter `.zip`** (function stubs, pre-written `test_*.py` files, `requirements.txt` and sample data). Unzip it, open the folder in PyCharm, click **Install requirements**, and use the green **Play** button next to a test file to check your work. No GitHub knowledge is needed. In Weeks 4–5 the starter packs contain databases (opened in DB Browser for SQLite) or Colab notebooks with built-in self-check cells.
-- **Solution Documents (PDF / `.ipynb`)** are released **after** you complete the activities—typically at the end of each session—so you can self-check your work.
+- **Solution Documents (PDF / `.ipynb`)** are released **after** you complete the activities - typically at the end of each session - so you can self-check your work.
 - **Self-Study Support Packs:** Some topics are not taught live, for example further joins, table constraints, NumPy next steps, extra chart types, NoSQL and data ethics, and an optional Python-to-SQLite extension. They are still part of the module. Each has its own handout with worked examples and practice tasks with answers, so you can learn it on your own time.
 - **Graduated Independence:** Week 1 features heavy walkthroughs and guided handholding (~70% guided). Scaffolding steps back in Week 2 (~50%), and Weeks 3–5 flip toward independent, self-managed working time (~30% instruction, 70% practice). Week 5 Day 2 is a support session with no new content.
 
@@ -44,11 +44,11 @@ Welcome to **DAT7417: Programming for Data Analytics**, a 5-week purely online F
 - **Prohibited:** Generating full scripts, database solutions, notebooks, or reflective commentary.
 - **Requirement:** Completed **AI Usage Disclosure Statement** + **3–5 minute MP4 screencast** demonstrating running code, tests, and database queries.
 
-### Summative Assessment 001 — Portfolio (100%)
-1. **Part 1 — Design Specification (15%, LO1):** Flowchart/pseudocode + 250–300 word justification of design choices.
-2. **Part 2 — Python Application & SQL Database (40%, LO2 & LO3):** (a) A modular, PEP 8-compliant Python application that reads and writes CSV/JSON files with error handling and a `pytest` unit test suite (about 25 marks). (b) A SQLite database built by importing a CSV, with a schema sketch showing primary and foreign keys and at least five saved analytical SQL queries, including one `INNER JOIN`, each with a one-line interpretation (about 15 marks). Connecting Python to SQLite is an optional extension.
-3. **Part 3 — Data Analysis & Visualisation (25%, LO3):** Google Colab notebook performing data cleaning, Pandas/NumPy EDA, and 4–6 Matplotlib/Seaborn visualisations with commentary.
-4. **Part 4 — Reflective Commentary & Screencast (20%, LO1–LO3):** ~1,000-word reflection (coding/testing practice, SQL vs. NoSQL trade-offs, ethical/sustainable data handling, AI disclosure) + 3–5 minute MP4 walkthrough.
+### Summative Assessment 001 - Portfolio (100%)
+1. **Part 1 - Design Specification (15%, LO1):** Flowchart/pseudocode + 250–300 word justification of design choices.
+2. **Part 2 - Python Application & SQL Database (40%, LO2 & LO3):** (a) A modular, PEP 8-compliant Python application that reads and writes CSV/JSON files with error handling and a `pytest` unit test suite (about 25 marks). (b) A SQLite database built by importing a CSV, with a schema sketch showing primary and foreign keys and at least five saved analytical SQL queries, including one `INNER JOIN`, each with a one-line interpretation (about 15 marks). Connecting Python to SQLite is an optional extension.
+3. **Part 3 - Data Analysis & Visualisation (25%, LO3):** Google Colab notebook performing data cleaning, Pandas/NumPy EDA, and 4–6 Matplotlib/Seaborn visualisations with commentary.
+4. **Part 4 - Reflective Commentary & Screencast (20%, LO1–LO3):** ~1,000-word reflection (coding/testing practice, SQL vs. NoSQL trade-offs, ethical/sustainable data handling, AI disclosure) + 3–5 minute MP4 walkthrough.
 
 **Report Formatting & File Naming Standards:**
 - Written report must include a title page, headers/footers, consistent font and line spacing, and a Table of Contents.

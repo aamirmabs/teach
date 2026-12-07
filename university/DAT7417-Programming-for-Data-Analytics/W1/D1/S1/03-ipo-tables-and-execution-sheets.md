@@ -1,7 +1,7 @@
----
+﻿---
 marp: true
 header: "**University of Greater Manchester** (DAT7417: Programming for Data Analytics)"
-footer: "W1 · D1 · S1 — IPO Tables & Execution Sheets"
+footer: "W1 · D1 · S1 - IPO Tables & Execution Sheets"
 paginate: true
 theme: ugm
 size: 16:9
@@ -10,7 +10,7 @@ size: 16:9
 <!-- _class: title -->
 
 # IPO Tables & Execution Sheets
-## From Idea to Structured Plan — Step by Step
+## From Idea to Structured Plan - Step by Step
 
 **Week 1, Day 1 · Part 1**
 
@@ -70,7 +70,7 @@ Every Python program you write this term follows this exact **Input → Process 
 
 ## Recollect: Spot I, P, and O in Our Earlier Examples
 
-Quick check—link back to our **Cup of Tea** and **Commute** examples:
+Quick check - link back to our **Cup of Tea** and **Commute** examples:
 
 | Scenario | Input | Process | Output |
 | --- | --- | --- | --- |
@@ -134,9 +134,9 @@ You **dry-run** it using an **Execution Sheet** (also called a **trace table**):
 
 | Step | Action | `base` | `subtotal` | `vat_amount` | `grand_total` |
 | --- | --- | --- | --- | --- | --- |
-| 1 | `base = 4 * 50.00` | `200.00` | — | — | — |
-| 2 | `visits >= 3` is **True** → `200 * 0.90` | `200.00` | `180.00` | — | — |
-| 3 | `vat_amount = 180.00 * 0.20` | `200.00` | `180.00` | `36.00` | — |
+| 1 | `base = 4 * 50.00` | `200.00` | - | - | - |
+| 2 | `visits >= 3` is **True** → `200 * 0.90` | `200.00` | `180.00` | - | - |
+| 3 | `vat_amount = 180.00 * 0.20` | `200.00` | `180.00` | `36.00` | - |
 | 4 | `grand_total = 180.00 + 36.00` | `200.00` | `180.00` | `36.00` | **`216.00`** |
 
 **Quick Check:** What would `grand_total` be if `visits = 2` and `fee = 50.00`? *(Answer: `£120.00`.)*

@@ -1,4 +1,4 @@
-# Week 1, Day 2 — Granular Lesson Plan & Expanded Problem Bank
+﻿# Week 1, Day 2 - Granular Lesson Plan & Expanded Problem Bank
 **Module:** DAT7417: Programming for Data Analytics (Purely Online / FDL)  
 **Schedule:** Saturday, 9:00 AM (+ Optional 60-Minute Individualised Support)  
 **Topic:** PyCharm Setup, Variables, Data Types, PEP 8, Arithmetic Operators, `input()`, Type Casting, f-Strings & String Cleaning  
@@ -29,7 +29,7 @@ All supporting handouts (exported as PDF for students) for Week 1, Day 2 are lis
    - *Must Include:* Basic interpolation `f"Hello {name}"`; decimal precision `:.2f`; thousands separators `:,.2f`; percentage formatting `:.1%`; column alignment (`:<20`, `:>10`); *"Common Drawbacks"* box (forgetting the leading `f`, mismatched quotes inside braces, putting commas in the wrong order).
 6. **`W1_D2_CheatSheet_String_Methods.md`**
    - *Purpose:* Atomic reference for cleaning messy text input.
-   - *Must Include:* `.strip()`, `.lower()`, `.upper()`, `.title()`, `.replace()`, and method chaining (`input(...).strip().title()`); *"Common Drawbacks"* box (strings are immutable—calling `name.strip()` without reassigning `name = name.strip()` does nothing).
+   - *Must Include:* `.strip()`, `.lower()`, `.upper()`, `.title()`, `.replace()`, and method chaining (`input(...).strip().title()`); *"Common Drawbacks"* box (strings are immutable - calling `name.strip()` without reassigning `name = name.strip()` does nothing).
 7. **`W1_D2_Activities_Python_Basics.md`**
    - *Purpose:* Consolidated student coding worksheet for Day 2.
    - *Must Include:* All 9 tiered coding problems (**E1–E3**, **M1–M3**, **H1–H3**) with sample inputs and expected console outputs, plus the 4 **Additional Independent Practice Bank** tasks (`Self-Study 1–4`).
@@ -46,19 +46,19 @@ All supporting handouts (exported as PDF for students) for Week 1, Day 2 are lis
 | Block | Duration | Focus | Vertical |
 | --- | --- | --- | --- |
 | **Pre-Session** | 10 mins | Open PyCharm (`DAT7417_W1` project); have Day 1 pseudocode ready | 1. Pre-Session Prep |
-| **Part 1 — Block 1** | 15 mins | Guided PyCharm Tour + Open `PyCharm_Shortcuts` Cheat Sheet | 2. Core Content + 3. Cheat Sheet |
-| **Part 1 — Block 2** | 25 mins | Variables, Types, PEP 8 & Operators + Open Atomic Cheat Sheets | 2. Core Content + 3. Cheat Sheet |
-| **Part 1 — Block 3** | 25 mins | **Walkthrough 2A:** `clinic_stats.py` + Deliberate `NameError` Fix | 2. Core Content (Walkthrough) |
-| **Break** | 15 mins | Screen break | — |
-| **Part 2 — Block 4** | 25 mins | `input()`, Casting, **f-Strings** & String Cleaning + Atomic Cheat Sheets | 2. Core Content + 3. Cheat Sheet |
-| **Part 2 — Block 5** | 25 mins | **Walkthrough 2B:** `profit_calc.py` (Interactive Margin Calculator) | 2. Core Content (Walkthrough) |
-| **Part 2 — Block 6** | 35 mins | Tiered In-Session Activities (Easy / Medium / Hard) | 4. Tiered Activities |
+| **Part 1 - Block 1** | 15 mins | Guided PyCharm Tour + Open `PyCharm_Shortcuts` Cheat Sheet | 2. Core Content + 3. Cheat Sheet |
+| **Part 1 - Block 2** | 25 mins | Variables, Types, PEP 8 & Operators + Open Atomic Cheat Sheets | 2. Core Content + 3. Cheat Sheet |
+| **Part 1 - Block 3** | 25 mins | **Walkthrough 2A:** `clinic_stats.py` + Deliberate `NameError` Fix | 2. Core Content (Walkthrough) |
+| **Break** | 15 mins | Screen break | - |
+| **Part 2 - Block 4** | 25 mins | `input()`, Casting, **f-Strings** & String Cleaning + Atomic Cheat Sheets | 2. Core Content + 3. Cheat Sheet |
+| **Part 2 - Block 5** | 25 mins | **Walkthrough 2B:** `profit_calc.py` (Interactive Margin Calculator) | 2. Core Content (Walkthrough) |
+| **Part 2 - Block 6** | 35 mins | Tiered In-Session Activities (Easy / Medium / Hard) | 4. Tiered Activities |
 | **Wrap-Up** | 10 mins | Release Solutions + Week 1 Portfolio Milestone + Bridge to Week 2 | 5. Portfolio + 6. Bridge |
 | **Extended Support** | +60 mins | Optional individualised troubleshooting (PyCharm, casting, Medium/Hard tasks) | Extended Support |
 
 ---
 
-## 2. Part 1 — PyCharm, Variables, Data Types & Operators
+## 2. Part 1 - PyCharm, Variables, Data Types & Operators
 
 ### 2.1 Walkthrough 2A: `clinic_stats.py`
 ```python
@@ -75,7 +75,7 @@ print("Clinic:", clinic_name, "| Revenue:", total_revenue, "| Avg/hr:", avg_per_
 
 ---
 
-## 3. Part 2 — User Input, Type Casting, f-Strings & String Cleaning
+## 3. Part 2 - User Input, Type Casting, f-Strings & String Cleaning
 
 ### 3.1 Walkthrough 2B: `profit_calc.py`
 ```python
@@ -94,27 +94,27 @@ print(f"\n{product_name}: Profit = £{profit:,.2f} ({margin_pct:.1f}% margin)")
 ## 4. Expanded Tiered In-Session Activities (`W1_D2_Activities_Python_Basics.md`)
 
 ### Easy Tier (Variables, `input()`, Clean f-Strings)
-1. **E1 — Student Profile Card (`profile_card.py`):** Prompt for full name, module code, and target score; clean name with `.strip().title()` and code with `.strip().upper()`; print a 3-line f-string card.
-2. **E2 — Clinic Appointment Confirmation (`appt_confirm.py`):** Ask for patient name, doctor name, and appointment time; clean whitespace and print a polite formatted confirmation message.
-3. **E3 — Simple Currency Converter (`gbp_to_eur.py`):** Ask for an amount in GBP (`float`), convert to EUR using rate `1.17`, and print both to 2 decimal places.
+1. **E1 - Student Profile Card (`profile_card.py`):** Prompt for full name, module code, and target score; clean name with `.strip().title()` and code with `.strip().upper()`; print a 3-line f-string card.
+2. **E2 - Clinic Appointment Confirmation (`appt_confirm.py`):** Ask for patient name, doctor name, and appointment time; clean whitespace and print a polite formatted confirmation message.
+3. **E3 - Simple Currency Converter (`gbp_to_eur.py`):** Ask for an amount in GBP (`float`), convert to EUR using rate `1.17`, and print both to 2 decimal places.
 
 ### Medium Tier (Formulas, Casting, Modulo/Floor Division)
-1. **M1 — Temperature Converter (`temp_converter.py`):** Convert Celsius (`float`) to Fahrenheit (`F = (C * 9 / 5) + 32`) formatted to 1 decimal place.
-2. **M2 — Business Unit Cost & Margin (`unit_cost.py`):** Ask for total batch cost (£), units produced (`int`), and selling price per unit (£); output cost per unit, profit per unit, and total batch profit.
-3. **M3 — Water Bottle Packer (`bottle_packer.py`):** Translate Day 1's water bottle problem into Python using `//` and `%` to show how many full 500 ml bottles are filled and how many millilitres remain.
+1. **M1 - Temperature Converter (`temp_converter.py`):** Convert Celsius (`float`) to Fahrenheit (`F = (C * 9 / 5) + 32`) formatted to 1 decimal place.
+2. **M2 - Business Unit Cost & Margin (`unit_cost.py`):** Ask for total batch cost (£), units produced (`int`), and selling price per unit (£); output cost per unit, profit per unit, and total batch profit.
+3. **M3 - Water Bottle Packer (`bottle_packer.py`):** Translate Day 1's water bottle problem into Python using `//` and `%` to show how many full 500 ml bottles are filled and how many millilitres remain.
 
 ### Hard Tier (Multi-Input Formatting & Data Cleaning)
-1. **H1 — Multi-Line Retail Receipt (`receipt.py`):** Capture 3 items (name, price, qty), clean names with `.strip().title()`, compute line totals, subtotal, 20% VAT, and grand total, and print an aligned receipt (`<20`, `>8.2f`).
-2. **H2 — Messy Survey Cleaner (`clean_survey.py`):** Prompt for a messy string like `"  £1,250.50  "`, strip spaces, remove `"£"` and `","` using `.replace()`, cast to `float`, and compute a 15% service fee.
-3. **H3 — Fuel Efficiency & Trip Cost (`trip_cost.py`):** Ask for distance (miles), car MPG, and fuel price per litre (£); convert gallons to litres (`1 UK gallon = 4.54609 L`) and print litres needed, total trip cost, and cost per mile.
+1. **H1 - Multi-Line Retail Receipt (`receipt.py`):** Capture 3 items (name, price, qty), clean names with `.strip().title()`, compute line totals, subtotal, 20% VAT, and grand total, and print an aligned receipt (`<20`, `>8.2f`).
+2. **H2 - Messy Survey Cleaner (`clean_survey.py`):** Prompt for a messy string like `"  £1,250.50  "`, strip spaces, remove `"£"` and `","` using `.replace()`, cast to `float`, and compute a 15% service fee.
+3. **H3 - Fuel Efficiency & Trip Cost (`trip_cost.py`):** Ask for distance (miles), car MPG, and fuel price per litre (£); convert gallons to litres (`1 UK gallon = 4.54609 L`) and print litres needed, total trip cost, and cost per mile.
 
 ---
 
 ## 5. Additional Independent Practice Bank (Take-Home)
-1. **Self-Study 1 — BMI Calculator in Python:** Convert Day 1's BMI pseudocode into `bmi_calc.py` (calculation + formatted f-string output to 1 decimal place).
-2. **Self-Study 2 — Time Converter:** Ask for total minutes (e.g., `145`) and use `//` and `%` to print `"2 hours and 25 minutes"`.
-3. **Self-Study 3 — Split the Bill:** Ask for total restaurant bill, tip percentage, and number of diners; print each person's share to 2 decimal places.
-4. **Self-Study 4 — Debug Challenge:** Fix a 6-line script containing 3 deliberate bugs (missing `f` in an f-string, uncast `input()` string addition, and a `NameError`).
+1. **Self-Study 1 - BMI Calculator in Python:** Convert Day 1's BMI pseudocode into `bmi_calc.py` (calculation + formatted f-string output to 1 decimal place).
+2. **Self-Study 2 - Time Converter:** Ask for total minutes (e.g., `145`) and use `//` and `%` to print `"2 hours and 25 minutes"`.
+3. **Self-Study 3 - Split the Bill:** Ask for total restaurant bill, tip percentage, and number of diners; print each person's share to 2 decimal places.
+4. **Self-Study 4 - Debug Challenge:** Fix a 6-line script containing 3 deliberate bugs (missing `f` in an f-string, uncast `input()` string addition, and a `NameError`).
 
 ---
 

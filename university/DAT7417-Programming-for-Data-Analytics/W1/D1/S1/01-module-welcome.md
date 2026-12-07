@@ -1,7 +1,7 @@
----
+﻿---
 marp: true
 header: "**University of Greater Manchester** (DAT7417: Programming for Data Analytics)"
-footer: "W1 · D1 · S1 — Module Welcome & Calendar"
+footer: "W1 · D1 · S1 - Module Welcome & Calendar"
 paginate: true
 theme: ugm
 size: 16:9

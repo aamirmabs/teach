@@ -1,7 +1,7 @@
----
+﻿---
 marp: true
 header: "**University of Greater Manchester** (DAT7417: Programming for Data Analytics)"
-footer: "W1 · D2 · S2 — Activities & Bridge to Week 2"
+footer: "W1 · D2 · S2 - Activities & Bridge to Week 2"
 paginate: true
 theme: ugm
 size: 16:9

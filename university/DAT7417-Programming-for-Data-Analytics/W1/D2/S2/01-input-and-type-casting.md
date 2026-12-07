@@ -1,7 +1,7 @@
----
+﻿---
 marp: true
 header: "**University of Greater Manchester** (DAT7417: Programming for Data Analytics)"
-footer: "W1 · D2 · S2 — User Input & Type Casting"
+footer: "W1 · D2 · S2 - User Input & Type Casting"
 paginate: true
 theme: ugm
 size: 16:9
@@ -25,7 +25,7 @@ name = input("Enter your name: ")
 print("Welcome,", name)
 ```
 
-**Golden Rule:** `input()` **always** returns a `str` (text)—even when the user types `42` or `19.99`.
+**Golden Rule:** `input()` **always** returns a `str` (text) - even when the user types `42` or `19.99`.
 
 ```python
 age = input("Enter age: ")   # user types 25
@@ -70,7 +70,7 @@ total = price * 2
 ## Common Drawbacks to Avoid
 
 - **`ValueError` on non-numeric text:** `int("twenty")` crashes because `"twenty"` is not digits
-- **Decimal strings in `int()`:** `int("12.5")` raises `ValueError`—use `float("12.5")` instead
+- **Decimal strings in `int()`:** `int("12.5")` raises `ValueError` - use `float("12.5")` instead
 - **Forgetting a trailing space in prompts:** use `input("Price (£): ")` so user typing doesn't stick to the colon
 
 > Next deck: **f-Strings**, **String Cleaning**, and **Walkthrough 2B** (`profit_calc.py`).

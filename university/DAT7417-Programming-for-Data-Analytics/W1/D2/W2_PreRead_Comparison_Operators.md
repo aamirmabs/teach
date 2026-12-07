@@ -1,4 +1,4 @@
-# Pre-Read: Comparison Operators & Booleans (Bridge to Week 2)
+﻿# Pre-Read: Comparison Operators & Booleans (Bridge to Week 2)
 **Module:** DAT7417 | **Reading Time:** 5 minutes | **Before:** Monday, 14 December 2026 (5:00 PM)
 
 ## Why Comparisons Matter
@@ -26,4 +26,4 @@ Predict whether each expression is `True` or `False`:
 3. `100 != 100`
 4. `24.9 < 25.0`
 
-*(Answers: 1. `True`, 2. `False` — Python strings are case-sensitive, 3. `False`, 4. `True`.)*
+*(Answers: 1. `True`, 2. `False` - Python strings are case-sensitive, 3. `False`, 4. `True`.)*

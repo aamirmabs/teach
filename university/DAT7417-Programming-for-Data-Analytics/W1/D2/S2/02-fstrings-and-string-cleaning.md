@@ -1,7 +1,7 @@
----
+﻿---
 marp: true
 header: "**University of Greater Manchester** (DAT7417: Programming for Data Analytics)"
-footer: "W1 · D2 · S2 — f-Strings & String Cleaning"
+footer: "W1 · D2 · S2 - f-Strings & String Cleaning"
 paginate: true
 theme: ugm
 size: 16:9
@@ -55,7 +55,7 @@ price = float(price_text.strip().replace("£", "").replace(",", ""))
 ```
 
 **Immutability trap:** strings do not change in place.
-- `name.strip()` *(does nothing—result is thrown away!)*
+- `name.strip()` *(does nothing - result is thrown away!)*
 - `name = name.strip()` *(reassigns the cleaned string)*
 
 ---

@@ -1,4 +1,4 @@
-# Computing Curriculum Design Framework & Quality Evaluation Rubric
+﻿# Computing Curriculum Design Framework & Quality Evaluation Rubric
 
 **Purpose:** This is a **module-, subject-, and delivery-mode-agnostic** reference specification for designing university computing modules, weekly plans, and granular daily lesson plans (applicable to in-person campus, hybrid, block-taught, or online/FDL delivery).
 
@@ -6,13 +6,13 @@
 Before creating any new module plan, weekly syllabus, daily lesson plan, or student activity sheet in this repository:
 1. **Read this document first**, alongside `AGENTS.md` (for folder nesting, Marp themes, and file naming).
 2. **Design from all three entity perspectives** (University, Lecturer, Student) at both the **Module Level** and **Daily Plan Level**, adapting naturally to whatever delivery mode the target module uses.
-3. **Follow the Mandatory Daily Plan Structure** below—always opening with the upfront **Supporting Documents & Content Specifications** manifest, including **progressive Simple -> Complex reference applications** and **Real-Life Analogies & Side-by-Side Comparisons ("ELI-Young-Adult")** in atomic cheat sheets, applying **Cross-Platform & Environment Resilience (Windows / macOS / Linux)**, and using the **Downloadable Starter `.zip` + `pytest` Standard** once coding begins.
+3. **Follow the Mandatory Daily Plan Structure** below - always opening with the upfront **Supporting Documents & Content Specifications** manifest, including **progressive Simple -> Complex reference applications** and **Real-Life Analogies & Side-by-Side Comparisons ("ELI-Young-Adult")** in atomic cheat sheets, applying **Cross-Platform & Environment Resilience (Windows / macOS / Linux)**, and using the **Downloadable Starter `.zip` + `pytest` Standard** once coding begins.
 4. **Self-score your output** using the **Quality Evaluation Metric (Section 7)** before committing. Any plan scoring below the **High Bar (80/100)** must be revised before handoff.
 5. **Obey the Repository Editing Safety Rules (Section 8)** whenever you edit, move, or delete existing files.
 
 ---
 
-## 1. Entity 1 — The University / Higher Education Body Perspective
+## 1. Entity 1 - The University / Higher Education Body Perspective
 *Focus: Governance, academic standards, constructive alignment, and defensibility.*
 
 - **Module Level:**
@@ -26,7 +26,7 @@ Before creating any new module plan, weekly syllabus, daily lesson plan, or stud
 
 ---
 
-## 2. Entity 2 — The Lecturer Perspective
+## 2. Entity 2 - The Lecturer Perspective
 *Focus: Live delivery flow, sustainable pacing, reusability, and marking efficiency.*
 
 - **Module Level:**
@@ -46,7 +46,7 @@ Before creating any new module plan, weekly syllabus, daily lesson plan, or stud
 
 ---
 
-## 3. Entity 3 — The Student Perspective
+## 3. Entity 3 - The Student Perspective
 *Focus: Cognitive load management, clarity, just-in-time rescue, and visible progress.*
 
 - **Module Level:**
@@ -64,12 +64,12 @@ Before creating any new module plan, weekly syllabus, daily lesson plan, or stud
 ## 4. Mandatory Daily Plan Blueprint
 Every daily plan (`W<n>_D<n>_Granular_Lesson_Plan.md`) must contain these exact sections in order:
 1. **Header & Metadata** (Schedule, Delivery Mode, Scaffolding Ratio, Tooling, Aligned LOs, Category B AI Reminder).
-2. **Supporting Documents & Content Specifications (Upfront Manifest)** — Exact filename + extensive bulleted content spec for every cheat sheet (with progressive Simple -> Complex reference applications + real-life analogies/comparisons), setup guide, starter `.zip`, activity sheet, and solution file.
+2. **Supporting Documents & Content Specifications (Upfront Manifest)** - Exact filename + extensive bulleted content spec for every cheat sheet (with progressive Simple -> Complex reference applications + real-life analogies/comparisons), setup guide, starter `.zip`, activity sheet, and solution file.
 3. **How to Work With the Starter `.zip` & Automated Tests** *(De facto standard once coding/testing begins)*.
-4. **Chronological Lesson Flow Table** — Block-by-block timeline mapped to the 6 verticals.
-5. **Part 1 & Part 2 Granular Teaching Content** — Analogies/comparisons, talking points, code/pseudocode snippets, common drawbacks, and step-by-step follow-along walkthroughs.
-6. **Expanded Tiered Activities (Easy / Medium / Hard)** — Minimum 3 varied problems per tier.
-7. **Additional Independent Practice Bank (Take-Home)** — Minimum 3 self-study problems.
+4. **Chronological Lesson Flow Table** - Block-by-block timeline mapped to the 6 verticals.
+5. **Part 1 & Part 2 Granular Teaching Content** - Analogies/comparisons, talking points, code/pseudocode snippets, common drawbacks, and step-by-step follow-along walkthroughs.
+6. **Expanded Tiered Activities (Easy / Medium / Hard)** - Minimum 3 varied problems per tier.
+7. **Additional Independent Practice Bank (Take-Home)** - Minimum 3 self-study problems.
 8. **End-of-Session Solutions Summary, Portfolio Milestone & Bridge to Next Session.**
 
 ---
@@ -78,9 +78,9 @@ Every daily plan (`W<n>_D<n>_Granular_Lesson_Plan.md`) must contain these exact 
 Because students may not yet be proficient with GitHub, coding sessions use **downloadable starter `.zip` folders** for in-session and take-home practice.
 
 ### Required `.zip` Structure
-- `requirements.txt` — Contains `pytest` (and any session-specific packages).
-- Starter `.py` files — Pre-named files with function stubs and docstrings (`# TODO: implement`).
-- `test_*.py` files — Pre-written automated `pytest` checks matching the starter stubs.
+- `requirements.txt` - Contains `pytest` (and any session-specific packages).
+- Starter `.py` files - Pre-named files with function stubs and docstrings (`# TODO: implement`).
+- `test_*.py` files - Pre-written automated `pytest` checks matching the starter stubs.
 - Sample data/databases (`data/*.csv`, `data/*.db`) where applicable.
 - **CRITICAL RULE:** **Never** include a `.venv/` folder inside the `.zip` (virtual environments are OS- and path-specific and break across Windows/macOS/Linux).
 
@@ -123,9 +123,9 @@ Run this rubric against any generated module plan, weekly plan, or daily lesson 
 
 ### Sum Total & Performance Bars
 - **Total Score = Sum of Categories 1–10 (Max 100)**
-- **Low Bar (0–59) — Reject / Major Rework:** Missing core verticals, weak alignment, or insufficient detail. Do not commit.
-- **Medium Bar (60–79) — Acceptable / Needs Polish:** Structurally sound but lacks depth in problem variety, cheat sheet specs, or walkthrough granularity.
-- **High Bar (80–100) — Production-Ready:** Fully aligned across University, Lecturer, and Student perspectives; ready for deployment or downstream agent content generation.
+- **Low Bar (0–59) - Reject / Major Rework:** Missing core verticals, weak alignment, or insufficient detail. Do not commit.
+- **Medium Bar (60–79) - Acceptable / Needs Polish:** Structurally sound but lacks depth in problem variety, cheat sheet specs, or walkthrough granularity.
+- **High Bar (80–100) - Production-Ready:** Fully aligned across University, Lecturer, and Student perspectives; ready for deployment or downstream agent content generation.
 
 ---
 

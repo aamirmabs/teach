@@ -1,4 +1,4 @@
-# Week 2, Day 2 — Granular Lesson Plan & Expanded Problem Bank
+﻿# Week 2, Day 2 - Granular Lesson Plan & Expanded Problem Bank
 **Module:** DAT7417: Programming for Data Analytics (Purely Online / FDL)  
 **Schedule:** Saturday, 9:00 AM (+ Optional 60-Minute Individualised Support)  
 **Topic:** Functions (`def`), Parameters, `return` vs `print()`, Scope, Default Arguments, Docstrings, Basic Testing (`assert` / `pytest`) & Screencast Primer  
@@ -19,7 +19,7 @@
    - *Must Include:* Installing `pytest` via `requirements.txt` 1-click banner or PyCharm's **Python Packages** panel; **Progressive Testing Applications (Simple -> Complex)** (Inline `assert` -> Normal + boundary cases -> `round()` / `pytest.approx()` -> Dedicated `test_*.py` file); *"Common Drawbacks"* box (missing `test_` prefix, installing globally instead of `.venv`, testing `print()` instead of `return`).
 3. **`W2_D2_Starter.zip`** *(De Facto Standard)*
    - *Purpose:* Downloadable starter project folder containing `requirements.txt` (`pytest`), function stubs (`# TODO`), and pre-written `test_*.py` files for all Day 2 activities and self-study tasks. **Exclude `.venv/`.**
-4. **`W2_D2_Screencast_Primer.md`** *(New — early Part 4 preparation)*
+4. **`W2_D2_Screencast_Primer.md`** *(New - early Part 4 preparation)*
    - *Purpose:* One-page guide to recording a clear 3–5 minute screencast, practised now on a 60-second clip so the Week 5 recording is routine.
    - *Must Include:*
      - **Real-Life Analogy:** a screencast is a driving-test commentary. You show the car working while you say what you are doing and why.
@@ -53,14 +53,14 @@ All Day 2 in-session and take-home coding tasks are bundled in **`W2_D2_Starter.
 | Block | Duration | Focus | Vertical |
 | --- | --- | --- | --- |
 | **Pre-Session** | 10 mins | Read `W2_D2_PreRead_Functions.md`; download & open `W2_D2_Starter.zip` in PyCharm | 1. Pre-Session Prep |
-| **Part 1 — Block 1** | 20 mins | Functions (`def`), Parameters, `return` vs `print()` & Scope + Open `Functions` Cheat Sheet | 2. Core Content + 3. Cheat Sheet |
-| **Part 1 — Block 2** | 25 mins | **Walkthrough 4A:** Refactor Day 1's `bmi_classifier.py` into `calc_bmi()` + `classify_bmi()` + deliberate `NoneType` bug | 2. Core Content (Walkthrough) |
-| **Part 1 — Block 3** | 25 mins | Independent Practice Sprint 1: Easy & Medium Functions (`E1`, `M1`) in `W2_D2_Starter` | 4. Tiered Activities |
-| **Break** | 15 mins | Screen break | — |
-| **Part 2 — Block 4** | 20 mins | Default Arguments, Docstrings & Basic Testing (`assert` / `pytest`) + Open `Basic_Testing` Cheat Sheet | 2. Core Content + 3. Cheat Sheet |
-| **Part 2 — Block 5** | 25 mins | **Walkthrough 4B:** Write `retail_utils.py` + run `test_retail_utils.py` via PyCharm's green Play button | 2. Core Content (Walkthrough) |
-| **Part 2 — Block 6** | 30 mins | Independent Practice Sprint 2: Remaining Easy / Medium / Hard Tasks + Live Q&A | 4. Tiered Activities |
-| **Part 2 — Block 7** | 15 mins | **Screencast Primer:** watch a 2-minute model clip, then record your own 60-second practice (finish at home if needed) | 5. Take-Home / Portfolio |
+| **Part 1 - Block 1** | 20 mins | Functions (`def`), Parameters, `return` vs `print()` & Scope + Open `Functions` Cheat Sheet | 2. Core Content + 3. Cheat Sheet |
+| **Part 1 - Block 2** | 25 mins | **Walkthrough 4A:** Refactor Day 1's `bmi_classifier.py` into `calc_bmi()` + `classify_bmi()` + deliberate `NoneType` bug | 2. Core Content (Walkthrough) |
+| **Part 1 - Block 3** | 25 mins | Independent Practice Sprint 1: Easy & Medium Functions (`E1`, `M1`) in `W2_D2_Starter` | 4. Tiered Activities |
+| **Break** | 15 mins | Screen break | - |
+| **Part 2 - Block 4** | 20 mins | Default Arguments, Docstrings & Basic Testing (`assert` / `pytest`) + Open `Basic_Testing` Cheat Sheet | 2. Core Content + 3. Cheat Sheet |
+| **Part 2 - Block 5** | 25 mins | **Walkthrough 4B:** Write `retail_utils.py` + run `test_retail_utils.py` via PyCharm's green Play button | 2. Core Content (Walkthrough) |
+| **Part 2 - Block 6** | 30 mins | Independent Practice Sprint 2: Remaining Easy / Medium / Hard Tasks + Live Q&A | 4. Tiered Activities |
+| **Part 2 - Block 7** | 15 mins | **Screencast Primer:** watch a 2-minute model clip, then record your own 60-second practice (finish at home if needed) | 5. Take-Home / Portfolio |
 | **Wrap-Up** | 10 mins | Release Solutions + Week 2 Portfolio Milestone + Bridge to Week 3 | 4. Solutions + 5. Portfolio + 6. Bridge |
 | **Extended Support** | +60 mins | Optional individualised troubleshooting (scope bugs, `.venv`/`pytest` setup, recording set-up, Medium/Hard tasks) | Extended Support |
 
@@ -115,28 +115,28 @@ assert final_order_total(30) == 42.00
 ## 4. Expanded Tiered Activities (`W2_D2_Activities_Functions_and_Testing.md`)
 
 ### Easy Tier (Single-Purpose Functions with `return`)
-1. **E1 — Clean Name Helper (`clean_name.py`):** Write `format_name(raw_name)` returning `.strip().title()` and verify with `test_clean_name.py`.
-2. **E2 — Currency Converter Function (`fx_utils.py`):** Write `gbp_to_eur(amount, rate=1.17)` returning the converted value rounded to 2 decimal places.
-3. **E3 — Pass/Fail Function (`exam_utils.py`):** Write `get_grade(score)` returning `"Distinction"`, `"Merit"`, `"Pass"`, or `"Fail"`.
+1. **E1 - Clean Name Helper (`clean_name.py`):** Write `format_name(raw_name)` returning `.strip().title()` and verify with `test_clean_name.py`.
+2. **E2 - Currency Converter Function (`fx_utils.py`):** Write `gbp_to_eur(amount, rate=1.17)` returning the converted value rounded to 2 decimal places.
+3. **E3 - Pass/Fail Function (`exam_utils.py`):** Write `get_grade(score)` returning `"Distinction"`, `"Merit"`, `"Pass"`, or `"Fail"`.
 
 ### Medium Tier (Default Arguments, Validation Helpers & `assert` Tests)
-1. **M1 — Positive Number Prompt (`input_helpers.py`):** Write `get_positive_float(prompt)` encapsulating the `while` validation loop from Day 1 so any script can reuse it.
-2. **M2 — Clinic Triage Function (`triage_utils.py`):** Refactor Day 1's triage logic into `classify_triage(temp_c, pain_score)` and pass all 4 boundary tests.
-3. **M3 — Unit Profit Calculator (`finance_utils.py`):** Write `calc_margin(revenue, cost)` returning both `profit` and `margin_pct` as a tuple (guarding against `revenue == 0`).
+1. **M1 - Positive Number Prompt (`input_helpers.py`):** Write `get_positive_float(prompt)` encapsulating the `while` validation loop from Day 1 so any script can reuse it.
+2. **M2 - Clinic Triage Function (`triage_utils.py`):** Refactor Day 1's triage logic into `classify_triage(temp_c, pain_score)` and pass all 4 boundary tests.
+3. **M3 - Unit Profit Calculator (`finance_utils.py`):** Write `calc_margin(revenue, cost)` returning both `profit` and `margin_pct` as a tuple (guarding against `revenue == 0`).
 
 ### Hard Tier (Multi-Function Composition & `pytest` Suite)
-1. **H1 — Modular Retail Checkout (`checkout_app.py` + `test_checkout.py`):** Split discount calculation, delivery fee, and VAT into 3 pure functions, wire them into `main()`, and pass all 5 `pytest` tests.
-2. **H2 — Fraud Screener Module (`fraud_utils.py` + `test_fraud.py`):** Build `is_suspicious(amount, is_intl)` and `risk_label(amount, is_intl)` passing edge-case tests (`1000`, `1000.01`, `5000`, `5000.01`).
-3. **H3 — Savings Simulator Function (`savings_utils.py`):** Write `years_to_target(start, rate_pct, target, max_years=100)` returning the integer year count (or `-1` if unreachable within `max_years`).
+1. **H1 - Modular Retail Checkout (`checkout_app.py` + `test_checkout.py`):** Split discount calculation, delivery fee, and VAT into 3 pure functions, wire them into `main()`, and pass all 5 `pytest` tests.
+2. **H2 - Fraud Screener Module (`fraud_utils.py` + `test_fraud.py`):** Build `is_suspicious(amount, is_intl)` and `risk_label(amount, is_intl)` passing edge-case tests (`1000`, `1000.01`, `5000`, `5000.01`).
+3. **H3 - Savings Simulator Function (`savings_utils.py`):** Write `years_to_target(start, rate_pct, target, max_years=100)` returning the integer year count (or `-1` if unreachable within `max_years`).
 
 ---
 
 ## 5. Additional Independent Practice Bank (Take-Home)
-1. **Self-Study 1 — Refactor Week 1:** Convert any 2 scripts from Week 1 Day 2 (`temp_converter.py`, `bottle_packer.py`) into reusable functions with docstrings.
-2. **Self-Study 2 — Leap Year Function + Tests:** Wrap Day 1's leap year logic into `is_leap_year(year)` returning `True`/`False` and test `1900`, `2000`, `2024`, `2025`.
-3. **Self-Study 3 — Password Strength Checker:** Write `is_strong_password(pwd)` returning `True` only if length >= 8 and it contains at least one digit.
-4. **Self-Study 4 — Scope & `None` Debug Challenge:** Fix a 12-line script with 3 deliberate bugs (a missing `return`, an unbound local variable, and a wrong default argument order).
-5. **Self-Study 5 — Screencast Dress Rehearsal:** Re-record your 60-second clip until it is calm and clear. Check the font is readable and the microphone is audible.
+1. **Self-Study 1 - Refactor Week 1:** Convert any 2 scripts from Week 1 Day 2 (`temp_converter.py`, `bottle_packer.py`) into reusable functions with docstrings.
+2. **Self-Study 2 - Leap Year Function + Tests:** Wrap Day 1's leap year logic into `is_leap_year(year)` returning `True`/`False` and test `1900`, `2000`, `2024`, `2025`.
+3. **Self-Study 3 - Password Strength Checker:** Write `is_strong_password(pwd)` returning `True` only if length >= 8 and it contains at least one digit.
+4. **Self-Study 4 - Scope & `None` Debug Challenge:** Fix a 12-line script with 3 deliberate bugs (a missing `return`, an unbound local variable, and a wrong default argument order).
+5. **Self-Study 5 - Screencast Dress Rehearsal:** Re-record your 60-second clip until it is calm and clear. Check the font is readable and the microphone is audible.
 
 ---
 

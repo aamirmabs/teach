@@ -1,8 +1,8 @@
-# Week 2, Day 1 — Granular Lesson Plan & Expanded Problem Bank
+﻿# Week 2, Day 1 - Granular Lesson Plan & Expanded Problem Bank
 **Module:** DAT7417: Programming for Data Analytics (Purely Online / FDL)  
 **Schedule:** Monday, 5:00 PM (Purely Online via Zoom)  
-**Topic:** Control Flow — Conditionals (`if`/`elif`/`else`), Boolean Logic (`and`/`or`/`not`), `for` & `while` Loops, Input Validation  
-**Scaffolding Level:** Transitional (~50% guided walkthroughs / 50% independent practice — reduced handholding from Week 1)  
+**Topic:** Control Flow - Conditionals (`if`/`elif`/`else`), Boolean Logic (`and`/`or`/`not`), `for` & `while` Loops, Input Validation  
+**Scaffolding Level:** Transitional (~50% guided walkthroughs / 50% independent practice - reduced handholding from Week 1)  
 **Tooling:** **PyCharm** (exclusively)  
 **Aligned Outcomes:** IC2, LO2 (*Systematic understanding of programming techniques using a high-level language*)  
 **AI Boundary Reminder (Category B):** Students may use AI to explain a traceback or logic bug, not to generate full solutions for activities.
@@ -17,7 +17,7 @@
 2. **`W2_D1_CheatSheet_Loops_and_Range.md`**
    - *Purpose:* Atomic reference for definite (`for`) and indefinite (`while`) iteration with progressive application ladders.
    - *Must Include:* `range(start, stop, step)` reference and `break`/`continue`; **Progressive Loop Applications (Simple -> Complex)** (Simple counter -> Accumulator -> `while` input validation -> Sentinel/Menu loop + `break`); *"Common Drawbacks"* box (off-by-one `range()`, infinite `while` loop + stopping in PyCharm, `ValueError` on text input).
-3. **`W2_D1_Part2_Starter.zip`** *(Introduced in Part 2 — De Facto Standard Moving Forward)*
+3. **`W2_D1_Part2_Starter.zip`** *(Introduced in Part 2 - De Facto Standard Moving Forward)*
    - *Purpose:* Downloadable starter project folder for Part 2 loop activities and take-home practice (no GitHub required).
    - *Must Include:* `requirements.txt` (`pytest`), starter `.py` files with `# TODO` stubs, and pre-written `test_*.py` checks. **Exclude `.venv/`.**
 4. **`W2_D1_Activities_Control_Flow.md`**
@@ -45,13 +45,13 @@ Starting in **Part 2 of Week 2, Day 1**, activities are provided as a downloadab
 | Block | Duration | Focus | Vertical |
 | --- | --- | --- | --- |
 | **Pre-Session** | 10 mins | Read `W2_PreRead_Comparison_Operators.md`; open PyCharm (`DAT7417_W2`) | 1. Pre-Session Prep |
-| **Part 1 — Block 1** | 20 mins | Conditionals (`if`/`elif`/`else`) & Boolean Logic + Open `Conditionals` Cheat Sheet | 2. Core Content + 3. Cheat Sheet |
-| **Part 1 — Block 2** | 25 mins | **Walkthrough 3A:** Upgrade Week 1's `bmi_calc.py` with full WHO categories + deliberate `elif` ordering bug | 2. Core Content (Walkthrough) |
-| **Part 1 — Block 3** | 25 mins | Independent Practice Sprint 1: Easy & Medium Conditionals (`E1`, `M1`) | 4. Tiered Activities |
-| **Break** | 15 mins | Screen break | — |
-| **Part 2 — Block 4** | 20 mins | `for` Loops, `range()`, `while` Validation + Demo opening `W2_D1_Part2_Starter.zip` in PyCharm | 2. Core Content + 3. Cheat Sheet |
-| **Part 2 — Block 5** | 25 mins | **Walkthrough 3B:** `clinic_batch_intake.py` (`while` validation + `for` summary) + deliberate infinite loop stop | 2. Core Content (Walkthrough) |
-| **Part 2 — Block 6** | 40 mins | Independent Practice Sprint 2 (using `W2_D1_Part2_Starter.zip` + automated tests) + Live Q&A | 4. Tiered Activities |
+| **Part 1 - Block 1** | 20 mins | Conditionals (`if`/`elif`/`else`) & Boolean Logic + Open `Conditionals` Cheat Sheet | 2. Core Content + 3. Cheat Sheet |
+| **Part 1 - Block 2** | 25 mins | **Walkthrough 3A:** Upgrade Week 1's `bmi_calc.py` with full WHO categories + deliberate `elif` ordering bug | 2. Core Content (Walkthrough) |
+| **Part 1 - Block 3** | 25 mins | Independent Practice Sprint 1: Easy & Medium Conditionals (`E1`, `M1`) | 4. Tiered Activities |
+| **Break** | 15 mins | Screen break | - |
+| **Part 2 - Block 4** | 20 mins | `for` Loops, `range()`, `while` Validation + Demo opening `W2_D1_Part2_Starter.zip` in PyCharm | 2. Core Content + 3. Cheat Sheet |
+| **Part 2 - Block 5** | 25 mins | **Walkthrough 3B:** `clinic_batch_intake.py` (`while` validation + `for` summary) + deliberate infinite loop stop | 2. Core Content (Walkthrough) |
+| **Part 2 - Block 6** | 40 mins | Independent Practice Sprint 2 (using `W2_D1_Part2_Starter.zip` + automated tests) + Live Q&A | 4. Tiered Activities |
 | **Wrap-Up** | 10 mins | Release `W2_D1_Solutions_Control_Flow.md` + Portfolio Milestone + Bridge to Day 2 | 4. Solutions + 5. Portfolio + 6. Bridge |
 
 ---
@@ -73,7 +73,7 @@ elif bmi < 30.0:
 else:
     category = "Obese"
 
-print(f"BMI: {bmi:.1f} — Category: {category}")
+print(f"BMI: {bmi:.1f} - Category: {category}")
 ```
 *Deliberate Bug Exercise:* Temporarily swap `bmi < 30.0` above `bmi < 25.0` and ask students why `bmi = 22.0` prints `"Overweight"`.
 
@@ -99,27 +99,27 @@ print(f"Logged {num_patients} patients | High BP alerts: {high_bp_count}")
 ## 4. Expanded Tiered Activities (`W2_D1_Activities_Control_Flow.md`)
 
 ### Easy Tier (Single Conditionals & Simple `for` Loops)
-1. **E1 — Exam Grade Band (`grade_band.py`):** Prompt for a score (0–100) and output `"Distinction"` (>=70), `"Merit"` (>=60), `"Pass"` (>=50), or `"Fail"`.
-2. **E2 — Multiplication Table (`times_table.py`):** Ask for an integer `n` and use a `for` loop with `range(1, 13)` to print its 1–12 multiplication table.
-3. **E3 — Even or Odd Counter (`even_odd.py`):** Loop through numbers 1 to 20 and print each number tagged as `"Even"` or `"Odd"` using `%`.
+1. **E1 - Exam Grade Band (`grade_band.py`):** Prompt for a score (0–100) and output `"Distinction"` (>=70), `"Merit"` (>=60), `"Pass"` (>=50), or `"Fail"`.
+2. **E2 - Multiplication Table (`times_table.py`):** Ask for an integer `n` and use a `for` loop with `range(1, 13)` to print its 1–12 multiplication table.
+3. **E3 - Even or Odd Counter (`even_odd.py`):** Loop through numbers 1 to 20 and print each number tagged as `"Even"` or `"Odd"` using `%`.
 
 ### Medium Tier (Compound Booleans & `while` Input Validation)
-1. **M1 — Online Retail Delivery (`retail_checkout.py`):** Translate Week 1 Day 1's H1 pseudocode into Python (`>100` gets 10% off, `<50` adds £5 delivery, else free delivery) with input validation rejecting negative totals.
-2. **M2 — PIN Retry Lockout (`pin_guard.py`):** Give a user up to 3 attempts in a `while` loop to enter `"4821"`; print `"Access Granted"` on match (`break`) or `"Account Locked"` after 3 failures.
-3. **M3 — Daily Sales Accumulator (`sales_tracker.py`):** Use a `while` loop reading daily sales until the user enters `0` (sentinel value); print total sales, number of days, and average daily sale.
+1. **M1 - Online Retail Delivery (`retail_checkout.py`):** Translate Week 1 Day 1's H1 pseudocode into Python (`>100` gets 10% off, `<50` adds £5 delivery, else free delivery) with input validation rejecting negative totals.
+2. **M2 - PIN Retry Lockout (`pin_guard.py`):** Give a user up to 3 attempts in a `while` loop to enter `"4821"`; print `"Access Granted"` on match (`break`) or `"Account Locked"` after 3 failures.
+3. **M3 - Daily Sales Accumulator (`sales_tracker.py`):** Use a `while` loop reading daily sales until the user enters `0` (sentinel value); print total sales, number of days, and average daily sale.
 
 ### Hard Tier (Nested Logic, Validation & Data Summaries)
-1. **H1 — Clinic Triage Batch Processor (`triage_batch.py`):** Ask for `N` patients (validated `> 0`); for each patient read `temperature_c` and `pain_score` (1–10), classify `"Urgent"` / `"Standard"` / `"Low Priority"`, and print a final count of each priority tier.
-2. **H2 — Fraud Transaction Screener (`fraud_screen.py`):** Loop until the user types `"quit"`; read transaction amount and `"Y"/"N"` for international; flag `"Review"` if `(amount > 1000 and is_intl == "Y") or amount > 5000`; print total flagged value at the end.
-3. **H3 — Compound Savings Simulator (`savings_sim.py`):** Prompt for starting balance, annual interest rate (%), and target balance; use a `while` loop to simulate year-by-year growth and report how many years it takes to reach the target (with a `break` safety cap at 100 years).
+1. **H1 - Clinic Triage Batch Processor (`triage_batch.py`):** Ask for `N` patients (validated `> 0`); for each patient read `temperature_c` and `pain_score` (1–10), classify `"Urgent"` / `"Standard"` / `"Low Priority"`, and print a final count of each priority tier.
+2. **H2 - Fraud Transaction Screener (`fraud_screen.py`):** Loop until the user types `"quit"`; read transaction amount and `"Y"/"N"` for international; flag `"Review"` if `(amount > 1000 and is_intl == "Y") or amount > 5000`; print total flagged value at the end.
+3. **H3 - Compound Savings Simulator (`savings_sim.py`):** Prompt for starting balance, annual interest rate (%), and target balance; use a `while` loop to simulate year-by-year growth and report how many years it takes to reach the target (with a `break` safety cap at 100 years).
 
 ---
 
 ## 5. Additional Independent Practice Bank (Take-Home)
-1. **Self-Study 1 — FizzBuzz Analytics:** Print 1–50, replacing multiples of 3 with `"Data"`, multiples of 5 with `"Flow"`, and both with `"DataFlow"`.
-2. **Self-Study 2 — Leap Year Checker:** Write a boolean expression determining if a given year is a leap year (`(year % 4 == 0 and year % 100 != 0) or year % 400 == 0`).
-3. **Self-Study 3 — Menu-Driven Calculator:** Build a `while True` console menu (`1. Add`, `2. Subtract`, `3. Quit`) that repeats until the user selects `3`.
-4. **Self-Study 4 — Bug Hunt:** Fix 3 bugs in a provided loop snippet (off-by-one `range(1, 10)`, `=` inside `if`, and uninitialized accumulator).
+1. **Self-Study 1 - FizzBuzz Analytics:** Print 1–50, replacing multiples of 3 with `"Data"`, multiples of 5 with `"Flow"`, and both with `"DataFlow"`.
+2. **Self-Study 2 - Leap Year Checker:** Write a boolean expression determining if a given year is a leap year (`(year % 4 == 0 and year % 100 != 0) or year % 400 == 0`).
+3. **Self-Study 3 - Menu-Driven Calculator:** Build a `while True` console menu (`1. Add`, `2. Subtract`, `3. Quit`) that repeats until the user selects `3`.
+4. **Self-Study 4 - Bug Hunt:** Fix 3 bugs in a provided loop snippet (off-by-one `range(1, 10)`, `=` inside `if`, and uninitialized accumulator).
 
 ---
 

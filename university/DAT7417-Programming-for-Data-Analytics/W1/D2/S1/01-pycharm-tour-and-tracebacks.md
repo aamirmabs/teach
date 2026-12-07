@@ -1,7 +1,7 @@
----
+﻿---
 marp: true
 header: "**University of Greater Manchester** (DAT7417: Programming for Data Analytics)"
-footer: "W1 · D2 · S1 — PyCharm Tour & Tracebacks"
+footer: "W1 · D2 · S1 - PyCharm Tour & Tracebacks"
 paginate: true
 theme: ugm
 size: 16:9
@@ -60,7 +60,7 @@ size: 16:9
 
 ## Don't Panic When You See Red Text
 
-A **traceback** is Python's diagnostic report—it tells you *exactly* what went wrong and where.
+A **traceback** is Python's diagnostic report - it tells you *exactly* what went wrong and where.
 
 ```text
 Traceback (most recent call last):
@@ -70,9 +70,9 @@ NameError: name 'total_rev' is not defined
 ```
 
 ### The 3-Step Traceback Rule
-1. **Read the bottom line first** — error type (`NameError`) and message
-2. **Check the line number** — `line 6` in `clinic_stats.py`
-3. **Inspect that line (and the line above it)** — look for typos or missing brackets
+1. **Read the bottom line first** - error type (`NameError`) and message
+2. **Check the line number** - `line 6` in `clinic_stats.py`
+3. **Inspect that line (and the line above it)** - look for typos or missing brackets
 
 ---
 
@@ -82,6 +82,6 @@ NameError: name 'total_rev' is not defined
 
 - **"No Python interpreter configured":** open the top-level project folder, not a nested subfolder
 - **Hidden file extensions on Windows:** make sure your file is `script.py`, not `script.py.txt`
-- **Virtual environment (`.venv`):** PyCharm creates one per project—that is good practice, not a bug
+- **Virtual environment (`.venv`):** PyCharm creates one per project - that is good practice, not a bug
 
 > Keep the **PyCharm Shortcuts** PDF cheat sheet open beside your editor today.

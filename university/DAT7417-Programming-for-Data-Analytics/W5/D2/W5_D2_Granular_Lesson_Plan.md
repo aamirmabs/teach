@@ -1,4 +1,4 @@
-# Week 5, Day 2 — Support, Debrief & Portfolio Clinic Plan
+﻿# Week 5, Day 2 - Support, Debrief & Portfolio Clinic Plan
 **Module:** DAT7417: Programming for Data Analytics (Purely Online / FDL)  
 **Schedule:** Saturday, 9:00 AM (+ Optional 60-Minute Individualised Support)  
 **Topic:** No new content. Debrief, catch-up, additional material and individualised support before submission  
@@ -11,10 +11,10 @@
 
 ## 0. Supporting Documents & Content Specifications (Upfront Manifest)
 
-1. **`W5_D2_Portfolio_Finalisation_Checklist.md`** *(released in Day 1)* — the pre-submission checklist for all four parts.
-2. **`W5_D2_Support_Agenda_and_Booking.md`** — how the session runs, how to book a 15-minute one-to-one slot, and what to bring (project folder, notebook, the checklist with your own ticks).
-3. **`W5_D2_Common_Fixes_and_FAQ.md`** — the ten most common problems with fixes: `pytest` cannot find files; paths that only work on one machine; `.venv` inside the `.zip`; notebook fails on **Restart and run all**; DB Browser changes not written; blank rows in CSV output; screencast without audio; word count; file names; AI disclosure wording.
-4. **`W5_D2_Catch_Up_Pathways.md`** — for anyone who missed a session: which handout to start with, which activities to do first and which to skip, with an estimated time for each.
+1. **`W5_D2_Portfolio_Finalisation_Checklist.md`** *(released in Day 1)* - the pre-submission checklist for all four parts.
+2. **`W5_D2_Support_Agenda_and_Booking.md`** - how the session runs, how to book a 15-minute one-to-one slot, and what to bring (project folder, notebook, the checklist with your own ticks).
+3. **`W5_D2_Common_Fixes_and_FAQ.md`** - the ten most common problems with fixes: `pytest` cannot find files; paths that only work on one machine; `.venv` inside the `.zip`; notebook fails on **Restart and run all**; DB Browser changes not written; blank rows in CSV output; screencast without audio; word count; file names; AI disclosure wording.
+4. **`W5_D2_Catch_Up_Pathways.md`** - for anyone who missed a session: which handout to start with, which activities to do first and which to skip, with an estimated time for each.
 5. **Optional extras** (all independent study, none required): the **Python and SQLite pack** from Week 4; **More Joins**; **Constraints and Types**; **NumPy Next Steps**; **More Chart Types**; and the **NoSQL and Ethics pack**.
 
 ---
@@ -33,11 +33,11 @@
 | Block | Duration | Focus | Vertical |
 | --- | --- | --- | --- |
 | **Pre-Session** | 10 mins | Run the Finalisation Checklist on your own work; note gaps | 1. Pre-Session Prep |
-| **Part 1 — Block 1** | 10 mins | Overview of deadlines, formats, naming and common fixes | 2. Core Content |
-| **Part 1 — Block 2** | 70 mins | Independent portfolio work + open help channel + booked one-to-one slots | 5. Take-Home / Portfolio |
-| **Break** | 15 mins | Screen break | — |
-| **Part 2 — Block 3** | 15 mins | Optional debrief: NoSQL and ethics pack, reflection prompts | 2. Core Content (optional) |
-| **Part 2 — Block 4** | 60 mins | Independent work + one-to-one slots; screencast rehearsals | 5. Take-Home / Portfolio |
+| **Part 1 - Block 1** | 10 mins | Overview of deadlines, formats, naming and common fixes | 2. Core Content |
+| **Part 1 - Block 2** | 70 mins | Independent portfolio work + open help channel + booked one-to-one slots | 5. Take-Home / Portfolio |
+| **Break** | 15 mins | Screen break | - |
+| **Part 2 - Block 3** | 15 mins | Optional debrief: NoSQL and ethics pack, reflection prompts | 2. Core Content (optional) |
+| **Part 2 - Block 4** | 60 mins | Independent work + one-to-one slots; screencast rehearsals | 5. Take-Home / Portfolio |
 | **Wrap-Up** | 10 mins | Remaining-task list and submission steps | 5. Portfolio |
 | **Extended Support** | +60 mins | Optional further individual support for any part of the portfolio | Extended Support |
 

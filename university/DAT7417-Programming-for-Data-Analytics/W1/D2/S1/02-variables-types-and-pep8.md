@@ -1,7 +1,7 @@
----
+﻿---
 marp: true
 header: "**University of Greater Manchester** (DAT7417: Programming for Data Analytics)"
-footer: "W1 · D2 · S1 — Variables, Data Types & PEP 8"
+footer: "W1 · D2 · S1 - Variables, Data Types & PEP 8"
 paginate: true
 theme: ugm
 size: 16:9

@@ -1,7 +1,7 @@
----
+﻿---
 marp: true
 header: "**University of Greater Manchester** (DAT7417: Programming for Data Analytics)"
-footer: "W1 · D2 · S1 — Arithmetic Operators & Walkthrough 2A"
+footer: "W1 · D2 · S1 - Arithmetic Operators & Walkthrough 2A"
 paginate: true
 theme: ugm
 size: 16:9

@@ -1,11 +1,11 @@
-# Week 1, Day 2 — Solutions: Python Basics in PyCharm
+﻿# Week 1, Day 2 - Solutions: Python Basics in PyCharm
 **Module:** DAT7417 | *Released at end of session for self-checking*
 
 ---
 
 ## Easy Tier
 
-### E1 — `profile_card.py`
+### E1 - `profile_card.py`
 ```python
 full_name = input("Full name: ").strip().title()
 module_code = input("Module code: ").strip().upper()
@@ -16,7 +16,7 @@ print(f"Module:  {module_code}")
 print(f"Target:  {target_score}%")
 ```
 
-### E2 — `appt_confirm.py`
+### E2 - `appt_confirm.py`
 ```python
 patient = input("Patient name: ").strip().title()
 doctor = input("Doctor name: ").strip().title()
@@ -25,7 +25,7 @@ appt_time = input("Appointment time: ").strip()
 print(f"Confirmation: {patient} is booked with Dr {doctor} at {appt_time}.")
 ```
 
-### E3 — `gbp_to_eur.py`
+### E3 - `gbp_to_eur.py`
 ```python
 gbp = float(input("Amount in GBP (£): "))
 eur = gbp * 1.17
@@ -36,14 +36,14 @@ print(f"£{gbp:,.2f} = €{eur:,.2f}")
 
 ## Medium Tier
 
-### M1 — `temp_converter.py`
+### M1 - `temp_converter.py`
 ```python
 celsius = float(input("Temperature (°C): "))
 fahrenheit = (celsius * 9 / 5) + 32
 print(f"{celsius:.1f}°C = {fahrenheit:.1f}°F")
 ```
 
-### M2 — `unit_cost.py`
+### M2 - `unit_cost.py`
 ```python
 batch_cost = float(input("Total batch cost (£): "))
 units = int(input("Units produced: "))
@@ -58,7 +58,7 @@ print(f"Profit/unit: £{profit_per_unit:.2f}")
 print(f"Total batch profit: £{total_profit:,.2f}")
 ```
 
-### M3 — `bottle_packer.py`
+### M3 - `bottle_packer.py`
 ```python
 total_ml = int(input("Total water (ml): "))
 full_bottles = total_ml // 500
@@ -70,7 +70,7 @@ print(f"{full_bottles} full bottles, {remainder_ml} ml remaining")
 
 ## Hard Tier
 
-### H1 — `receipt.py`
+### H1 - `receipt.py`
 ```python
 name1 = input("Item 1 name: ").strip().title()
 price1 = float(input("Item 1 price (£): "))
@@ -100,7 +100,7 @@ print(f"{'VAT (20%)':<20}{vat:>10.2f}")
 print(f"{'Grand Total':<20}{grand_total:>10.2f}")
 ```
 
-### H2 — `clean_survey.py`
+### H2 - `clean_survey.py`
 ```python
 raw = input("Enter messy amount (e.g. '  £1,250.50  '): ")
 cleaned = float(raw.strip().replace("£", "").replace(",", ""))
@@ -108,7 +108,7 @@ service_fee = cleaned * 0.15
 print(f"Cleaned amount: £{cleaned:,.2f} | 15% service fee: £{service_fee:,.2f}")
 ```
 
-### H3 — `trip_cost.py`
+### H3 - `trip_cost.py`
 ```python
 distance = float(input("Distance (miles): "))
 mpg = float(input("Car MPG: "))

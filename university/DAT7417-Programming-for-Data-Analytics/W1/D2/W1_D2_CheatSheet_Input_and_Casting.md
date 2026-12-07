@@ -1,4 +1,4 @@
-# Cheat Sheet: User Input & Type Casting
+﻿# Cheat Sheet: User Input & Type Casting
 **Module:** DAT7417 | **Week 1, Day 2**
 
 ## Capturing Input
@@ -19,11 +19,11 @@ name = input("Enter patient name: ")
 ## Wrong vs Right
 
 ```python
-# WRONG — input() returns text, so "25" * 2 becomes "2525"
+# WRONG - input() returns text, so "25" * 2 becomes "2525"
 price = input("Enter price: ")
 double_price = price * 2
 
-# RIGHT — cast immediately to float
+# RIGHT - cast immediately to float
 price = float(input("Enter price: "))
 double_price = price * 2
 ```
