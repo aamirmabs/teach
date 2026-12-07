@@ -48,12 +48,14 @@
 
 The previous Part 2 required a Python application connected to SQLite with CRUD. That is no longer taught live, so the assessment now matches what students are taught: Python and `pytest` in Weeks 2–3, and SQL with CSV import in Week 4.
 
-| Portfolio Component | Weight | Aligned LOs | Core Deliverables |
-| --- | --- | --- | --- |
-| **Part 1: Design Specification** | 15% | LO1 | Flowchart/pseudocode + 250–300 word justification of design choices. |
-| **Part 2: Python Application & SQL Database** | 40% | LO2, LO3 | **Python app (about 25 marks):** modular, PEP 8-compliant app that reads and writes CSV/JSON files with error handling and a `pytest` suite. **SQL database (about 15 marks):** a CSV imported into SQLite, a schema sketch showing keys, and at least five saved analytical queries (including one `INNER JOIN`) with a one-line interpretation each. The Python-to-SQLite self-study pack is an optional extension, not a requirement. |
-| **Part 3: Data Analysis & Visualisation** | 25% | LO3 | Google Colab notebook performing data cleaning, Pandas/NumPy EDA, and 4–6 Matplotlib/Seaborn visualisations with commentary. |
-| **Part 4: Reflective Commentary & Screencast** | 20% | LO1–LO3 | ~1,000-word reflection (coding/testing, SQL vs. NoSQL, ethics/sustainability, Category B AI disclosure) + 3–5 min MP4 screencast. |
+| Portfolio Component | Weight | Aligned LOs | Release Date | Submission Due | Core Deliverables |
+| --- | --- | --- | --- | --- | --- |
+| **Part 1: Design Specification** | 15% | LO1 | Sat, 12 Dec 2026 (W1) | Sat, 19 Dec 2026 (W2) | Flowchart/pseudocode + 250–300 word justification of design choices. |
+| **Part 2: Python Application & SQL Database** | 40% | LO2, LO3 | Sat, 19 Dec 2026 (W2) | Sat, 16 Jan 2027 (W4) | **Python app (about 25 marks):** modular, PEP 8-compliant app that reads and writes CSV/JSON files with error handling and a `pytest` suite. **SQL database (about 15 marks):** a CSV imported into SQLite, a schema sketch showing keys, and at least five saved analytical queries (including one `INNER JOIN`) with a one-line interpretation each. The Python-to-SQLite self-study pack is an optional extension, not a requirement. |
+| **Part 3: Data Analysis & Visualisation** | 25% | LO3 | Mon, 11 Jan 2027 (W4) | Sat, 30 Jan 2027 (Final) | Google Colab notebook performing data cleaning, Pandas/NumPy EDA, and 4–6 Matplotlib/Seaborn visualisations with commentary. |
+| **Part 4: Reflective Commentary & Screencast (Portfolio Presentation)** | 20% | LO1–LO3 | Mon, 18 Jan 2027 (W5) | Sat, 30 Jan 2027 (Final) | ~1,000-word reflection (coding/testing, SQL vs. NoSQL, ethics/sustainability, Category B AI disclosure) + 3–5 min MP4 screencast. |
+
+> **Final Portfolio Submission Deadline:** Saturday, **30 January 2027 at 5:00 PM**.
 
 ---
 
