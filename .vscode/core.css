@@ -1,0 +1,1132 @@
+/* @theme core */
+
+@import "default";
+
+
+/* Base Slide Styling */
+section {
+  background-color: var(--color-ground);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 22px;
+  line-height: 1.2;
+  padding: 40px 60px;
+}
+
+/* Title Slide */
+section[data-class="title"] {
+  background-color: var(--color-deep);
+  color: var(--color-on-deep);
+  text-align: center;
+  padding: 40px 60px;
+}
+
+section[data-class="title"] h1 {
+  color: var(--color-on-deep);
+  font-size: 2.8em;
+  border-bottom: 3px solid var(--color-accent-1);
+  padding-bottom: 0.25em;
+  margin-bottom: 0.3em;
+}
+
+section[data-class="title"] h2 {
+  color: var(--color-accent-1);
+  border-left: none;
+  font-size: 1.8em;
+  font-weight: 400;
+  margin-bottom: 0.4em;
+}
+
+section[data-class="title"] p {
+  font-family: var(--font-body);
+  color: var(--color-on-deep);
+  font-size: 1em;
+}
+
+/* Headings – Fraunces 600, fallback Georgia */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-bottom: 0.35em;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: 2.7em;
+  border-bottom: 3px solid var(--color-accent-1);
+  padding-bottom: 0.25em;
+  margin-bottom: 0.5em;
+}
+
+h2 {
+  font-size: 2.3em;
+  border-left: 4px solid var(--color-accent-1);
+  padding-left: 0.25em;
+  margin-bottom: 0.45em;
+}
+
+h3 {
+  font-size: 1.9em;
+  color: var(--color-accent);
+}
+
+h4,
+h5,
+h6 {
+  font-size: 1.6em;
+  color: var(--grey-600);
+}
+
+/* Paragraphs and Text */
+p {
+  margin-bottom: 0.6em;
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 1.2em;
+  line-height: 1.2;
+}
+
+em {
+  color: var(--color-accent-1);
+  font-style: italic;
+}
+
+strong {
+  color: var(--color-ink);
+  font-weight: 700;
+}
+
+/* Lists */
+ul,
+ol {
+  margin-left: 1.2em;
+  margin-bottom: 0.7em;
+}
+
+li {
+  margin-bottom: 0.3em;
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 0.95em;
+}
+
+ul li::marker {
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+ol li::marker {
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+/* Links */
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+  font-weight: 600;
+  border-bottom: 1px solid var(--color-accent);
+  transition: all 0.2s ease;
+}
+
+a:hover {
+  background-color: var(--color-accent);
+  color: var(--color-ground);
+  border-bottom: 1px solid transparent;
+}
+
+/* Code Blocks */
+code {
+  background-color: var(--color-surface);
+  color: var(--grey-900);
+  padding: 0.15em 0.3em;
+  border-radius: 3px;
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  font-weight: 600;
+}
+
+pre {
+  background-color: var(--color-ground);
+  color: var(--grey-600);
+  padding: 0.8em 1em;
+  border-radius: 6px;
+  box-shadow: 2px;
+  overflow-x: auto;
+  margin: 0.8em 0;
+  border-left: 3px solid;
+  border-left-color: var(--color-accent-1);
+  font-size: 0.85em;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  transition-duration: 0.25s;
+}
+
+pre:hover {
+  box-shadow:
+    rgba(50, 50, 93, 0.25) 0px 13px 27px -5px,
+    rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+}
+
+pre code {
+  background-color: transparent;
+  color: var(--grey-600);
+  padding: 0;
+  font-weight: 900;
+}
+
+pre code::selection {
+  color: rgb(38, 38, 38);
+  background: yellow;
+}
+
+/* Blockquotes */
+blockquote {
+  border-left: 4px solid var(--color-accent-2);
+  padding-left: 1em;
+  margin: 0.8em 0;
+  color: var(--grey-600);
+  font-style: italic;
+  font-size: 0.9em;
+}
+
+/* Accent Highlights */
+.highlight-cambridge {
+  color: var(--color-accent-2);
+  font-weight: 600;
+}
+
+.highlight-naples {
+  color: var(--color-highlight);
+  font-weight: 600;
+}
+
+.highlight-azul {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+/* Card/Box Styling */
+.card {
+  background-color: var(--color-surface);
+  border-left: 4px solid var(--color-accent-1);
+  padding: 1em;
+  margin: 0.8em 0;
+  border-radius: 5px;
+  font-size: 0.9em;
+  font-family: var(--font-body);
+}
+
+.card.accent-cambridge {
+  border-left-color: var(--color-accent-2);
+  background-color: rgba(130, 172, 159, 0.25);
+}
+
+.card.accent-naples {
+  border-left-color: var(--color-highlight);
+  background-color: rgba(254, 203, 104, 0.25);
+}
+
+.card.accent-azul {
+  border-left-color: var(--color-accent);
+  background-color: rgba(16, 111, 189, 0.25);
+}
+
+/* =========================================
+   Column Layout System (2- and 3-column)
+   ========================================= */
+
+/* Base container for any multi-column block */
+.cols {
+  display: grid;
+  gap: 1.2em;
+  margin: 1em 0;
+}
+
+/* Children default to auto height; allow nested blocks */
+.cols > * {
+  min-width: 0; /* prevent overflow in grid items */
+}
+
+/* Vertical alignment variants */
+.cols.align-top {
+  align-items: start; /* top */
+}
+
+.cols.align-center {
+  align-items: center; /* vertical center */
+}
+
+.cols.align-bottom {
+  align-items: end; /* bottom */
+}
+
+/* Horizontal alignment variants */
+.cols.h-left {
+  justify-items: start; /* left */
+}
+
+.cols.h-center {
+  justify-items: center; /* horizontal center */
+}
+
+.cols.h-right {
+  justify-items: end; /* right */
+}
+
+/* -------------------------
+   Two-column layouts
+   ------------------------- */
+
+/* Two equal columns */
+.cols-2-eq,
+.cols.cols-2-eq {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+/* Two columns – narrow / wide (1:2) */
+.cols-12,
+.cols.cols-12 {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+}
+
+/* Two columns – wide / narrow (2:1) */
+.cols-21,
+.cols.cols-21 {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+}
+
+/* Two columns – very narrow / very wide (1:3) */
+.cols-13,
+.cols.cols-13 {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+}
+
+/* Two columns – very wide / very narrow (3:1) */
+.cols-31,
+.cols.cols-31 {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+}
+
+/* -------------------------
+   Three-column layouts
+   ------------------------- */
+
+/* Three equal columns */
+.cols-3,
+.cols.cols-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+/* Three columns – sidebars narrow, center wide (1:2:1) */
+.cols-121,
+.cols.cols-121 {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+}
+
+/* Three columns – left wide (2:1:1) */
+.cols-211,
+.cols.cols-211 {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+}
+
+/* Three columns – right wide (1:1:2) */
+.cols-112,
+.cols.cols-112 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr;
+}
+
+/* Pagination Styling */
+section::after {
+  font-size: 0.7em;
+  color: var(--grey-600);
+}
+
+/* Header and Footer */
+header,
+footer {
+  position: absolute;
+  left: 50px;
+  right: 50px;
+  height: 24px;
+  font-size: 0.8em;
+  color: var(--grey-600);
+  padding: 0.3rem;
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+header {
+  top: 24px;
+}
+
+footer {
+  bottom: 24px;
+  border-top: 1px solid var(--color-accent-1);
+  padding-top: 0.4em;
+}
+
+/* Split Background Support */
+section.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+}
+
+section.split > * {
+  padding: 32px 28px;
+  font-size: 0.95em;
+  font-family: var(--font-body);
+}
+
+section.split > :nth-child(1) {
+  background-color: var(--color-deep);
+  color: var(--color-on-deep);
+}
+
+section.split > :nth-child(2) {
+  background-color: var(--color-ground);
+  color: var(--color-ink);
+}
+
+/* Image Sizing */
+img {
+  max-width: 100%;
+  max-height: 70%;
+}
+
+/* Center block-style */
+img[alt*="center"] {
+  display: block;
+  margin: 0 auto;
+}
+
+/* Float left */
+img[alt*="left"] {
+  float: left;
+  margin-right: 1em;
+}
+
+/* Float right */
+img[alt*="right"] {
+  float: right;
+  margin-left: 1em;
+}
+
+/* Top-right corner */
+img[alt*="top-right"] {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+}
+
+/* Bottom-center */
+img[alt*="bottom-center"] {
+  position: absolute;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Thumbnail/small */
+img[alt*="small"] {
+  width: 200px;
+  height: auto;
+}
+
+/* Medium */
+img[alt*="medium"] {
+  width: 400px;
+  height: auto;
+}
+
+/* Large/full-width responsive */
+img[alt*="large"] {
+  width: 80%;
+  max-width: 800px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Square crop */
+img[alt*="square"] {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+}
+
+/* Side-by-side container */
+.inline-images {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 70vh;
+}
+
+/* Override for equal height in flex */
+.inline-images img {
+  height: 300px;
+  width: auto;
+}
+
+/* INLINE IMAGE USAGE
+<div class="inline-images">
+![left](img1.png)
+![right](img2.png)
+</div> */
+
+/* Invert Class for Dark Backgrounds */
+section.invert {
+  background-color: var(--color-deep);
+  color: var(--color-on-deep);
+}
+
+/* Pagination Styling */
+section.invert::after {
+  font-size: 0.7em;
+  color: red;
+}
+
+section.invert h1,
+section.invert h2,
+section.invert h3 {
+  font-family: var(--font-heading);
+  color: var(--color-on-deep);
+}
+
+section.invert a {
+  color: var(--color-highlight);
+  border-bottom-color: var(--color-highlight);
+}
+
+/* Table Styling */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1em 0;
+  font-size: 0.9em;
+  font-family: var(--font-body);
+}
+
+table thead {
+  background-color: var(--color-deep);
+  color: var(--color-ground);
+}
+
+table th {
+  color: var(--color-accent);
+  padding: 0.7em;
+  text-align: left;
+  font-weight: 700;
+  border-bottom: 2px solid var(--color-accent-1);
+}
+
+table td {
+  padding: 0.6em;
+  border-bottom: 1px solid var(--grey-300);
+  color: var(--color-ink);
+}
+
+table tbody tr:nth-child(odd) {
+  background-color: var(--color-surface);
+}
+
+table tbody tr:hover {
+  background-color: rgba(0, 220, 249, 0.08);
+}
+
+/* Footer/Paginator (content area) */
+footer {
+  color: var(--grey-600);
+  font-size: 0.8em;
+  border-top: 1px solid var(--color-accent-1);
+  padding-top: 0.6em;
+  margin-top: 1.2em;
+}
+
+/* Utility Classes for Accent Colors */
+.text-primary {
+  color: var(--color-ink);
+}
+.text-accent-1 {
+  color: var(--color-accent-1);
+}
+.text-accent {
+  color: var(--color-accent);
+}
+.text-accent-2 {
+  color: var(--color-accent-2);
+}
+.text-highlight {
+  color: var(--color-highlight);
+}
+
+.bg-primary {
+  background-color: var(--color-deep);
+  color: var(--color-ground);
+}
+.bg-accent-1 {
+  background-color: var(--color-accent-1);
+  color: var(--color-ink);
+}
+.bg-accent {
+  background-color: var(--color-accent);
+  color: var(--color-ground);
+}
+.bg-accent-2 {
+  background-color: var(--color-accent-2);
+  color: var(--color-ground);
+}
+.bg-highlight {
+  background-color: var(--color-highlight);
+  color: var(--color-ink);
+}
+
+/* Legacy title helpers (if used) */
+section.title header,
+section.title footer {
+  background-color: rgba(16, 111, 189, 0.1);
+  color: var(--grey-300);
+}
+
+section.title header strong {
+  color: var(--color-surface);
+}
+
+section.title h1 {
+  font-family: var(--font-heading);
+  color: var(--color-ground);
+  font-size: 3em;
+  border-bottom: none;
+}
+
+section.title h2 {
+  font-family: var(--font-heading);
+  color: var(--color-accent-1);
+  border-left: none;
+  font-size: 1.6em;
+  font-weight: 400;
+}
+
+/* Custom Theme Layouts */
+
+/* Heading Page Layouts */
+
+/* 1. Minimal Layout */
+section.heading-minimal {
+  background-color: var(--color-ground);
+  color: var(--color-primary);
+  padding: 60px 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+section.heading-minimal h1 {
+  font-size: 3.2em;
+  color: var(--color-primary);
+  border-bottom: 2px solid var(--color-accent-1);
+  padding-bottom: 0.4em;
+  margin-bottom: 0.8em;
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+section.heading-minimal h2 {
+  font-size: 1.4em;
+  color: var(--grey-300);
+  border-left: none;
+  font-weight: 400;
+  margin-bottom: 0;
+  font-family: var(--font-body);
+}
+
+/* 2. Funky Layout */
+section.heading-funky {
+  background: var(--color-highlight);
+  color: var(--color-ground);
+  padding: 40px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+section.heading-funky::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 300px;
+  height: 300px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+}
+
+section.heading-funky h1 {
+  font-size: 3.5em;
+  color: var(--color-ground);
+  border-bottom: 4px solid var(--color-highlight);
+  padding-bottom: 0.3em;
+  margin-bottom: 0.4em;
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+section.heading-funky h2 {
+  font-size: 1.6em;
+  color: var(--color-accent);
+  border-left: none;
+  font-weight: 600;
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-body);
+}
+
+/* 3. Formal Layout */
+section.heading-formal {
+  background-color: var(--color-deep);
+  color: var(--color-on-deep);
+  padding: 80px 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-left: 12px solid var(--color-accent-1);
+  position: relative;
+}
+
+section.heading-formal::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background-color: var(--color-accent-1);
+}
+
+section.heading-formal h1 {
+  font-size: 3em;
+  color: var(--color-on-deep);
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0.6em;
+  letter-spacing: 0.05em;
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+section.heading-formal h2 {
+  font-size: 1.3em;
+  color: var(--color-accent-1);
+  border-left: none;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  margin-bottom: 0;
+  font-family: var(--font-body);
+}
+
+/* 4. Modern Layout */
+section.heading-modern {
+  background-color: var(--color-ground);
+  color: var(--color-primary);
+  padding: 40px 60px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+}
+
+section.heading-modern::before {
+  content: "";
+  grid-column: 2;
+  background: linear-gradient(45deg, var(--color-accent-1), var(--color-accent));
+  border-radius: 8px;
+  height: 100%;
+  min-height: 300px;
+}
+
+section.heading-modern h1 {
+  font-size: 2.8em;
+  color: var(--color-primary);
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0.4em;
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+section.heading-modern h2 {
+  font-size: 1.2em;
+  color: var(--color-accent-2);
+  border-left: 4px solid var(--color-accent-2);
+  padding-left: 0.8em;
+  font-weight: 400;
+  margin-bottom: 0;
+  font-family: var(--font-body);
+}
+
+/* =========================================
+   Variant 1: Default (base theme)
+   ========================================= */
+section.default {
+  color: inherit;
+}
+
+/* =========================================
+   Variant 2: Inverted Style Layout
+   ========================================= */
+section.invert {
+  background-color: var(--color-deep);
+  color: var(--color-on-deep);
+}
+
+section.invert h1,
+section.invert h2,
+section.invert h3,
+section.invert h4,
+section.invert h5,
+section.invert h6 {
+  color: var(--color-on-deep);
+  border-color: var(--color-accent-1);
+}
+
+section.invert h1 {
+  border-bottom: 3px solid var(--color-accent-1);
+}
+
+section.invert p,
+section.invert li,
+section.invert blockquote {
+  color: var(--color-on-deep);
+}
+
+section.invert strong {
+  color: var(--color-accent-1);
+}
+
+section.invert a {
+  color: var(--color-highlight);
+  border-bottom-color: var(--color-highlight);
+}
+
+section.invert a:hover {
+  background-color: var(--color-highlight);
+  color: var(--color-ink);
+  border-bottom-color: transparent;
+}
+
+section.invert code {
+  background-color: rgba(0, 0, 0, 0.3);
+  color: var(--color-highlight);
+}
+
+section.invert pre {
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  border-left-color: var(--color-accent-1);
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  border-radius: 8px;
+}
+
+section.invert pre:hover {
+  box-shadow:
+    0 0 20px rgba(99, 102, 241, 0.5),
+    0 10px 40px rgba(59, 130, 246, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  transform: scale(1.02);
+}
+
+section.invert pre code {
+  background-color: transparent;
+  color: var(--color-ink);
+  padding: 0;
+  font-weight: 900;
+}
+
+section.invert pre code::selection {
+  color: rgb(38, 38, 38);
+  background: yellow;
+}
+
+section.invert .card {
+  background-color: rgba(255, 255, 255, 0.06);
+  border-left-color: var(--color-accent-1);
+}
+
+section.invert table thead {
+  background-color: var(--grey-700);
+  color: var(--color-ink);
+}
+
+section.invert table thead tr th {
+  background-color: var(--color-accent);
+  color: var(--color-ground);
+}
+
+section.invert table td,
+section.invert table th {
+  color: var(--color-accent-1);
+  border-bottom-color: rgba(255, 255, 255, 0.781);
+}
+
+section.invert table tbody tr:nth-child(odd) {
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+section.invert table tbody tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+/* =========================================
+   Variant 3: Gradient Style Layout
+   ========================================= */
+section.gradient {
+  background: linear-gradient(
+    135deg,
+    var(--color-accent-1) 0%,
+    var(--color-accent) 75%,
+    var(--color-deep) 100%
+  );
+  color: var(--color-ground);
+}
+section.gradient header,
+section.gradient footer {
+  color: var(--color-ground);
+  background-color: rgba(16, 111, 189, 0.53);
+}
+
+section.gradient h1,
+section.gradient h2,
+section.gradient h3,
+section.gradient h4,
+section.gradient h5,
+section.gradient h6 {
+  color: var(--color-ground);
+  border-color: var(--color-highlight);
+}
+
+section.gradient h1 {
+  border-bottom: 3px solid var(--color-highlight);
+}
+
+section.gradient h2 {
+  border-left: 4px solid var(--color-highlight);
+}
+
+section.gradient p,
+section.gradient li,
+section.gradient blockquote {
+  color: var(--color-ground);
+}
+
+section.gradient a {
+  color: var(--color-highlight);
+  border-bottom-color: var(--color-highlight);
+}
+
+section.gradient a:hover {
+  background-color: var(--color-highlight);
+  color: var(--color-ink);
+  border-bottom-color: transparent;
+}
+
+section.gradient .card {
+  background-color: rgba(0, 0, 0, 0.15);
+  border-left-color: var(--color-highlight);
+}
+
+section.gradient table thead {
+  background-color: var(--color-deep);
+  color: var(--color-ground);
+}
+
+section.gradient table thead tr th {
+  color: var(--color-accent-1);
+  background-color: rgb(0, 0, 0, 0.8);
+  border-bottom-color: rgba(0, 0, 0, 0.85);
+}
+
+section.gradient table td,
+section.gradient table th {
+  color: var(--grey-100);
+  border-bottom-color: rgba(0, 0, 0, 0.85);
+}
+
+section.gradient table tbody tr:nth-child(odd) {
+  background-color: rgba(0, 0, 0, 0.35);
+}
+
+section.gradient table tbody tr:nth-child(even) {
+  background-color: rgba(0, 0, 0, 0.18);
+}
+
+section.invert table th,
+section.invert table td,
+section.gradient table th,
+section.gradient table td {
+  color: inherit;
+}
+
+/* =========================================
+   Variant 4: Funky Accent Layout
+   ========================================= */
+
+section.funky {
+  background-color: var(--color-highlight);
+  color: var(--color-on-highlight);
+  position: relative;
+  overflow: hidden;
+}
+
+section.funky::before,
+section.funky::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.06);
+}
+
+section.funky::before {
+  width: 260px;
+  height: 260px;
+  top: -80px;
+  right: -40px;
+}
+
+section.funky::after {
+  width: 200px;
+  height: 200px;
+  bottom: -60px;
+  left: -30px;
+}
+
+section.funky h1,
+section.funky h2,
+section.funky h3,
+section.funky h4,
+section.funky h5,
+section.funky h6 {
+  color: var(--color-on-highlight);
+  border-color: var(--color-on-highlight);
+}
+
+section.funky h1 {
+  border-bottom: 4px solid var(--color-primary);
+}
+
+section.funky h2 {
+  border-left: 4px solid var(--color-primary);
+}
+
+section.funky p,
+section.funky li,
+section.funky blockquote {
+  color: var(--color-on-highlight);
+}
+
+section.funky strong {
+  color: var(--color-on-highlight);
+}
+
+section.funky em {
+  color: var(--color-accent);
+}
+
+section.funky a {
+  color: var(--color-on-highlight);
+  border-bottom-color: var(--color-on-highlight);
+}
+
+section.funky a:hover {
+  background-color: var(--color-deep);
+  color: var(--color-highlight);
+  border-bottom-color: transparent;
+}
+
+section.funky code {
+  background-color: rgba(0, 0, 0, 0.07);
+  color: var(--color-ink);
+}
+
+section.funky pre {
+  background-color: var(--color-ground);
+  color: var(--color-ground);
+  border-left-color: var(--color-ink);
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+section.funky pre:hover {
+  box-shadow:
+    0 0 15px rgba(217, 119, 6, 0.35),
+    0 12px 28px rgba(0, 0, 0, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  border-color: rgba(217, 119, 6, 0.3);
+  border-radius: 10px;
+  transform: scale(1.02);
+}
+
+section.funky pre code {
+  background-color: transparent;
+  color: var(--color-ink);
+  padding: 0;
+  font-weight: 900;
+}
+
+section.funky pre code::selection {
+  color: var(--color-ground);
+  background: rgb(255, 76, 57);
+}
+
+section.funky .card {
+  background-color: rgba(255, 255, 255, 0.75);
+  border-left-color: var(--color-ink);
+}
+
+section.funky table thead {
+  background-color: var(--color-deep);
+  color: var(--color-ground);
+}
+
+section.funky table thead tr th {
+  background-color: rgba(0, 0, 0, 0.85);
+  color: var(--color-highlight);
+  border-bottom-color: var(--color-highlight);
+}
+
+section.funky table td,
+section.funky table th {
+  color: var(--color-ink);
+  border-bottom-color: rgba(0, 0, 0, 0.2);
+}
+
+section.funky table tbody tr:nth-child(odd) {
+  background-color: rgba(255, 255, 255, 0.7);
+}
+
+section.funky table tbody tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.45);
+}

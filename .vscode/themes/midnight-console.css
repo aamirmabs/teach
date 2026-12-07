@@ -1,0 +1,167 @@
+/* @theme midnight-console */
+
+@import-theme "core";
+
+/* Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@400&family=Space+Grotesk:wght@400;700&display=swap");
+
+/* Midnight Console — dark, technical, focused
+   ------------------------------------------------------------------------ */
+:root {
+  /* ---- 7 colour-themes roles ---- */
+  --color-ground: #0B1220;          /* dark ground — slide background */
+  --color-surface: #121C30;        /* slightly lighter — cards, panels, table rows */
+  --color-ink: #E6F1FF;            /* light text on dark ground */
+  --color-primary: #22D3EE;        /* cyan — titles, key shapes, buttons */
+  --color-deep: #0F2A3D;           /* darker section/title slides */
+  --color-highlight: #FFB547;      /* amber — marker/underline behind key words */
+  --color-accent: #FF6B5A;         /* coral — small tags, callouts, links */
+
+  /* ---- theme-specific supporting colours ---- */
+  --color-accent-1: #FF6B5A;       /* coral — supporting graphic colour (better contrast on amber) */
+  --color-accent-2: #FF6B5A;       /* coral — supporting graphic colour */
+
+  /* ---- text-on-background tokens (theme-agnostic) ---- */
+  --color-on-deep: var(--color-ink);         /* text on deep backgrounds (title, invert) */
+  --color-on-highlight: var(--color-ground);  /* text on highlight backgrounds (funky) */
+
+  /* ---- numeric grey scale (50-900, dark-mode: 50 = lightest) ---- */
+  --grey-50: #E6F1FF;
+  --grey-100: #c8d8e8;
+  --grey-200: #a0b4c8;
+  --grey-300: #7890a8;
+  --grey-400: #506880;
+  --grey-500: #384860;
+  --grey-600: #283850;
+  --grey-700: #182840;
+  --grey-800: #121C30;
+  --grey-900: #0B1220;
+
+  /* ---- legacy aliases ---- */
+  --color-black: var(--grey-900);
+  --color-white: var(--grey-50);
+
+  /* ---- font tokens ---- */
+  --font-heading: "Space Grotesk", "Inter", sans-serif;
+  --font-body: "Inter", "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "Courier New", monospace;
+  --font-display: "Space Grotesk", "Inter", sans-serif;
+  --font-script: none;
+}
+
+/* Dark-theme overrides for slide classes that assume a light ground */
+section[data-class="invert"] {
+  background-color: var(--color-ink);
+  color: var(--color-ground);
+  border-left-color: var(--color-primary);
+}
+
+section[data-class="invert"] h1,
+section[data-class="invert"] h2,
+section[data-class="invert"] h3,
+section[data-class="invert"] h4,
+section[data-class="invert"] h5,
+section[data-class="invert"] h6 {
+  color: var(--color-ground);
+  border-color: var(--color-primary);
+}
+
+section[data-class="invert"] a { color: var(--color-primary); }
+
+section[data-class="funky"] {
+  background-color: var(--color-highlight);
+  color: var(--color-ground);
+}
+
+section[data-class="funky"] h1,
+section[data-class="funky"] h2,
+section[data-class="funky"] h3,
+section[data-class="funky"] h4,
+section[data-class="funky"] h5,
+section[data-class="funky"] h6 {
+  color: var(--color-ground);
+}
+
+section[data-class="funky"] a { color: var(--color-ground); }
+
+section.gradient {
+  background: linear-gradient(45deg, var(--color-primary), var(--color-accent), var(--color-deep));
+  color: var(--color-ground);
+}
+
+/* Header/footer text on dark ground */
+header strong,
+section[data-class="title"] header strong {
+  color: var(--color-ink);
+}
+
+section header strong {
+  color: var(--color-ink);
+}
+
+/* Funky slide accents: coral instead of cyan (better contrast on amber) */
+section[data-class="funky"] h1 {
+  border-bottom-color: var(--color-accent-1);
+}
+
+
+
+/* Invert slide headings: coral accents instead of cyan */
+section[data-class="invert"] h1,
+section[data-class="invert"] h2,
+section[data-class="invert"] h3 {
+  border-color: var(--color-accent-1);
+}
+
+/* Funky slide h2 left bar: coral instead of cyan */
+section[data-class="funky"] h2 {
+  border-left-color: var(--color-accent-1);
+}
+
+/* Header text: ensure COM4402 (strong) is bright on dark ground */
+header,
+footer {
+  color: var(--grey-300);
+}
+
+section[data-class="title"] header strong {
+  color: var(--color-ink);
+}
+
+section header strong {
+  color: var(--color-ink);
+}
+
+
+
+/* Table hover: coral tint instead of cyan */
+table tbody tr:hover {
+  background-color: rgba(255, 107, 90, 0.12);
+}
+
+
+
+/* Header/footer text on dark ground: lighter grey */
+header,
+footer {
+  color: var(--grey-300) !important;
+}
+
+/* Syntax highlighting (highlight.js) — themed for Midnight Console */
+pre code.hljs { background: var(--color-surface); color: var(--color-ink); }
+code.hljs { padding: 3px 5px; }
+.hljs-comment, .hljs-quote { color: #6b7280; font-style: italic; }
+.hljs-keyword, .hljs-selector-tag, .hljs-type { color: var(--color-accent); }
+.hljs-string { color: #34d399; }
+.hljs-number, .hljs-literal, .hljs-symbol, .hljs-bullet { color: var(--color-highlight); }
+.hljs-title, .hljs-section, .hljs-name, .hljs-tag { color: var(--color-primary); }
+.hljs-attr, .hljs-attribute { color: var(--color-accent-1); }
+.hljs-built_in, .hljs-builtin-name { color: var(--color-accent-2); }
+.hljs-meta { color: #9ca3af; }
+.hljs-emphasis { font-style: italic; }
+.hljs-strong { font-weight: 700; }
+
+/* Force header strong to be bright on all slides */
+header strong {
+  color: var(--color-ink) !important;
+}
