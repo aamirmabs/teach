@@ -20,7 +20,7 @@
 4. **IC4 — Data-Focused Programming and Visualisation:** Working with files and datasets, introductory data visualisation, integrating programming logic with analytical tasks.
 5. **IC5 — Databases and Data-Driven Solutions:** Relational and document database principles, SQL and NoSQL queries, combining database operations with programming logic, ethical and sustainable data handling.
 
-> **Pedagogical Rule:** Indicative content does not require 100% live classroom coverage. Core topics (design, Python fundamentals, functions/data structures, `pytest` testing, Pandas/Seaborn EDA, SQLite + Python) are taught directly; secondary topics (NoSQL/document databases, Git version control, ethical/sustainable data handling) are delegated to guided independent study across the 155 FDL independent hours.
+> **Pedagogical Rule:** Indicative content does not require 100% live classroom coverage, and the assessment is designed from what is taught rather than inherited from the legacy modules. Core topics are taught live: design, Python fundamentals, functions and data structures, file handling, `pytest` testing, SQL queries and CSV import (DB Browser for SQLite), Google Colab with NumPy basics and Pandas cleaning, and Matplotlib/Seaborn visualisation. A skipped topic remains part of the syllabus: it is delegated to guided independent study with a supplied support pack. Self-study packs: more joins; constraints and types; Python-to-SQLite (optional extension); NumPy next steps; more chart types; NoSQL and ethics (document databases, GDPR, sustainable data handling); Git version control.
 
 ### Learning Outcomes (LO1–LO3)
 - **LO1:** Formulate and justify design specifications using appropriate programming methodologies to address complex computational and analytical problems.
@@ -44,11 +44,25 @@
 
 ---
 
-## 3. Proposed 100% Portfolio Assessment Architecture (Assessment 001)
+## 3. Portfolio Assessment Architecture (Assessment 001) — Redesigned from the Taught Content
+
+The previous Part 2 required a Python application connected to SQLite with CRUD. That is no longer taught live, so the assessment now matches what students are taught: Python and `pytest` in Weeks 2–3, and SQL with CSV import in Week 4.
 
 | Portfolio Component | Weight | Aligned LOs | Core Deliverables |
 | --- | --- | --- | --- |
 | **Part 1: Design Specification** | 15% | LO1 | Flowchart/pseudocode + 250–300 word justification of design choices. |
-| **Part 2: Python App, SQLite DB & Tests** | 40% | LO2, LO3 | Modular, PEP 8-compliant Python app connected to SQLite (CRUD + analytical SQL) + `pytest` unit test suite. |
-| **Part 3: Data Analysis & Visualisation** | 25% | LO3 | Google Colab notebook performing data cleaning, Pandas/NumPy EDA, and 4–6 Matplotlib/Seaborn visualisations. |
+| **Part 2: Python Application & SQL Database** | 40% | LO2, LO3 | **Python app (about 25 marks):** modular, PEP 8-compliant app that reads and writes CSV/JSON files with error handling and a `pytest` suite. **SQL database (about 15 marks):** a CSV imported into SQLite, a schema sketch showing keys, and at least five saved analytical queries (including one `INNER JOIN`) with a one-line interpretation each. The Python-to-SQLite self-study pack is an optional extension, not a requirement. |
+| **Part 3: Data Analysis & Visualisation** | 25% | LO3 | Google Colab notebook performing data cleaning, Pandas/NumPy EDA, and 4–6 Matplotlib/Seaborn visualisations with commentary. |
 | **Part 4: Reflective Commentary & Screencast** | 20% | LO1–LO3 | ~1,000-word reflection (coding/testing, SQL vs. NoSQL, ethics/sustainability, Category B AI disclosure) + 3–5 min MP4 screencast. |
+
+---
+
+## 4. Five-Week Blueprint (Current)
+
+| Week | Day 1 (Monday, 5:00 PM) | Day 2 (Saturday, 9:00 AM) |
+| --- | --- | --- |
+| 1 | Computational thinking & program design | Python setup in PyCharm & first scripts |
+| 2 | Decisions, Boolean logic & loops | Functions, basic testing & screencast primer |
+| 3 | Python data structures | File I/O, error handling & report preparation |
+| 4 | SQL queries, one simple join, CSV import & keys | Google Colab, NumPy basics & Pandas loading and cleaning |
+| 5 | Matplotlib & Seaborn visualisation | Support, debrief & individualised portfolio clinic |

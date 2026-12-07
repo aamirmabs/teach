@@ -1,6 +1,6 @@
 # DAT7417: Programming for Data Analytics (FDL) — Moodle Copy-Paste & Session Plan
 
-**How to Use This Document:** Every section below is formatted for direct copy-paste into your Moodle course editor. Each of the **5 weeks** is structured into **2 Online Teaching Days** (**Day 1: Mondays at 5:00 PM**; **Day 2: Saturdays at 9:00 AM**, extendable by 60 minutes for individualised support), with each day split into **Part 1** and **Part 2**. Quizzes are omitted; all hands-on work is supported by downloadable **Markdown (`.md`)** cheat sheets, starter `.zip` packs with automated `pytest` tests (from Week 2), tiered problem statements (**Easy / Medium / Hard**), and end-of-session solution documents. Detailed lesson plans for each session live in the matching `W<n>_D<n>_Granular_Lesson_Plan.md` files.
+**How to Use This Document:** Every section below is formatted for direct copy-paste into your Moodle course editor. Each of the **5 weeks** is structured into **2 Online Teaching Days** (**Day 1: Mondays at 5:00 PM**; **Day 2: Saturdays at 9:00 AM**, extendable by 60 minutes for individualised support), with each day split into **Part 1** and **Part 2**. Quizzes are omitted; all hands-on work is supported by downloadable **Markdown (`.md`)** cheat sheets, starter `.zip` packs (with automated `pytest` tests in Weeks 2–3), tiered problem statements (**Easy / Medium / Hard**), and end-of-session solution documents. Detailed lesson plans for each session live in the matching `W<n>_D<n>_Granular_Lesson_Plan.md` files.
 
 ---
 
@@ -8,7 +8,7 @@
 
 ## Welcome to DAT7417: Programming for Data Analytics (FDL)
 
-Welcome to **DAT7417: Programming for Data Analytics**, a 5-week purely online Flexible and Distributed Learning (FDL) module designed to take you from foundational computational thinking to building tested, database-backed Python applications and data visualisations. No prior programming experience is assumed.
+Welcome to **DAT7417: Programming for Data Analytics**, a 5-week purely online Flexible and Distributed Learning (FDL) module designed to take you from foundational computational thinking to building tested Python programs, querying SQL databases, and analysing and visualising data. No prior programming experience is assumed.
 
 ### Module Contact & Live Online Sessions
 - **Module Leader:** Aamir Abbas (`[INSERT EMAIL]`)
@@ -16,7 +16,7 @@ Welcome to **DAT7417: Programming for Data Analytics**, a 5-week purely online F
 - **Day 1 (Mondays, 5:00 PM):** `[INSERT MONDAY ZOOM LINK]`
 - **Day 2 (Saturdays, 9:00 AM):** `[INSERT SATURDAY ZOOM LINK]`
 - **Extended Support Hours:** Saturday classes can be extended by **60 minutes** for additional individualised support if required.
-- **Software & Tooling:** Local Python development (Weeks 1–4) is carried out exclusively in **PyCharm**; SQL exploration in Week 4 Day 1 uses **DB Browser for SQLite**; cloud-based data analytics and visualisation (Week 5) use **Google Colab**.
+- **Software & Tooling:** Local Python development (Weeks 1–3) is carried out exclusively in **PyCharm**; SQL in Week 4 Day 1 uses **DB Browser for SQLite**; data analytics and visualisation (Week 4 Day 2 onward) use **Google Colab**.
 
 ### Module Essentials & Approved Reading List
 - **Validated Module Specification (DAT7417):** `[INSERT MODULE SPEC LINK]`
@@ -34,9 +34,10 @@ Welcome to **DAT7417: Programming for Data Analytics**, a 5-week purely online F
 
 ### How Supporting Activities Work
 - Every session provides atomic, topic-specific **Cheat Sheets / Quick References (`.md`)**, each with real-life analogies, progressive Simple-to-Complex examples and a *Common Drawbacks* section, plus a **Problem Statement & Tiered Activities (`.md`)** sheet structured across **Easy**, **Medium**, and **Hard** levels.
-- From **Week 2, Day 1 (Part 2)** onward, coding activities come as a downloadable **Starter `.zip`** (function stubs, pre-written `test_*.py` files, `requirements.txt` and sample data). Unzip it, open the folder in PyCharm, click **Install requirements**, and use the green **Play** button next to a test file to check your work. No GitHub knowledge is needed.
-- **Solution Documents (`.md`)** are released **after** you complete the activities—typically at the end of each session—so you can self-check your work.
-- **Graduated Independence:** Week 1 features heavy walkthroughs and guided handholding (~70% guided). Scaffolding steps back in Week 2 (~50%), and Weeks 3–5 flip toward independent, self-managed working time (~30% instruction, 70% practice).
+- From **Week 2, Day 1 (Part 2)** onward, Python coding activities come as a downloadable **Starter `.zip`** (function stubs, pre-written `test_*.py` files, `requirements.txt` and sample data). Unzip it, open the folder in PyCharm, click **Install requirements**, and use the green **Play** button next to a test file to check your work. No GitHub knowledge is needed. In Weeks 4–5 the starter packs contain databases (opened in DB Browser for SQLite) or Colab notebooks with built-in self-check cells.
+- **Solution Documents (`.md` / `.ipynb`)** are released **after** you complete the activities—typically at the end of each session—so you can self-check your work.
+- **Self-Study Support Packs:** Some topics are not taught live, for example further joins, table constraints, NumPy next steps, extra chart types, NoSQL and data ethics, and an optional Python-to-SQLite extension. They are still part of the module. Each has its own handout with worked examples and practice tasks with answers, so you can learn it on your own time.
+- **Graduated Independence:** Week 1 features heavy walkthroughs and guided handholding (~70% guided). Scaffolding steps back in Week 2 (~50%), and Weeks 3–5 flip toward independent, self-managed working time (~30% instruction, 70% practice). Week 5 Day 2 is a support session with no new content.
 
 ### Generative AI Policy (Category B)
 - **Permitted:** Debugging error messages, clarifying Python/SQL syntax, checking grammar/clarity in written reflections.
@@ -45,8 +46,8 @@ Welcome to **DAT7417: Programming for Data Analytics**, a 5-week purely online F
 
 ### Summative Assessment 001 — Portfolio (100%)
 1. **Part 1 — Design Specification (15%, LO1):** Flowchart/pseudocode + 250–300 word justification of design choices.
-2. **Part 2 — Python Application, SQLite Database & Tests (40%, LO2 & LO3):** Modular, PEP 8-compliant Python app in PyCharm connected to SQLite (CRUD + analytical queries) with a `pytest` unit test suite.
-3. **Part 3 — Data Analysis & Visualisation (25%, LO3):** Google Colab notebook performing data cleaning, Pandas/NumPy EDA, and 4–6 Matplotlib/Seaborn visualisations.
+2. **Part 2 — Python Application & SQL Database (40%, LO2 & LO3):** (a) A modular, PEP 8-compliant Python application that reads and writes CSV/JSON files with error handling and a `pytest` unit test suite (about 25 marks). (b) A SQLite database built by importing a CSV, with a schema sketch showing primary and foreign keys and at least five saved analytical SQL queries, including one `INNER JOIN`, each with a one-line interpretation (about 15 marks). Connecting Python to SQLite is an optional extension.
+3. **Part 3 — Data Analysis & Visualisation (25%, LO3):** Google Colab notebook performing data cleaning, Pandas/NumPy EDA, and 4–6 Matplotlib/Seaborn visualisations with commentary.
 4. **Part 4 — Reflective Commentary & Screencast (20%, LO1–LO3):** ~1,000-word reflection (coding/testing practice, SQL vs. NoSQL trade-offs, ethical/sustainable data handling, AI disclosure) + 3–5 minute MP4 walkthrough.
 
 **Report Formatting & File Naming Standards:**
@@ -207,95 +208,90 @@ By the end of this session, you will be able to:
 
 ---
 
-## WEEK 4: SQL & DATABASE-BACKED PYTHON
-**Week 4 Introduction:** This week is about databases, so that SQLite can become a real part of your portfolio. Monday is purely SQL, run against ready-made databases. Saturday takes you from a CSV file to a database you design yourself, then connects it to Python. Both sessions start from a finished, working database and work backwards. Instruction is ~30%; the rest is handout-driven practice.
+## WEEK 4: SQL, GOOGLE COLAB & PANDAS
+**Week 4 Introduction:** This week moves from Python programs to data. Monday is purely SQL, run in DB Browser for SQLite against ready-made databases, and you import a CSV into a table of your own. Saturday moves to **Google Colab**, where you meet NumPy and use Pandas to load and clean data, including data from your SQLite file. Instruction is ~30%; the rest is handout-driven practice. Topics we do not teach live have their own self-study packs.
 
-### Week 4, Day 1 (Monday, 5:00 PM): SQL Queries on Working Databases
+### Week 4, Day 1 (Monday, 5:00 PM): SQL Queries, One Simple Join & CSV Import
 By the end of this session, you will be able to:
 1. Explain how a relational database differs from a flat CSV or Excel sheet (tables, primary keys, foreign keys).
 2. Retrieve, filter and sort data using `SELECT`, `WHERE`, `ORDER BY` and `LIMIT`.
-3. Summarise data using aggregate functions with `GROUP BY` and `HAVING`.
-4. Combine tables using `JOIN` and translate a plain-English question into a query (LO3).
+3. Summarise data using aggregate functions with `GROUP BY` and `HAVING`, and combine two tables with one `INNER JOIN`.
+4. Import a CSV file into a SQLite table and translate a plain-English question into a query (LO3).
 
-- **Part 1 (Start at the End):** Look at a working `clinic.db` next to its source CSV, then read, filter and sort data with handout query packs.
-- **Part 2:** `GROUP BY`, `HAVING` and `JOIN` on `clinic.db` and `retail.db`, with more handout practice.
+- **Part 1 (Start at the End):** Look at a working `clinic.db` next to its source CSV, learn what primary and foreign keys are, then read, filter and sort data with handout query packs.
+- **Part 2:** `GROUP BY`, `HAVING`, one `INNER JOIN`, importing a CSV with the DB Browser wizard, and more handout practice.
 - **Presentations & Recording:** Week 4 Day 1 Slides + `[INSERT SESSION RECORDING LINK]`
-- **Tutorials & Walkthroughs:** Short guided query walkthroughs in DB Browser for SQLite; the remaining time is independent query practice.
+- **Tutorials & Walkthroughs:** Four short guided walkthroughs in DB Browser for SQLite; the remaining time is independent query practice.
 - **Supporting Markdown Documents:**
   - `W4_D1_Setup_DB_Browser_for_SQLite.md`
   - `W4_D1_CheatSheet_SQL_Select_Filter_Sort.md`
   - `W4_D1_CheatSheet_SQL_Aggregate_and_Join.md`
-  - `W4_D1_Starter.zip` (sample databases and query handout packs)
+  - `W4_D1_CheatSheet_CSV_Import_and_Keys.md`
+  - `W4_D1_Starter.zip` (sample databases, source CSVs and query handout packs)
   - `W4_D1_Activities_SQL_Queries.md` (Problem statements: Easy / Medium / Hard + self-study bank)
   - `W4_D1_Solutions_SQL_Queries.md` *(Released at end of session)*
-  - `W4_D2_PreRead_CSV_to_Database.md` *(Bridge to Day 2)*
+  - **Self-study packs:** `W4_D1_SelfStudy_More_Joins.md`, `W4_D1_SelfStudy_Constraints_and_Types.md`, and the optional `W4_SelfStudy_Python_and_SQLite_Pack.md` with `W4_SelfStudy_Python_SQLite_Starter.zip`
+  - `W4_D2_PreRead_Google_Colab_and_Pandas.md` *(Bridge to Day 2)*
 - **Further Reading:** Beaulieu (2020), *Learning SQL* (3rd ed.); DeBarros (2022), *Practical SQL* (2nd ed.); Kline, Obe & Hsu (2022), *SQL in a Nutshell* (4th ed.).
+- **Portfolio Milestone:** Choose a CSV for the SQL database component of **Part 2**, import it, and write down five analytical questions.
 
-### Week 4, Day 2 (Saturday, 9:00 AM + Optional 60-Min Support): From CSV to Database & Python `sqlite3`
+### Week 4, Day 2 (Saturday, 9:00 AM + Optional 60-Min Support): Google Colab, NumPy Basics & Pandas Cleaning
 By the end of this session, you will be able to:
-1. Convert a CSV file into a SQLite table and justify your choice of columns, types and keys.
-2. Design two or three linked tables using primary and foreign keys.
-3. Perform create, read, update and delete operations from Python using parameterized `sqlite3` queries.
-4. Test database code with `pytest` using an in-memory database and integrate it into your portfolio app (LO2, LO3).
+1. Set up and run reproducible analysis workflows in **Google Colab** notebooks.
+2. Perform simple vectorised calculations with NumPy arrays.
+3. Load tabular data from CSV files and from your SQLite database into Pandas DataFrames.
+4. Diagnose data quality issues (missing values, duplicates, inconsistent types) and build a repeatable cleaning pipeline (LO3).
 
-- **Part 1 (Start at the End):** Compare a CSV with the finished database built from it, convert it with Python, then design your own tables from a second CSV.
-- **Part 2:** Parameterized CRUD functions, SQL-injection awareness, in-memory `pytest` checks, and wiring the database into your Part 2 application.
+- **Part 1:** Navigating Colab, a short NumPy demo (vectorised arithmetic), `pd.read_csv()`, `.info()` and `.describe()`.
+- **Part 2:** `pd.read_sql_query()` from SQLite, handling nulls and duplicates, string and type cleaning, derived columns, and exporting a clean dataset.
 - **Presentations & Recording:** Week 4 Day 2 Slides + `[INSERT SESSION RECORDING LINK]`
-- **Tutorials & Walkthroughs:** Two focused walkthroughs, then handout-driven practice and an optional 60-min Saturday clinic.
+- **Tutorials & Walkthroughs:** Two concise walkthroughs; independent cleaning lab and optional 60-min Saturday clinic.
 - **Supporting Markdown Documents:**
-  - `W4_D2_CheatSheet_CSV_to_SQLite.md`
-  - `W4_D2_CheatSheet_Schema_Design_and_Keys.md`
-  - `W4_D2_CheatSheet_Python_SQLite_CRUD.md`
-  - `W4_D2_Starter.zip`
-  - `W4_D2_Activities_CSV_to_Database.md` (Problem statements: Easy / Medium / Hard + self-study bank)
-  - `W4_D2_Solutions_CSV_to_Database.md` *(Released at end of session)*
-  - `W5_D1_PreRead_Google_Colab_and_Pandas.md` *(Bridge to Week 5)*
-- **Further Reading:** Beaulieu (2020), *Learning SQL* (3rd ed.); DeBarros (2022), *Practical SQL* (2nd ed.); official Python `sqlite3` documentation.
-- **Portfolio Milestone (Week 4):** Integrate your SQLite database, parameterized CRUD and `pytest` tests into **Part 2 (40%)**.
+  - `W4_D2_CheatSheet_Colab_and_NumPy.md`
+  - `W4_D2_CheatSheet_Pandas_Loading_and_Cleaning.md`
+  - `W4_D2_Starter_Colab.zip` (starter notebook and messy sample data)
+  - `W4_D2_Portfolio_Dataset_Guide.md`
+  - `W4_D2_Activities_Pandas_Cleaning.md` (Problem statements: Easy / Medium / Hard + self-study bank)
+  - `W4_D2_Solutions_Pandas_Cleaning.ipynb` *(Released at end of session)*
+  - **Self-study packs:** `W4_D2_SelfStudy_NumPy_Next_Steps.md` and `W5_SelfStudy_NoSQL_and_Ethics_Pack.md` (document databases, GDPR, sustainable data handling, with reflection prompts for Part 4)
+  - `W5_D1_PreRead_Matplotlib_Seaborn.md` *(Bridge to Week 5)*
+- **Further Reading:** McKinney (2022), *Python for Data Analysis* (3rd ed.), data loading and cleaning chapters; Grus (2019), *Data Science from Scratch*.
+- **Portfolio Milestone (Week 4):** Clean the dataset for **Part 3 (25%)** in Colab and check that your **Part 2** SQL component has five analytical queries.
 
 ---
 
-## WEEK 5: DATA ANALYSIS, VISUALISATION & SUBMISSION
-**Week 5 Introduction:** In this final week (~30% instruction, 70% independent practice), you move from PyCharm to **Google Colab** to clean, analyse and visualise data, then wrap up with a short NoSQL and ethics overview. The Saturday support hour doubles as a portfolio clinic. Report preparation and the screencast primer were covered in Weeks 2 and 3, so use the portfolio checklist to finish.
+## WEEK 5: VISUALISATION & PORTFOLIO SUPPORT
+**Week 5 Introduction:** In this final week, Monday is a short visualisation session in Google Colab and Saturday is a support session with no new content. Use the finalisation checklist to finish and submit your portfolio.
 
-### Week 5, Day 1 (Monday, 5:00 PM): Google Colab, NumPy & Pandas Data Cleaning
+### Week 5, Day 1 (Monday, 5:00 PM): Data Visualisation with Matplotlib & Seaborn
 By the end of this session, you will be able to:
-1. Set up and run reproducible analysis workflows in **Google Colab** notebooks.
-2. Load tabular data from CSV files and from your SQLite database into Pandas DataFrames.
-3. Diagnose data quality issues (missing values, duplicates, inconsistent types, outliers).
-4. Build and export a repeatable cleaning pipeline (LO3).
+1. Choose appropriate chart types for a given analytical question.
+2. Build clear, accessible Matplotlib and Seaborn visualisations in Colab.
+3. Write concise, evidence-based commentary on what your charts show (LO3).
+4. Identify misleading chart design and correct it.
 
-- **Part 1:** Navigating Colab, NumPy vectorised operations, `pd.read_csv()`, `pd.read_sql_query()`, `.info()` and `.describe()`.
-- **Part 2:** Filtering with `loc`/`iloc`, handling nulls and duplicates, string and type cleaning, derived columns, and exporting a clean dataset.
+- **Part 1:** Chart choice, accessibility and the commentary template (Walkthrough: fix a poor chart), then independent practice.
+- **Part 2:** Distribution, category and correlation charts in Seaborn (Walkthrough: three charts), then independent practice on your own Part 3 dataset.
 - **Presentations & Recording:** Week 5 Day 1 Slides + `[INSERT SESSION RECORDING LINK]`
-- **Tutorials & Walkthroughs:** Concise Colab starter demo; independent cleaning lab.
+- **Tutorials & Walkthroughs:** One chart-design critique and one visualisation walkthrough; independent lab.
 - **Supporting Markdown Documents:**
-  - `W5_D1_CheatSheet_Colab_and_NumPy.md`
-  - `W5_D1_CheatSheet_Pandas_Cleaning.md`
-  - `W5_D1_Starter_Colab.zip` (starter notebook and messy sample data)
-  - `W5_D1_Activities_Pandas_Cleaning.md` (Problem statements: Easy / Medium / Hard + self-study bank)
-  - `W5_D1_Solutions_Pandas_Cleaning.ipynb` *(Released at end of session)*
-  - `W5_D2_PreRead_Matplotlib_Seaborn.md` *(Bridge to Day 2)*
-- **Further Reading:** McKinney (2022), *Python for Data Analysis* (3rd ed.), data cleaning and loading chapters; Grus (2019), *Data Science from Scratch*.
-- **Portfolio Milestone (Week 5, Day 1):** Clean the dataset for **Part 3 (25%)** in Colab.
+  - `W5_D1_CheatSheet_Matplotlib_Seaborn.md`
+  - `W5_D1_Starter_Colab.zip`
+  - `W5_D1_Activities_EDA_Visualisation.md` (Problem statements: Easy / Medium / Hard + self-study bank)
+  - `W5_D1_Solutions_EDA_Visualisation.ipynb` *(Released at end of session)*
+  - **Self-study pack:** `W5_D1_SelfStudy_More_Chart_Types.md`
+  - `W5_D2_Portfolio_Finalisation_Checklist.md` *(Pre-submission checklist; used in Day 2)*
+- **Further Reading:** McKinney (2022), *Python for Data Analysis* (3rd ed.), plotting and visualisation chapter.
+- **Portfolio Milestone (Week 5, Day 1):** Complete **Part 3 (25%)**.
 
-### Week 5, Day 2 (Saturday, 9:00 AM + Optional 60-Min Portfolio Clinic): NoSQL & Ethics Overview, Visualisation
-By the end of this session, you will be able to:
-1. Contrast relational (SQL) and document (JSON/NoSQL) data models for different analytical needs (LO3).
-2. Identify key ethical and sustainable data-handling practices (GDPR, anonymisation).
-3. Choose appropriate chart types and build clear, accessible Matplotlib and Seaborn visualisations in Colab.
-4. Write concise, evidence-based commentary on what your charts show (LO3).
+### Week 5, Day 2 (Saturday, 9:00 AM + Optional 60-Min Support): Support, Debrief & Portfolio Clinic
+This session has no new content. Use it to catch up, ask questions, rehearse your screencast and get individualised feedback before you submit.
 
-- **Part 1:** Short NoSQL and ethics overview. This is mainly a debrief of the guided independent-study reading, and it feeds your Part 4 reflection.
-- **Part 2:** Matplotlib and Seaborn fundamentals, distribution and category plots, correlation heatmaps, accessibility and analytical commentary, then independent visualisation practice.
-- **Presentations & Recording:** Week 5 Day 2 Slides + `[INSERT SESSION RECORDING LINK]`
-- **Tutorials & Walkthroughs:** One short chart-design critique and one visualisation walkthrough; the optional 60-minute extension is an individual portfolio clinic.
+- **Format:** A short overview, independent work with an open help channel, bookable 15-minute one-to-one slots, and an optional 15-minute debrief of the NoSQL and ethics pack.
+- **Presentations & Recording:** Week 5 Day 2 Overview + `[INSERT SESSION RECORDING LINK]`
 - **Supporting Markdown Documents:**
-  - `W5_D2_CheatSheet_NoSQL_and_Ethics_Overview.md`
-  - `W5_D2_CheatSheet_Matplotlib_Seaborn.md`
-  - `W5_D2_Starter_Colab.zip`
-  - `W5_D2_Activities_EDA_Visualisation.md` (Problem statements: Easy / Medium / Hard + self-study bank)
-  - `W5_D2_Solutions_EDA_Visualisation.ipynb` *(Released at end of session)*
-  - `W5_D2_Portfolio_Finalisation_Checklist.md` (Pre-submission verification checklist)
-- **Further Reading:** McKinney (2022), *Python for Data Analysis* (3rd ed.), plotting and visualisation chapter; short GDPR and ethical data-handling guide; curated introduction to JSON/NoSQL.
-- **Portfolio Milestone (Week 5):** Complete **Part 3 (25%)**, finalise **Part 2** and **Part 4** (reflection and screencast), and submit **Assessment 001**.
+  - `W5_D2_Support_Agenda_and_Booking.md`
+  - `W5_D2_Common_Fixes_and_FAQ.md`
+  - `W5_D2_Catch_Up_Pathways.md`
+  - `W5_D2_Portfolio_Finalisation_Checklist.md`
+- **Portfolio Milestone (Week 5):** Finalise **Part 2** and **Part 4** (reflection and screencast), check all four parts against the checklist, and submit **Assessment 001**.
