@@ -42,64 +42,9 @@ size: 16:9
 
 <!-- _class: default -->
 
-## Core Flowchart Shapes (1 of 2)
+## Essential Flowchart Symbols
 
-<div class="cols cols-3">
-<div class="card">
-
-### Terminator (Oval)
-Marks **START** and **END** of the algorithm.
-
-<!-- [IMAGE PLACEHOLDER: images/shape-oval.png — Oval Start/End symbol] -->
-*[Image placeholder: Oval]*
-
-</div>
-<div class="card">
-
-### Input / Output (Parallelogram)
-Reading data in or displaying results out.
-
-<!-- [IMAGE PLACEHOLDER: images/shape-parallelogram.png — Parallelogram Input/Output symbol] -->
-*[Image placeholder: Parallelogram]*
-
-</div>
-<div class="card">
-
-### Process (Rectangle)
-A calculation, assignment, or action step.
-
-<!-- [IMAGE PLACEHOLDER: images/shape-rectangle.png — Rectangle Process symbol] -->
-*[Image placeholder: Rectangle]*
-
-</div>
-</div>
-
----
-
-<!-- _class: default -->
-
-## Core Flowchart Shapes (2 of 2)
-
-<div class="cols cols-2-eq">
-<div class="card accent-cambridge">
-
-### Decision (Diamond)
-A `Yes` / `No` (True / False) question with **two labelled outgoing arrows**.
-
-<!-- [IMAGE PLACEHOLDER: images/shape-diamond.png — Diamond Decision symbol] -->
-*[Image placeholder: Diamond]*
-
-</div>
-<div class="card accent-naples">
-
-### Flowlines (Arrows)
-Show the exact direction of execution from one shape to the next.
-
-<!-- [IMAGE PLACEHOLDER: images/shape-arrow.png — Directional Arrow flowline] -->
-*[Image placeholder: Arrow]*
-
-</div>
-</div>
+![h:500 center](images/basic-symbols-table.jpg)
 
 ---
 

@@ -10,7 +10,7 @@ size: 16:9
 <!-- _class: title -->
 
 # IPO Tables & Execution Sheets
-## Decomposing Problems and Hand-Tracing State
+## From Idea to Structured Plan — Step by Step
 
 **Week 1, Day 1 · Part 1**
 
@@ -18,71 +18,125 @@ size: 16:9
 
 <!-- _class: default -->
 
-## The IPO Model
+## Where We Are Going in This Deck
 
-Every program—from a 3-line calculator to an analytics pipeline—follows **Input → Process → Output**.
-
-| Input (What goes in) | Process (What happens) | Output (What comes out) |
-| --- | --- | --- |
-| Raw values from a user, file, or database | Calculations, rules, and transformations | Results displayed, saved, or charted |
-
-**Watch out for hidden inputs:** fixed constants like a 20% VAT rate (`0.20`) or a 12-minute consultation slot belong in your design explicitly.
+1. **Introduce** the Input–Process–Output (IPO) model with an everyday analogy
+2. **Recollect** our tea & commute examples to spot Inputs, Processes, and Outputs
+3. **Apply (Simple):** build a clean IPO table for a single-formula problem
+4. **Apply (Complex):** handle a multi-step problem with a decision rule
+5. **Dry-Run:** use an **Execution Sheet** to trace variables on paper before coding
 
 ---
 
 <!-- _class: default -->
 
-## Walkthrough 1A: Clinic Waiting-Time Calculator
+## Introduce: The IPO Model (Everyday Analogy)
 
-**Scenario:** A walk-in clinic averages **12 minutes** per patient. Given the number of patients ahead in the queue, estimate the waiting time.
+Think of a **vending machine**:
+
+<div class="cols cols-3">
+<div class="card accent-azul">
+
+### Input
+What goes **in**:
+- Coins / card tap
+- Selection code (`B4`)
+
+</div>
+<div class="card accent-cambridge">
+
+### Process
+What happens **inside**:
+- Check payment ≥ price
+- Release spiral `B4`
+- Calculate change
+
+</div>
+<div class="card accent-naples">
+
+### Output
+What comes **out**:
+- Snack dispensed
+- Change returned
+
+</div>
+</div>
+
+Every Python program you write this term follows this exact **Input → Process → Output** structure.
+
+---
+
+<!-- _class: default -->
+
+## Recollect: Spot I, P, and O in Our Earlier Examples
+
+Quick check—link back to our **Cup of Tea** and **Commute** examples:
+
+| Scenario | Input | Process | Output |
+| --- | --- | --- | --- |
+| **Cup of Tea** | Water, tea bag, milk | Boil water, steep 3 mins, stir | Hot cup of tea |
+| **Commute** | Start, destination, live timetable | Check cancellations, pick fastest route | Arrival at Point B |
+
+Notice how **Abstraction** helped us list only the essential inputs!
+
+---
+
+<!-- _class: default -->
+
+## Apply (Simple): Water Bottle Packer
+
+**Problem:** Given a total volume of water in millilitres (e.g. `3200 ml`), how many full `500 ml` bottles can we fill, and how many millilitres remain?
 
 | Input | Process | Output |
 | --- | --- | --- |
-| `patients_ahead` (integer) | `wait_time = patients_ahead * 12` | `"Estimated wait: <wait_time> minutes"` |
+| `total_ml` (whole number) | `full_bottles = total_ml // 500` | `full_bottles` |
+| | `remainder_ml = total_ml % 500` | `remainder_ml` |
 
-*Common drawback:* never put `"display wait_time"` in the Process column—displaying belongs in **Output**.
-
----
-
-<!-- _class: default -->
-
-## What Is an Execution Sheet (Trace Table)?
-
-An **execution sheet** lets you play the role of the computer on paper. You track every variable's value step by step before writing any code.
-
-### Trace: `patients_ahead = 4`
-
-| Step | Action | `patients_ahead` | `wait_time` | Output |
-| --- | --- | --- | --- | --- |
-| 1 | `INPUT patients_ahead` | `4` | — | — |
-| 2 | `SET wait_time = patients_ahead * 12` | `4` | `48` | — |
-| 3 | `OUTPUT wait_time` | `4` | `48` | `Estimated wait: 48 minutes` |
+One input, two straightforward calculations, two clear outputs.
 
 ---
 
 <!-- _class: default -->
 
-## Always Test an Edge Case
+## Apply (Complex): Clinic Invoice with VAT & Discount
 
-What happens if `patients_ahead = 0`?
+**Problem:** A clinic charges per consultation. If a patient books **3 or more** visits, apply a **10% discount** before adding **20% VAT**.
 
-| Step | Action | `patients_ahead` | `wait_time` | Output |
-| --- | --- | --- | --- | --- |
-| 1 | `INPUT patients_ahead` | `0` | — | — |
-| 2 | `SET wait_time = patients_ahead * 12` | `0` | `0` | — |
-| 3 | `OUTPUT wait_time` | `0` | `0` | `Estimated wait: 0 minutes` |
+| Input | Process | Output |
+| --- | --- | --- |
+| `visits` (integer) | `base = visits * fee` | `subtotal` |
+| `fee` (decimal £) | **IF** `visits >= 3`: `subtotal = base * 0.90` **ELSE**: `subtotal = base` | `vat_amount` |
+| | `vat_amount = subtotal * 0.20` | `grand_total` |
+| | `grand_total = subtotal + vat_amount` | |
 
-The calculation works, but `"You can go straight in"` would be much friendlier—which is why we need **decisions** in Part 2.
+Now our **Process** column includes both arithmetic *and* a conditional branch.
+
+---
+
+<!-- _class: default -->
+
+## Introduce: Execution Sheets (Dry-Running on Paper)
+
+How do you know your IPO logic works **before** writing a single line of Python?
+You **dry-run** it using an **Execution Sheet** (also called a **trace table**):
+
+- Pick realistic test inputs (e.g. `total_ml = 3200`, or `visits = 4, fee = 50`).
+- Walk through every step in order, writing down the value of each variable as it changes.
+- Catch formula mistakes on paper in 30 seconds instead of debugging for 30 minutes.
 
 ---
 
 <!-- _class: invert -->
 
-## Common Drawbacks to Avoid
+## Apply: Worked Execution Sheet (Clinic Invoice)
 
-- Putting outputs inside the **Process** column
-- Forgetting units (minutes vs hours, £ vs pence, kg vs g)
-- Updating variables out of order on a trace table
-- Testing only one "happy path" and skipping `0` or boundary values
+**Test Case:** `visits = 4`, `fee = 50.00`
 
-> Keep your **IPO & Execution Sheets** PDF cheat sheets open as we move into Part 2 after the break.
+| Step | Action | `base` | `subtotal` | `vat_amount` | `grand_total` |
+| --- | --- | --- | --- | --- | --- |
+| 1 | `base = 4 * 50.00` | `200.00` | — | — | — |
+| 2 | `visits >= 3` is **True** → `200 * 0.90` | `200.00` | `180.00` | — | — |
+| 3 | `vat_amount = 180.00 * 0.20` | `200.00` | `180.00` | `36.00` | — |
+| 4 | `grand_total = 180.00 + 36.00` | `200.00` | `180.00` | `36.00` | **`216.00`** |
+
+**Quick Check:** What would `grand_total` be if `visits = 2` and `fee = 50.00`? *(Answer: `£120.00`.)*

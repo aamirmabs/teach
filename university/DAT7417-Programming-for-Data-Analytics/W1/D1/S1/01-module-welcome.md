@@ -9,33 +9,32 @@ size: 16:9
 
 <!-- _class: title -->
 
-# Welcome to DAT7417
-## Programming for Data Analytics (FDL)
+# DAT7417: Programming for Data Analytics
+## Module Welcome, FDL Model & 5-Week Calendar
 
-**Week 1, Day 1 · Monday, 7 December 2026**
-Module Leader: Aamir Abbas
+**Week 1, Day 1 · Monday, 7 December 2026 · Part 1**
 
 ---
 
 <!-- _class: default -->
 
-## What This Module Is About
+## What Is FDL (Flexible Distributed Learning)?
 
 <div class="cols cols-2-eq">
 <div class="card accent-azul">
 
-### Where You Start
-- No prior programming experience assumed
-- Today is **100% code-free**
-- We build problem-solving habits before touching Python syntax
+### How FDL Works
+- **Synchronous live sessions** twice a week online (Monday 5:00 PM & Saturday 9:00 AM)
+- **Supported self-study packs** between sessions so you consolidate at your own pace
+- **Optional +60-minute support** after Saturday sessions for one-to-one help
 
 </div>
 <div class="card accent-cambridge">
 
-### Where You Finish
-- Modular, tested Python applications in **PyCharm**
-- Analytical SQL queries in **DB Browser for SQLite**
-- Cleaned datasets & visualisations in **Google Colab**
+### Why It Fits Analytics
+- Intensive 5-week block built around **applied hands-on practice**
+- Weekly portfolio releases let you build your final work incrementally
+- You get continuous formative feedback before final submission
 
 </div>
 </div>
@@ -44,68 +43,42 @@ Module Leader: Aamir Abbas
 
 <!-- _class: default -->
 
-## How Our 5-Week FDL Block Works
+## Graduated Independence Across the 5 Weeks
 
-<div class="cols cols-2-eq">
-<div>
-
-### Weekly Rhythm
-- **Day 1:** Mondays, 5:00 PM (Online via Zoom)
-- **Day 2:** Saturdays, 9:00 AM (+ optional 60-minute individualised support)
-- Each day is split into **Part 1** and **Part 2**
-
-</div>
-<div>
-
-### Graduated Independence
-- **Week 1:** ~70% guided walkthroughs / 30% practice
-- **Week 2:** ~50% guided / 50% practice
-- **Weeks 3–5:** ~30% concise instruction / 70% active practice
-- **Week 5, Day 2:** Support & portfolio clinic
-
-</div>
-</div>
-
----
-
-<!-- _class: default -->
-
-## Teaching Calendar (Dec 2026 – Jan 2027)
-
-| Week | Day 1 (Monday, 5:00 PM) | Day 2 (Saturday, 9:00 AM) | Focus |
+| Weeks | Guided vs Practice | Live Session Focus | Self-Study Focus |
 | --- | --- | --- | --- |
-| **Week 1** | 7 Dec 2026 | 12 Dec 2026 | Program Design & PyCharm Setup |
-| **Week 2** | 14 Dec 2026 | 19 Dec 2026 | Control Flow, Functions & `pytest` |
-| **Holiday** | *21 Dec 2026 – 3 Jan 2027* | *No classes* | *Winter Break* |
-| **Week 3** | 4 Jan 2027 | 9 Jan 2027 | Data Structures, Files & Error Handling |
-| **Week 4** | 11 Jan 2027 | 16 Jan 2027 | SQL (DB Browser) & Colab / Pandas |
-| **Week 5** | 18 Jan 2027 | 23 Jan 2027 | Visualisation (Seaborn) & Portfolio Clinic |
+| **Week 1** | ~70% guided / 30% practice | Design thinking, PyCharm setup, Python basics | Cheat sheets, PyCharm setup, Part 1 draft |
+| **Week 2** | ~55% guided / 45% practice | Conditionals, loops, lists, dicts, modular functions | Tiered exercises, Part 1 submission, Part 2 start |
+| **Week 3** | ~45% guided / 55% practice | Files, exceptions, OOP basics, `pytest` testing | Unit tests, code refactoring, Part 2 progress |
+| **Week 4** | ~40% guided / 60% practice | SQL (`INNER JOIN`), DB Browser, Colab, NumPy, Pandas | Advanced SQL joins/constraints, Pandas cleaning |
+| **Week 5** | ~25% guided / 75% practice | Seaborn visualisation, clinic & individualised support | NoSQL/ethics self-study, final portfolio polish |
 
 ---
 
 <!-- _class: default -->
 
-## Portfolio Release & Submission Calendar
+## 5-Week Teaching Calendar
 
-Portfolios are assessed at the end of the module. You have **one full week** after the final class to submit.
-
-| Milestone | Target Date |
-| --- | --- |
-| **Part 1 (Design) brief & milestone** | Week 1 (12 Dec 2026) |
-| **Part 2 (Python & SQL) milestones** | Weeks 2–4 (19 Dec 2026 – 16 Jan 2027) |
-| **Part 3 (Colab & Visualisation) milestone** | Week 5, Day 1 (18 Jan 2027) |
-| **Final Support & Portfolio Clinic** | Week 5, Day 2 (23 Jan 2027) |
-| **Final Portfolio Submission Deadline** | **Saturday, 30 January 2027, 5:00 PM** |
+| Week | Monday (5:00 PM) | Saturday (9:00 AM + Support) |
+| --- | --- | --- |
+| **W1** | **7 Dec:** Computational Thinking, IPO, Flowcharts, Pseudocode | **12 Dec:** PyCharm, Variables, Types, Casting, f-Strings |
+| **W2** | **14 Dec:** Conditionals, Loops & Input Validation | **19 Dec:** Lists, Dicts, Functions & Modularity |
+| *Break* | *Winter Holiday: 21 Dec 2026 – 3 Jan 2027* | *Optional catch-up & portfolio progress* |
+| **W3** | **4 Jan:** File I/O, JSON & Exception Handling | **9 Jan:** OOP Basics & `pytest` Verification |
+| **W4** | **11 Jan:** SQL, CSV Import & `INNER JOIN` (DB Browser) | **16 Jan:** Colab, NumPy & Pandas Cleaning |
+| **W5** | **18 Jan:** Data Visualisation with Seaborn | **23 Jan:** Portfolio Clinic, Debrief & Catch-Up |
 
 ---
 
 <!-- _class: invert -->
 
-## How Your Materials Are Provided
+## Portfolio Milestones & Submission Dates
 
-- **Slide decks:** exported as interactive HTML for easy browser revision
-- **Cheat sheets, worksheets & solutions:** exported as downloadable PDFs
-- **Starter packs (from Week 2):** downloadable `.zip` folders with automated tests
-- **Self-study packs:** guided PDF handouts for independent study topics
+| Portfolio Component | Release Date | Submission Due |
+| --- | --- | --- |
+| **Part 1:** Design Specification | Sat, **12 Dec 2026** (W1) | Sat, **19 Dec 2026** (W2) |
+| **Part 2:** Python & SQL | Sat, **19 Dec 2026** (W2) | Sat, **16 Jan 2027** (W4) |
+| **Part 3:** Analytics & Visualisation | Mon, **11 Jan 2027** (W4) | Sat, **30 Jan 2027** (Final) |
+| **Portfolio Presentation** | Mon, **18 Jan 2027** (W5) | Sat, **30 Jan 2027** (Final) |
 
-> Every topic has its own focused slide deck so you can jump straight to what you need when revising.
+> **Final portfolio deadline:** Saturday, **30 January 2027 at 5:00 PM**.
