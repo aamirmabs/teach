@@ -35,7 +35,7 @@ Before creating any new module plan, weekly syllabus, daily lesson plan, or stud
     - *Transition Phase (e.g., Week 2):* Balanced (~50% guided / 50% practice).
     - *Independent Phase (e.g., Weeks 3–5):* Independently managed lab time (~30% concise instruction / 70% active coding, debugging, and clinic support).
   - Use **formal, consistent session labels** (*Part 1* and *Part 2*) and predictable weekly rhythms.
-  - Eliminate submission fatigue: avoid micro-dropboxes per session; consolidate hands-on work into downloadable `.md` activity sheets and starter `.zip` packs backed by automated `pytest` checks and end-of-session solution releases.
+  - Eliminate submission fatigue: avoid micro-dropboxes per session; consolidate hands-on work into downloadable PDF activity sheets and starter `.zip` packs backed by automated `pytest` checks and end-of-session solution releases.
   - **Introduce assessment mechanics early:** teach screencast technique, report formatting, file naming and AI disclosure by Weeks 2–3, so the final week is for finishing rather than first exposure.
 - **Daily Plan Level:**
   - Open with a complete **Supporting Documents & Content Specifications** manifest so every cheat sheet, sample dataset/database, activity sheet, starter `.zip`, and solution file is scoped before writing slides.

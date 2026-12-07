@@ -10,7 +10,7 @@
 
 ## 0. Supporting Documents & Content Specifications (Upfront Manifest)
 
-All supporting Markdown documents for Week 1, Day 1 are listed below with exact specifications of what must be written inside each file:
+All supporting handouts (exported as PDF for students) for Week 1, Day 1 are listed below with exact specifications of what must be written inside each file:
 
 1. **`W1_D1_CheatSheet_IPO_and_Decomposition.md`**
    - *Purpose:* Quick reference for breaking a word problem into Inputs, Processes, and Outputs.

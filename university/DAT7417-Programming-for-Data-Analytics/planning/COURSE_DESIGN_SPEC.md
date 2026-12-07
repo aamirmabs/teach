@@ -40,7 +40,7 @@
 
 ### Module B — DAT7307 (Course ID 36475, Occ A)
 - **Strengths to Reuse:** Clean Moodle collapsible subsections (Learning Outcomes, Presentations, Tutorials, Activities, Resources, Further Reading); 4 numbered measurable session Learning Outcomes; health & business domain scenarios; PEP 8 & input validation tasks; consolidated Portfolio + **MP4 screencast** + Python/SQLite `.zip` deliverable + file-naming/formatting standards.
-- **Pitfalls to Avoid:** Steep Week 1 cognitive load; 10 separate dropboxes per session; Moodle quizzes (explicitly dropped for DAT7417 in favour of student-facing Markdown `.md` activity sheets).
+- **Pitfalls to Avoid:** Steep Week 1 cognitive load; 10 separate dropboxes per session; Moodle quizzes (explicitly dropped for DAT7417 in favour of student-facing PDF activity sheets).
 
 ---
 

@@ -1,6 +1,6 @@
 # DAT7417: Programming for Data Analytics (FDL) — Moodle Copy-Paste & Session Plan
 
-**How to Use This Document:** Every section below is formatted for direct copy-paste into your Moodle course editor. Each of the **5 weeks** is structured into **2 Online Teaching Days** (**Day 1: Mondays at 5:00 PM**; **Day 2: Saturdays at 9:00 AM**, extendable by 60 minutes for individualised support), with each day split into **Part 1** and **Part 2**. Quizzes are omitted; all hands-on work is supported by downloadable **Markdown (`.md`)** cheat sheets, starter `.zip` packs (with automated `pytest` tests in Weeks 2–3), tiered problem statements (**Easy / Medium / Hard**), and end-of-session solution documents. Detailed lesson plans for each session live in the matching `W<n>_D<n>_Granular_Lesson_Plan.md` files.
+**How to Use This Document:** Every section below is formatted for direct copy-paste into your Moodle course editor. Each of the **5 weeks** is structured into **2 Online Teaching Days** (**Day 1: Mondays at 5:00 PM**; **Day 2: Saturdays at 9:00 AM**, extendable by 60 minutes for individualised support), with each day split into **Part 1** and **Part 2**. Quizzes are omitted; all hands-on work is supported by downloadable **PDF** cheat sheets, starter `.zip` packs (with automated `pytest` tests in Weeks 2–3), tiered problem statements (**Easy / Medium / Hard**), and end-of-session solution documents. Detailed lesson plans for each session live in the matching `W<n>_D<n>_Granular_Lesson_Plan.md` files.
 
 ---
 
@@ -33,9 +33,9 @@ Welcome to **DAT7417: Programming for Data Analytics**, a 5-week purely online F
   - Tanimura, C. (2021). *SQL for Data Analysis: Advanced Techniques for Transforming Data into Insights*. O'Reilly Media.
 
 ### How Supporting Activities Work
-- Every session provides atomic, topic-specific **Cheat Sheets / Quick References (`.md`)**, each with real-life analogies, progressive Simple-to-Complex examples and a *Common Drawbacks* section, plus a **Problem Statement & Tiered Activities (`.md`)** sheet structured across **Easy**, **Medium**, and **Hard** levels.
+- Every session provides atomic, topic-specific **Cheat Sheets / Quick References (PDF)**, each with real-life analogies, progressive Simple-to-Complex examples and a *Common Drawbacks* section, plus a **Problem Statement & Tiered Activities (PDF)** sheet structured across **Easy**, **Medium**, and **Hard** levels.
 - From **Week 2, Day 1 (Part 2)** onward, Python coding activities come as a downloadable **Starter `.zip`** (function stubs, pre-written `test_*.py` files, `requirements.txt` and sample data). Unzip it, open the folder in PyCharm, click **Install requirements**, and use the green **Play** button next to a test file to check your work. No GitHub knowledge is needed. In Weeks 4–5 the starter packs contain databases (opened in DB Browser for SQLite) or Colab notebooks with built-in self-check cells.
-- **Solution Documents (`.md` / `.ipynb`)** are released **after** you complete the activities—typically at the end of each session—so you can self-check your work.
+- **Solution Documents (PDF / `.ipynb`)** are released **after** you complete the activities—typically at the end of each session—so you can self-check your work.
 - **Self-Study Support Packs:** Some topics are not taught live, for example further joins, table constraints, NumPy next steps, extra chart types, NoSQL and data ethics, and an optional Python-to-SQLite extension. They are still part of the module. Each has its own handout with worked examples and practice tasks with answers, so you can learn it on your own time.
 - **Graduated Independence:** Week 1 features heavy walkthroughs and guided handholding (~70% guided). Scaffolding steps back in Week 2 (~50%), and Weeks 3–5 flip toward independent, self-managed working time (~30% instruction, 70% practice). Week 5 Day 2 is a support session with no new content.
 
@@ -78,7 +78,7 @@ By the end of this session, you will be able to:
 - **Part 2:** Standard flowchart symbols, structured pseudocode, translating health/business scenarios into diagrams, justifying design choices (Walkthrough: BMI check), then tiered activities.
 - **Presentations & Recording:** Week 1 Day 1 Slides + `[INSERT SESSION RECORDING LINK]`
 - **Tutorials & Walkthroughs:** Two step-by-step follow-along walkthroughs (heavy handholding), each paired with a hand-trace or diagram exercise.
-- **Supporting Markdown Documents:**
+- **Supporting Handouts (PDF):**
   - `W1_D1_CheatSheet_IPO_and_Decomposition.md`
   - `W1_D1_CheatSheet_Execution_Sheets.md`
   - `W1_D1_CheatSheet_Flowcharts.md`
@@ -99,7 +99,7 @@ By the end of this session, you will be able to:
 - **Part 2:** `input()`, type casting, f-strings, string cleaning, and simple business/unit calculations (Walkthrough: `profit_calc.py`), then tiered activities.
 - **Presentations & Recording:** Week 1 Day 2 Slides + `[INSERT SESSION RECORDING LINK]`
 - **Tutorials & Walkthroughs:** Full guided PyCharm walkthrough and live-coding of two scripts.
-- **Supporting Markdown Documents:**
+- **Supporting Handouts (PDF):**
   - `W1_D2_CheatSheet_PyCharm_Shortcuts.md`
   - `W1_D2_CheatSheet_Variables_and_Types.md`
   - `W1_D2_CheatSheet_Operators_Drawbacks.md`
@@ -128,7 +128,7 @@ By the end of this session, you will be able to:
 - **Part 2:** `for`/`while` loops, accumulators, input validation and sentinel loops; opening a Starter `.zip` in PyCharm and running automated tests (Walkthrough: clinic batch intake).
 - **Presentations & Recording:** Week 2 Day 1 Slides + `[INSERT SESSION RECORDING LINK]`
 - **Tutorials & Walkthroughs:** Two walkthroughs, each with a deliberate bug to find, then independent practice sprints.
-- **Supporting Markdown Documents:**
+- **Supporting Handouts (PDF):**
   - `W2_D1_CheatSheet_Conditionals_and_Booleans.md`
   - `W2_D1_CheatSheet_Loops_and_Range.md`
   - `W2_D1_Part2_Starter.zip`
@@ -148,7 +148,7 @@ By the end of this session, you will be able to:
 - **Part 2:** Default arguments, docstrings, `assert` and `pytest` in PyCharm (Walkthrough: retail utilities and tests), then a short **screencast primer**: what a good 3–5 minute screencast shows and how to record one.
 - **Presentations & Recording:** Week 2 Day 2 Slides + `[INSERT SESSION RECORDING LINK]`
 - **Tutorials & Walkthroughs:** Two walkthroughs plus a 5-minute screencast demonstration; independent sprints and optional 60-min Saturday clinic.
-- **Supporting Markdown Documents:**
+- **Supporting Handouts (PDF):**
   - `W2_D2_CheatSheet_Functions_and_Scope.md`
   - `W2_D2_CheatSheet_Basic_Testing.md`
   - `W2_D2_Starter.zip`
@@ -175,7 +175,7 @@ By the end of this session, you will be able to:
 - **Part 2:** Dictionaries and nested records (Walkthrough: revenue by category with a deliberate `KeyError`).
 - **Presentations & Recording:** Week 3 Day 1 Slides + `[INSERT SESSION RECORDING LINK]`
 - **Tutorials & Walkthroughs:** Two concise walkthroughs; most of the session is independent tiered lab work.
-- **Supporting Markdown Documents:**
+- **Supporting Handouts (PDF):**
   - `W3_D1_CheatSheet_Lists_Tuples_Sets.md`
   - `W3_D1_CheatSheet_Dicts_and_Nested_Data.md`
   - `W3_D1_Starter.zip`
@@ -195,7 +195,7 @@ By the end of this session, you will be able to:
 - **Part 2:** JSON input/output and multi-exception handling (Walkthrough: safe JSON loader), then a short **report preparation briefing**: formatting, file names, the AI Usage Disclosure Statement, and drafting the coding and testing section of the reflection.
 - **Presentations & Recording:** Week 3 Day 2 Slides + `[INSERT SESSION RECORDING LINK]`
 - **Tutorials & Walkthroughs:** Two concise walkthroughs; independent file-pipeline lab and optional 60-min Saturday clinic.
-- **Supporting Markdown Documents:**
+- **Supporting Handouts (PDF):**
   - `W3_D2_CheatSheet_File_IO_CSV_JSON.md`
   - `W3_D2_CheatSheet_Error_Handling.md`
   - `W3_D2_Starter.zip`
@@ -222,7 +222,7 @@ By the end of this session, you will be able to:
 - **Part 2:** `GROUP BY`, `HAVING`, one `INNER JOIN`, importing a CSV with the DB Browser wizard, and more handout practice.
 - **Presentations & Recording:** Week 4 Day 1 Slides + `[INSERT SESSION RECORDING LINK]`
 - **Tutorials & Walkthroughs:** Four short guided walkthroughs in DB Browser for SQLite; the remaining time is independent query practice.
-- **Supporting Markdown Documents:**
+- **Supporting Handouts (PDF):**
   - `W4_D1_Setup_DB_Browser_for_SQLite.md`
   - `W4_D1_CheatSheet_SQL_Select_Filter_Sort.md`
   - `W4_D1_CheatSheet_SQL_Aggregate_and_Join.md`
@@ -246,7 +246,7 @@ By the end of this session, you will be able to:
 - **Part 2:** `pd.read_sql_query()` from SQLite, handling nulls and duplicates, string and type cleaning, derived columns, and exporting a clean dataset.
 - **Presentations & Recording:** Week 4 Day 2 Slides + `[INSERT SESSION RECORDING LINK]`
 - **Tutorials & Walkthroughs:** Two concise walkthroughs; independent cleaning lab and optional 60-min Saturday clinic.
-- **Supporting Markdown Documents:**
+- **Supporting Handouts (PDF):**
   - `W4_D2_CheatSheet_Colab_and_NumPy.md`
   - `W4_D2_CheatSheet_Pandas_Loading_and_Cleaning.md`
   - `W4_D2_Starter_Colab.zip` (starter notebook and messy sample data)
@@ -274,7 +274,7 @@ By the end of this session, you will be able to:
 - **Part 2:** Distribution, category and correlation charts in Seaborn (Walkthrough: three charts), then independent practice on your own Part 3 dataset.
 - **Presentations & Recording:** Week 5 Day 1 Slides + `[INSERT SESSION RECORDING LINK]`
 - **Tutorials & Walkthroughs:** One chart-design critique and one visualisation walkthrough; independent lab.
-- **Supporting Markdown Documents:**
+- **Supporting Handouts (PDF):**
   - `W5_D1_CheatSheet_Matplotlib_Seaborn.md`
   - `W5_D1_Starter_Colab.zip`
   - `W5_D1_Activities_EDA_Visualisation.md` (Problem statements: Easy / Medium / Hard + self-study bank)
@@ -289,7 +289,7 @@ This session has no new content. Use it to catch up, ask questions, rehearse you
 
 - **Format:** A short overview, independent work with an open help channel, bookable 15-minute one-to-one slots, and an optional 15-minute debrief of the NoSQL and ethics pack.
 - **Presentations & Recording:** Week 5 Day 2 Overview + `[INSERT SESSION RECORDING LINK]`
-- **Supporting Markdown Documents:**
+- **Supporting Handouts (PDF):**
   - `W5_D2_Support_Agenda_and_Booking.md`
   - `W5_D2_Common_Fixes_and_FAQ.md`
   - `W5_D2_Catch_Up_Pathways.md`

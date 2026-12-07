@@ -10,7 +10,7 @@
 
 ## 0. Supporting Documents & Content Specifications (Upfront Manifest)
 
-All supporting Markdown documents for Week 1, Day 2 are listed below with exact specifications of what must be written inside each file:
+All supporting handouts (exported as PDF for students) for Week 1, Day 2 are listed below with exact specifications of what must be written inside each file:
 
 1. **`W1_D2_CheatSheet_PyCharm_Shortcuts.md`**
    - *Purpose:* Quick-start reference for navigating PyCharm without friction.
