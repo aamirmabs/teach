@@ -70,7 +70,39 @@ A script (to be written) that:
 - Any key in R2 not in the expected list is deleted.
 - This prevents orphaned files from renamed or deleted source documents.
 
-## Multiple Source Repositories
+## Export Format Rules
+
+Not all documents need both HTML and PDF. The generation script must respect per-document format preferences:
+
+- **Default:** Generate both HTML and PDF.
+- **PDF-only:** Documents like worksheets, activity sheets, and exercise handouts should be PDF-only. No HTML needed.
+- **HTML-only:** (Reserved for future use — e.g., interactive pages.)
+
+### How to specify
+
+Add an `export` field to the Markdown front matter:
+
+```yaml
+---
+marp: true
+theme: ugm
+export: pdf-only   # or "html-only" or "both" (default)
+---
+```
+
+If no `export` field is present, default to `both`.
+
+### Detection rules (fallback if front matter is missing)
+
+- Files in a `worksheets/`, `activities/`, or `exercises/` directory → PDF-only
+- Files with "worksheet" or "activity" in the filename → PDF-only
+- All other files → both
+
+### Output naming
+
+- HTML: `<filename>.html`
+- PDF: `<filename>.pdf`
+- PDF-only documents: only `<filename>.pdf` is generated and uploaded.
 
 To avoid GitHub size limits, use one repo per module:
 - `aamirmabs/teach-com4402` — COM4402 module (Markdown + themes)
