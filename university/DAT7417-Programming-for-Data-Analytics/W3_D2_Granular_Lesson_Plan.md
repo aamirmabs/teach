@@ -31,7 +31,7 @@
    - *Must Include:*
      - **Report formatting standard:** title page, headers/footers, Table of Contents, consistent font and line spacing.
      - **File naming standard:** `DAT7417_<StudentID>_PortfolioReport.docx`, `DAT7417_<StudentID>_CodeAndDB.zip`, `DAT7417_<StudentID>_Screencast.mp4`.
-     - **Part 4 reflection map (~1,000 words):** coding and testing practice; SQL vs NoSQL trade-offs; ethical and sustainable data handling; AI disclosure. Each section shows *when you can draft it* (coding and testing now, SQL vs NoSQL after Week 5 Day 2, ethics after Week 5 Day 2).
+     - **Part 4 reflection map (~1,000 words):** coding and testing practice; SQL vs NoSQL trade-offs; ethical and sustainable data handling; AI disclosure. Each section shows *when you can draft it* (coding and testing now; SQL vs NoSQL and ethics once you have read the NoSQL and Ethics pack released in Week 4 Day 2).
      - **AI Usage Disclosure Statement template:** tool used, what it was used for (permitted uses only), what you changed afterwards, and a signed confirmation that no prohibited use occurred.
      - **Worked example paragraph (150–200 words)** on coding and testing practice, with a sentence-by-sentence note on why it is evidence-based.
      - *"Common Drawbacks"* box: padding to reach the word count; claims without evidence from your own code or tests; undisclosed AI help; saving the report only as a screenshot.
@@ -143,4 +143,4 @@ def load_json_safe(json_path, default=None):
 
 ## 6. Portfolio Milestone & Bridge to Week 4
 - **Portfolio Milestone (Week 3):** Connect your **Assessment 001** prototype to real CSV/JSON data files using `pathlib.Path` and `try/except` error handling, backed by passing `pytest` tests. Draft the coding and testing paragraph of **Part 4**.
-- **Bridge to Week 4 (Monday, 5:00 PM):** Read `W4_PreRead_SQL_and_SQLite.md` (5 mins) and install **DB Browser for SQLite** using `W4_D1_Setup_DB_Browser_for_SQLite.md`. Monday is pure SQL on ready-made databases.
+- **Bridge to Week 4 (Monday, 5:00 PM):** Read `W4_PreRead_SQL_and_SQLite.md` (5 mins) and install **DB Browser for SQLite** using `W4_D1_Setup_DB_Browser_for_SQLite.md`. Monday is pure SQL in DB Browser on ready-made databases, and you will import a CSV into a table of your own.
