@@ -1,4 +1,4 @@
-﻿---
+---
 marp: true
 header: "**University of Greater Manchester** (DAT7417: Programming for Data Analytics)"
 footer: "W1 · D1 · S2 - Pseudocode & Design Justification"
@@ -24,7 +24,7 @@ size: 16:9
 2. **Learn** the 6 standard keywords used in DAT7417
 3. **Apply (Simple):** write 5-line pseudocode for the Water Bottle Packer
 4. **Apply (Complex):** translate Part 1's Clinic Invoice (with discount & VAT) into indented pseudocode
-5. **Justify:** structure a concise 250–300 word design justification for Portfolio Part 1 (LO1)
+5. **Justify:** structure a concise 250-300 word design justification for Portfolio Part 1 (LO1)
 
 ---
 
@@ -59,7 +59,24 @@ Write keywords in **UPPERCASE** and variable names in `snake_case`.
 
 <!-- _class: default -->
 
-## Apply (Simple): Water Bottle Packer
+## Your Turn - Apply (Simple): Water Bottle Packer
+
+Complete the missing `SET` and `OUTPUT` lines using our standard keywords:
+
+```text
+START
+    INPUT total_ml
+    SET full_bottles = ???
+    SET remainder_ml = ???
+    OUTPUT ???
+END
+```
+
+---
+
+<!-- _class: default -->
+
+## Solution - Apply (Simple): Water Bottle Packer
 
 Compare this directly with our Part 1 IPO table and straight-line flowchart:
 
@@ -78,9 +95,30 @@ Clean, readable, and ready to become 4 lines of Python on Saturday.
 
 <!-- _class: default -->
 
-## Apply (Complex): Clinic Invoice (Discount & VAT)
+## Your Turn - Apply (Complex): Clinic Invoice
 
-Now translate Part 1's **Clinic Invoice** (10% discount for 3+ visits, then 20% VAT):
+Fill in the discount branch and VAT calculation (10% off for 3+ visits, then 20% VAT):
+
+```text
+START
+    INPUT visits, fee
+    SET base = visits * fee
+    IF visits >= 3 THEN
+        SET subtotal = ???
+    ELSE
+        SET subtotal = ???
+    ENDIF
+    SET vat_amount = ???
+    SET grand_total = ???
+    OUTPUT subtotal, vat_amount, grand_total
+END
+```
+
+---
+
+<!-- _class: default -->
+
+## Solution - Apply (Complex): Clinic Invoice
 
 ```text
 START
@@ -103,7 +141,7 @@ Notice how **indentation** makes the `IF / ELSE` branch unmistakable.
 
 <!-- _class: invert -->
 
-## Justifying Your Design Choices (LO1 - 250–300 Words)
+## Justifying Your Design Choices (LO1 - 250-300 Words)
 
 For **Portfolio Part 1**, you don't just submit a diagram - you **justify** why you designed it that way:
 

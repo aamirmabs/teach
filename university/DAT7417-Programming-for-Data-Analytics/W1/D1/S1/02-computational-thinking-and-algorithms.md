@@ -1,4 +1,4 @@
-﻿---
+---
 marp: true
 header: "**University of Greater Manchester** (DAT7417: Programming for Data Analytics)"
 footer: "W1 · D1 · S1 - Computational Thinking & Algorithms"
@@ -18,13 +18,13 @@ size: 16:9
 
 <!-- _class: default -->
 
-## Activity - Analogy 1: Make a Cup of Tea (5–10 mins)
+## Activity - Analogy 1: Make a Cup of Tea (5-10 mins)
 
 Grab a pen or open a blank note and **write a step-by-step recipe** to make a cup of tea.
 
 - Assume your reader has **never** made tea before.
 - Write down every step in order from start to finish.
-- Keep it short (6–10 steps) - we will test a few instructions together in 5 minutes!
+- Keep it short (6-10 steps) - we will test a few instructions together in 5 minutes!
 
 ---
 
@@ -187,7 +187,22 @@ In programming, **algorithmic design** means writing the exact step-by-step reci
 
 <!-- _class: default -->
 
-## Revisiting Problem A: Public Transport Commute
+## Your Turn - Problem A: Public Transport Commute
+
+Fill in how each pillar applies to getting from Point A to Point B:
+
+| Pillar | Your Ideas (Hints) |
+| --- | --- |
+| **Decomposition** | *Hint: What smaller legs make up the journey?* |
+| **Pattern Recognition** | *Hint: What delays or backups repeat each week?* |
+| **Abstraction** | *Hint: What details matter, and what can you ignore?* |
+| **Algorithmic Design** | *Hint: Write one `IF cancelled -> ...` rule.* |
+
+---
+
+<!-- _class: default -->
+
+## Solution - Problem A: Public Transport Commute
 
 | Pillar | Applied to the Commute |
 | --- | --- |
@@ -198,9 +213,24 @@ In programming, **algorithmic design** means writing the exact step-by-step reci
 
 ---
 
+<!-- _class: default -->
+
+## Your Turn - Problem B: Hosting a Family Dinner
+
+Fill in how each pillar applies to cooking a 3-course meal for 8 guests:
+
+| Pillar | Your Ideas (Hints) |
+| --- | --- |
+| **Decomposition** | *Hint: What separate stages take you from plan to table?* |
+| **Pattern Recognition** | *Hint: Which dishes share the same prep or oven temp?* |
+| **Abstraction** | *Hint: What must you track vs what can you ignore?* |
+| **Algorithmic Design** | *Hint: What order/timings keep every dish warm?* |
+
+---
+
 <!-- _class: invert -->
 
-## Revisiting Problem B: Hosting a Family Dinner
+## Solution - Problem B: Hosting a Family Dinner
 
 | Pillar | Applied to the Family Dinner |
 | --- | --- |

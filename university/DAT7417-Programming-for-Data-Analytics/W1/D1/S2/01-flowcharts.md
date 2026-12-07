@@ -1,4 +1,4 @@
-﻿---
+---
 marp: true
 header: "**University of Greater Manchester** (DAT7417: Programming for Data Analytics)"
 footer: "W1 · D1 · S2 - Flowcharts"
@@ -64,9 +64,24 @@ size: 16:9
 
 <!-- _class: default -->
 
-## Recollect & Apply (Simple): Water Bottle Packer
+## Your Turn - Apply (Simple): Water Bottle Packer
 
-Remember our **Part 1 IPO** for packing `500 ml` bottles? With no decisions, the flowchart is a clean **straight line**:
+Map our Part 1 **Water Bottle Packer** IPO into a straight-line flowchart. Which shape and text go in steps 2 to 5?
+
+1. **Oval:** `START`
+2. **?** *(Hint: read `total_ml`)*
+3. **?** *(Hint: calculate `full_bottles`)*
+4. **?** *(Hint: calculate `remainder_ml`)*
+5. **?** *(Hint: display both results)*
+6. **Oval:** `END`
+
+---
+
+<!-- _class: default -->
+
+## Solution - Apply (Simple): Water Bottle Packer
+
+With no decisions, the flowchart is a clean **straight line**:
 
 1. **Oval:** `START`
 2. **Parallelogram:** `INPUT total_ml`

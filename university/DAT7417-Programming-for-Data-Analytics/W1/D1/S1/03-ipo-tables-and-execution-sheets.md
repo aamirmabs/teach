@@ -1,4 +1,4 @@
-﻿---
+---
 marp: true
 header: "**University of Greater Manchester** (DAT7417: Programming for Data Analytics)"
 footer: "W1 · D1 · S1 - IPO Tables & Execution Sheets"
@@ -20,7 +20,7 @@ size: 16:9
 
 ## Where We Are Going in This Deck
 
-1. **Introduce** the Input–Process–Output (IPO) model with an everyday analogy
+1. **Introduce** the Input-Process-Output (IPO) model with an everyday analogy
 2. **Recollect** our tea & commute examples to spot Inputs, Processes, and Outputs
 3. **Apply (Simple):** build a clean IPO table for a single-formula problem
 4. **Apply (Complex):** handle a multi-step problem with a decision rule
@@ -68,9 +68,20 @@ Every Python program you write this term follows this exact **Input → Process 
 
 <!-- _class: default -->
 
-## Recollect: Spot I, P, and O in Our Earlier Examples
+## Your Turn - Recollect: Spot I, P, and O
 
-Quick check - link back to our **Cup of Tea** and **Commute** examples:
+Link back to our **Cup of Tea** and **Commute** examples. What goes in each column?
+
+| Scenario | Input | Process | Output |
+| --- | --- | --- | --- |
+| **Cup of Tea** | *? (ingredients)* | *? (steps)* | *? (result)* |
+| **Commute** | *? (start, end, ...)* | *? (decisions)* | *? (result)* |
+
+---
+
+<!-- _class: default -->
+
+## Solution - Recollect: Spot I, P, and O
 
 | Scenario | Input | Process | Output |
 | --- | --- | --- | --- |
@@ -83,9 +94,20 @@ Notice how **Abstraction** helped us list only the essential inputs!
 
 <!-- _class: default -->
 
-## Apply (Simple): Water Bottle Packer
+## Your Turn - Apply (Simple): Water Bottle Packer
 
 **Problem:** Given a total volume of water in millilitres (e.g. `3200 ml`), how many full `500 ml` bottles can we fill, and how many millilitres remain?
+
+| Input | Process | Output |
+| --- | --- | --- |
+| `total_ml` (whole number) | *? (Hint: whole division `//` by 500)* | *?* |
+| | *? (Hint: remainder `%` by 500)* | *?* |
+
+---
+
+<!-- _class: default -->
+
+## Solution - Apply (Simple): Water Bottle Packer
 
 | Input | Process | Output |
 | --- | --- | --- |
@@ -98,9 +120,22 @@ One input, two straightforward calculations, two clear outputs.
 
 <!-- _class: default -->
 
-## Apply (Complex): Clinic Invoice with VAT & Discount
+## Your Turn - Apply (Complex): Clinic Invoice
 
 **Problem:** A clinic charges per consultation. If a patient books **3 or more** visits, apply a **10% discount** before adding **20% VAT**.
+
+| Input | Process | Output |
+| --- | --- | --- |
+| `visits` (integer) | `base = ?` | *?* |
+| `fee` (decimal £) | **IF** `visits >= 3`: *? (10% off)* **ELSE**: *?* | *?* |
+| | *? (20% VAT on subtotal)* | *?* |
+| | *? (final total)* | |
+
+---
+
+<!-- _class: default -->
+
+## Solution - Apply (Complex): Clinic Invoice
 
 | Input | Process | Output |
 | --- | --- | --- |
@@ -126,9 +161,24 @@ You **dry-run** it using an **Execution Sheet** (also called a **trace table**):
 
 ---
 
+<!-- _class: default -->
+
+## Your Turn - Execution Sheet (Clinic Invoice)
+
+Dry-run the **Clinic Invoice** with `visits = 4` and `fee = 50.00`:
+
+| Step | Action | `base` | `subtotal` | `vat_amount` | `grand_total` |
+| --- | --- | --- | --- | --- | --- |
+| 1 | `base = 4 * 50.00` | `?` | - | - | - |
+| 2 | Is `visits >= 3`? Apply discount | `?` | `?` | - | - |
+| 3 | `vat_amount = subtotal * 0.20` | `?` | `?` | `?` | - |
+| 4 | `grand_total = subtotal + vat_amount` | `?` | `?` | `?` | **`?`** |
+
+---
+
 <!-- _class: invert -->
 
-## Apply: Worked Execution Sheet (Clinic Invoice)
+## Solution - Execution Sheet (Clinic Invoice)
 
 **Test Case:** `visits = 4`, `fee = 50.00`
 
