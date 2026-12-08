@@ -1,5 +1,7 @@
 # Flowchart Practice Problems
 
+> **Tools:** You can use either **Flowgorithm** (desktop, Windows) or **Flowrun** (in-browser, any OS). Both are free. Choose the one that works best for you.
+
 ## Basic Calculator
 
 Design a flowchart to:

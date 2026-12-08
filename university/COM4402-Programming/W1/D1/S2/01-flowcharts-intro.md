@@ -9,15 +9,15 @@ size: 16:9
 
 <!-- _class: invert -->
 
-# Flowcharts with Flowgorithm
+# Flowcharts: Visual Algorithms & Variables
 
-## Introduction: Visual Algorithms & Variables
+## Introduction
 
 ### Session Goals
 
 - Understand what a flowchart is and why it's useful
 - Recognise core flowchart symbols
-- Install and explore Flowgorithm
+- Install and explore a flowchart tool (Flowgorithm or Flowrun)
 - Read and trace simple flowcharts
 - Create flowcharts using variables as a sandbox
 
@@ -45,15 +45,24 @@ Algorithms are everywhere, not just in computers!
 
 <!-- _class: invert -->
 
-## Installing Flowgorithm
+## Installing a Flowchart Tool
 
-- Free tool for designing and running flowcharts (Windows)
+You can use **either** of these free tools — pick the one that works best for you:
+
+**Option A — Flowgorithm (desktop app, Windows)**
+- Free tool for designing and running flowcharts
 - Download page: [https://www.flowgorithm.org/download/](https://www.flowgorithm.org/download/)
   - **Installer** (recommended), or **Executable only** (runs without installing)
-- Not on Windows? Use [FlowRun](https://flowrun.io/) in your browser instead
+- Windows only
+
+**Option B — Flowrun (in-browser, any OS)**
+- Free, browser-based flowchart tool — no installation needed
+- Works on any device with a browser (Windows, Mac, Linux, Chromebook)
+- Website: [https://flowrun.io/](https://flowrun.io/)
+- Great if Flowgorithm won't install or you're on a non-Windows machine
 
 **Activity:**
-Download and open Flowgorithm. Confirm you see a blank flowchart with Start and End symbols.
+Download and open Flowgorithm, **or** open Flowrun in your browser. Confirm you see a blank flowchart with Start and End symbols.
 
 ---
 
@@ -118,7 +127,7 @@ What is happening here?
 
 <!-- _class: funky -->
 
-## Variables in Flowgorithm
+## Variables in Flowcharts
 
 - Named storage boxes for values
 - Declare, assign, and use variables
@@ -145,7 +154,7 @@ Flowgorithm executes the flowchart step-by-step.
 ## Practice: Create a Flowchart (1 of 3)
 
 **Activity:**
-Build and run these in Flowgorithm. Try different inputs!
+Build and run these in Flowgorithm **or** Flowrun. Try different inputs!
 
 ### 1. Sum of Two Numbers
 
@@ -201,3 +210,4 @@ In one sentence, what is a flowchart used for?
 
 **Thank you!**
 Feel free to explore Flowgorithm at home: [https://www.flowgorithm.org/](https://www.flowgorithm.org/)
+or Flowrun in your browser: [https://flowrun.io/](https://flowrun.io/)
