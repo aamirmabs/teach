@@ -35,9 +35,9 @@ By the end of this session you will:
 We’ll move between **slides** and your **worksheet**:
 
 1. `M:\code\` setup
-2. Git & GitHub account setup
-3. PyCharm **or** Replit (online fallback)
-4. First Python file (`hello.py`)
+2. PyCharm **or** Replit (online fallback)
+3. First Python file (`hello.py`)
+4. Git & GitHub account setup
 5. Git & commits
 6. GitHub & sharing
 7. Working from home (clone & continue)
