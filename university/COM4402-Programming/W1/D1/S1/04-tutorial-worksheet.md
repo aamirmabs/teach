@@ -26,6 +26,27 @@
 4. Make sure a **Python interpreter** is selected.
 5. Click **Create**.
 
+### Alternative: Replit (if PyCharm does not work)
+
+If PyCharm fails to install or run on your machine (common on lab PCs with restricted permissions):
+
+1. Go to: https://replit.com/
+2. Create a free account (use a personal email).
+3. Click **+ Create Repl**.
+4. Choose the **Python** template.
+5. Name it: `COM4402`.
+6. Click **Create Repl**.
+
+> **Goal:** Have PyCharm **or** Replit working before the next session. If neither works today, use an online compiler temporarily (see below) and sort it out at home.
+
+### Quick fallback: online Python compiler (short snippets only)
+
+For quick practice when you just want to test a few lines:
+- https://www.onlinegdb.com/online_python_compiler
+- https://www.programiz.com/python-programming/online-compiler/
+
+These are fine for short snippets but **not** for full projects.
+
 ## Part 2 – Create and Run `hello.py`
 
 1. In PyCharm, in the **Project** panel, right‑click `COM4402`.
@@ -90,6 +111,19 @@
 All code for this module should be saved in this **COM4402 GitHub repository**.
 We expect **continuous commits** over the semester (small, frequent saves).
 
+### Alternative: Connect Replit to GitHub (if using Replit instead of PyCharm)
+
+1. Create your Replit project (Python template) and write your `hello.py` code.
+2. In Replit, click the **Version Control** icon (left sidebar).
+3. Click **Connect to GitHub**.
+4. Authorise Replit to access your GitHub account.
+5. Create a new repository (e.g. `COM4402`) or connect to an existing one.
+6. Commit and push from Replit's interface.
+
+Your code is now on GitHub and accessible from anywhere — same as the PyCharm workflow.
+
+> **Note:** Replit's free tier has some limitations (e.g. always-on apps require a paid plan), but for learning Python it is more than sufficient.
+
 ## Part 7 – Check Your Repository Online
 
 1. Open a browser and go to:
@@ -103,6 +137,8 @@ We expect **continuous commits** over the semester (small, frequent saves).
 ## Part 8 – Clone the Repository to Your Home Computer
 
 > This lets you continue development **at home**.
+
+### If you use PyCharm at home:
 
 ### 8.1 Install Tools at Home
 
@@ -127,6 +163,17 @@ We expect **continuous commits** over the semester (small, frequent saves).
 
 5. Choose a local path (e.g. `C:\Users\<you>\code\COM4402`).
 6. Click **Clone**.
+
+### If you use Replit (no cloning needed)
+
+If you are using Replit, you do **not** need to clone or install anything at home. Your code is already in the cloud:
+
+1. Go to https://replit.com/ and log in.
+2. Open your `COM4402` Repl.
+3. Continue coding — your work is saved automatically.
+4. Commit and push to GitHub from Replit's Version Control panel.
+
+> **Note:** Replit works in any browser, on any device. No installation required.
 
 ## Part 9 – Keep Working and Syncing
 
