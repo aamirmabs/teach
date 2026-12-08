@@ -35,11 +35,12 @@ By the end of this session you will:
 We’ll move between **slides** and your **worksheet**:
 
 1. `M:\code\` setup
-2. PyCharm & COM4402 project
-3. First Python file (`hello.py`)
-4. Git & commits
-5. GitHub & sharing
-6. Working from home (clone & continue)
+2. Git & GitHub account setup
+3. PyCharm **or** Replit (online fallback)
+4. First Python file (`hello.py`)
+5. Git & commits
+6. GitHub & sharing
+7. Working from home (clone & continue)
 
 You will **follow the worksheet step‑by‑step** as we go.
 
@@ -73,6 +74,28 @@ Less time fighting the editor, more time thinking about **logic**.
 
 ---
 
+<!-- _class: default -->
+
+# What If PyCharm Doesn't Work?
+
+PyCharm can fail to install or run on some machines (especially lab PCs with restricted permissions). **Do not panic** — you have two fallback options:
+
+**Option A — Replit (recommended online fallback)**
+- Free, browser-based Python environment
+- No installation needed — works on any machine with a browser
+- Create a free account at: https://replit.com/
+- Start a new Python project — it's ready in seconds
+
+**Option B — Online Python compiler (quick snippets only)**
+- For quick practice when you just want to test a few lines:
+  - https://www.onlinegdb.com/online_python_compiler
+  - https://www.programiz.com/python-programming/online-compiler/
+- These are fine for short snippets but **not** for full projects
+
+**Important:** Whichever tool you use, you still need a **GitHub account** and a **Git repository** for your code. The workflow is the same — only the editor changes.
+
+> **Goal:** Have PyCharm **or** Replit working before the next session. If neither works today, use an online compiler temporarily and sort it out at home.
+
 <!-- _class: funky -->
 
 # PyCharm at Home
@@ -84,6 +107,24 @@ Download **PyCharm Community Edition** (free):
 You can repeat **exactly** the same workflow on your own machine.
 
 ---
+
+<!-- _class: default -->
+
+# Connecting Replit to GitHub
+
+If you are using **Replit** instead of PyCharm, you can still sync your code to GitHub:
+
+1. Create your Replit project (Python template)
+2. Write your `hello.py` code
+3. In Replit, click the **Version Control** icon (left sidebar)
+4. Click **Connect to GitHub**
+5. Authorise Replit to access your GitHub account
+6. Create a new repository (e.g. `COM4402`) or connect to an existing one
+7. Commit and push from Replit's interface
+
+Your code is now on GitHub and accessible from anywhere — same as the PyCharm workflow.
+
+> **Note:** Replit's free tier has some limitations (e.g. always-on apps require a paid plan), but for learning Python it is more than sufficient.
 
 <!-- _class: invert -->
 

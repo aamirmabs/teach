@@ -25,6 +25,7 @@ Level: HE4 • Credits: 20 • Block teaching (5 weeks)
 | ----------------- | ----------------------------------------------------------------------------------- |
 | Aamir Abbas       | [a.abbas@greatermanchester.ac.uk](mailto:a.abbas@greatermanchester.ac.uk)         |
 | Andrew Stephenson | [A.Stephenson@greatermanchester.ac.uk](mailto:A.Stephenson@greatermanchester.ac.uk) |
+| Anthony Ojo       | [A.Ojo@greatermanchester.ac.uk](mailto:A.Ojo@greatermanchester.ac.uk)             |
 
 **Office hours**
 
