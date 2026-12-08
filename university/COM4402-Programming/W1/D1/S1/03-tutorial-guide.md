@@ -17,13 +17,13 @@ size: 16:9
 
 <!-- _class: gradient -->
 
-# Today’s Goal
+# Today's Goal
 
 By the end of this session you will:
 
-- Create a **COM4402** project on the shared drive (M:)
-- Put code under **Git** version control
-- Sync with **GitHub**
+- Write your first Python program (**Replit**)
+- Back it up to **GitHub**
+- Connect it to **PyCharm** on the shared drive (M:)
 - Be able to work at the **University and at home**
 
 ---
@@ -32,14 +32,14 @@ By the end of this session you will:
 
 # Roadmap for This Session
 
-We’ll move between **slides** and your **worksheet**:
+We'll move between **slides** and your **worksheet**:
 
-1. `M:\code\` setup
-2. PyCharm **or** Replit (online fallback)
-3. First Python file (`hello.py`)
-4. Git & GitHub account setup
-5. Git & commits
-6. GitHub & sharing
+1. Write first Python code (**Replit**)
+2. Set up **GitHub** account
+3. Connect **Replit → GitHub** (make backups)
+4. Open **PyCharm** and clone from GitHub
+5. Save to **M:\code\** and make a commit
+6. Verify on GitHub
 7. Working from home (clone & continue)
 
 You will **follow the worksheet step‑by‑step** as we go.
@@ -56,21 +56,32 @@ You will **follow the worksheet step‑by‑step** as we go.
 
 <!-- _class: default -->
 
-# Why Use PyCharm?
+# Write Your First Python (Replit)
 
-PyCharm helps you:
+> **Get your hands dirty first.** Before setting up any tools, write some Python code.
 
-- Edit Python code with:
-  - Syntax highlighting
-  - Autocomplete
-  - Error hints
-- Run code with a **Run** button
-- Integrate with:
-  - **Git** (version control)
-  - **Virtual environments**
+**Step 1 — Create a Replit account:**
+- Go to: https://replit.com/
+- Sign up with a **personal email**
+- Complete signup and email verification
 
-For beginners:
-Less time fighting the editor, more time thinking about **logic**.
+**Step 2 — Create a Python Repl:**
+- Click **+ Create Repl** → choose **Python** template
+- Name it: `COM4402-hello`
+
+**Step 3 — Write and run `hello.py`:**
+
+```python
+print("Hello, COM4402!")
+name = input("What is your name? ")
+print("Nice to meet you,", name)
+```
+
+- Click **Run** (▶), enter your name, confirm output
+
+> **Fallback:** If Replit is unavailable, use an online compiler:
+> - https://www.onlinegdb.com/online_python_compiler
+> - https://www.programiz.com/python-programming/online-compiler/
 
 ---
 
@@ -78,25 +89,24 @@ Less time fighting the editor, more time thinking about **logic**.
 
 # What If PyCharm Doesn't Work?
 
-PyCharm can fail to install or run on some machines (especially lab PCs with restricted permissions). **Do not panic** — you have two fallback options:
+PyCharm can fail to install or run on some machines (especially lab PCs with restricted permissions). **Do not panic** — you have fallback options:
 
 **Option A — Replit (recommended online fallback)**
 - Free, browser-based Python environment
 - No installation needed — works on any machine with a browser
 - Create a free account at: https://replit.com/
-- Start a new Python project — it's ready in seconds
 
 **Option B — Online Python compiler (quick snippets only)**
-- For quick practice when you just want to test a few lines:
-  - https://www.onlinegdb.com/online_python_compiler
-  - https://www.programiz.com/python-programming/online-compiler/
-- These are fine for short snippets but **not** for full projects
+- For quick practice when you just want to test a few lines
+- Fine for short snippets but **not** for full projects
 
 **Important:** Whichever tool you use, you still need a **GitHub account** and a **Git repository** for your code. The workflow is the same — only the editor changes.
 
 > **Goal:** Have PyCharm **or** Replit working before the next session. If neither works today, use an online compiler temporarily and sort it out at home.
 
-<!-- _class: funky -->
+---
+
+<!-- _class: default -->
 
 # PyCharm at Home
 
@@ -114,23 +124,71 @@ You can repeat **exactly** the same workflow on your own machine.
 
 If you are using **Replit** instead of PyCharm, you can still sync your code to GitHub:
 
-1. Create your Replit project (Python template)
-2. Write your `hello.py` code
-3. In Replit, click the **Version Control** icon (left sidebar)
-4. Click **Connect to GitHub**
-5. Authorise Replit to access your GitHub account
-6. Create a new repository (e.g. `COM4402`) or connect to an existing one
-7. Commit and push from Replit's interface
+1. Create your Replit project (Python template) and write your `hello.py` code
+2. In Replit, click the **Version Control** icon (left sidebar)
+3. Click **Connect to GitHub**
+4. Authorise Replit to access your GitHub account
+5. Create a new repository (e.g. `COM4402`) or connect to an existing one
+6. Commit and push from Replit's interface
 
 Your code is now on GitHub and accessible from anywhere — same as the PyCharm workflow.
 
 > **Note:** Replit's free tier has some limitations (e.g. always-on apps require a paid plan), but for learning Python it is more than sufficient.
 
+---
+
+<!-- _class: invert -->
+
+![bg right](./images/03-bgGitHubAccountCreation.png)
+
+# Part 1
+
+## Setup GitHub Account
+
+---
+
+<!-- _class: default -->
+
+# Part 1 – GitHub Account (Personal Email)
+
+Important:
+
+- Use a **personal email** for GitHub
+  (university email disappears after graduation)
+- Choose:
+  - A **username** you're happy to keep
+  - A **password** you can remember
+
+Save your password:
+
+- Password manager, or
+- Note in a safe place, or
+- Stored securely on your phone
+
+---
+
+<!-- _class: default -->
+
+# Activity: Part 1 (Worksheet)
+
+If you don't already have a GitHub account:
+
+1. Go to: https://github.com/
+2. Click **Sign up**
+3. Use a **personal email**
+4. Complete the signup + email verification
+5. Store your password safely
+
+If you already have an account:
+Make sure you know your password.
+
+---
+
 <!-- _class: invert -->
 
 ![bg right](./images/01-bgFolderSetup.png)
 
-# Part 0
+# Part 2
 
 ## Set Up `M:\code\`
 
@@ -138,11 +196,11 @@ Your code is now on GitHub and accessible from anywhere — same as the PyCharm 
 
 <!-- _class: default -->
 
-# Part 0 – `M:\code\` Folder
+# Part 2 – `M:\code\` Folder
 
 Why we use the **M:** drive:
 
-- It’s your **network / shared drive**
+- It's your **network / shared drive**
 - Same files no matter which lab PC you use
 - Safer than storing on a random local C: drive
 
@@ -157,7 +215,7 @@ Target structure:
 
 <!-- _class: default -->
 
-# Activity: Part 0 (Worksheet)
+# Activity: Part 2 (Worksheet)
 
 Do this now:
 
@@ -174,112 +232,77 @@ Then pause.
 
 ![bg right](./images/01-2-bgHelloWorld.png)
 
-# Part 1
+# Part 3
 
-## Create the COM4402 Project
-
----
-
-<!-- _class: default -->
-
-# Part 1 – COM4402 Project in PyCharm
-
-Why a project?
-
-- Keeps all files for this module **together**
-- Lets PyCharm remember settings & interpreter
-- Easier to use Git and run code
-
-Project name & location:
-
-- Name: **COM4402**
-- Location: `M:\code\COM4402`
+## Open PyCharm & Clone from GitHub
 
 ---
 
 <!-- _class: default -->
 
-# Activity: Part 1 (Worksheet)
+# Part 3 – Open PyCharm and Clone from GitHub
+
+**Install PyCharm (if not already):**
+- Download **PyCharm Community Edition** (free): https://www.jetbrains.com/pycharm/download/
+
+**Clone your repository:**
+
+1. Open **PyCharm**
+2. On the welcome screen, choose **Get from VCS** (or **Get from Version Control**)
+3. Paste your repo URL: `https://github.com/<your-username>/COM4402.git`
+4. Choose a local path on the **M:** drive: `M:\code\COM4402`
+5. Click **Clone**
+
+> **At home:** there is no M: drive. Choose your own folder (e.g. `Documents\code\COM4402`).
+
+---
+
+<!-- _class: default -->
+
+# Activity: Part 3 (Worksheet)
 
 In PyCharm:
 
-1. Click **New Project**
-2. Set:
-   - Location: `M:\code\COM4402`
-   - Name: `COM4402`
-3. Make sure a **Python interpreter** is selected
-4. Click **Create**
+1. Open **PyCharm**
+2. Click **Get from VCS**
+3. Paste your GitHub repo URL
+4. Set location to `M:\code\COM4402`
+5. Click **Clone**
 
-Wait until PyCharm finishes creating/indexing the project.
-
----
-
-<!-- _class: invert -->
-
-![bg right](./images/02-bgFirstFile.png)
-
-# Part 2
-
-## First Python File: `hello.py`
+Wait until PyCharm finishes cloning and indexing.
 
 ---
 
 <!-- _class: default -->
 
-# What Is a Python File?
+# Verify Your Setup
 
-- A **Python file** ends with `.py`
-- It contains **instructions** for the Python interpreter
-- When you **run** it, Python reads the file top to bottom
+1. Confirm PyCharm shows your `hello.py` file
+2. Right-click `hello.py` → **Run 'hello'**
+3. Enter your name when asked
 
-We’ll start with a very small example.
-
----
-
-<!-- _class: default -->
-
-# Part 2 – `hello.py`
-
-What you’ll create:
-
-- A file that:
-  - Greets COM4402
-  - Asks for your name
-  - Prints a message using your input
-
-This shows:
-
-- `print()` – sending text to the screen
-- `input()` – reading from the keyboard
+You should see your code running in PyCharm — same code you wrote in Replit, now on the M: drive.
 
 ---
 
 <!-- _class: default -->
 
-# Activity: Part 2 (Worksheet)
+# Part 4 – Make Your First Commit in PyCharm
 
-In PyCharm:
+Now practise the commit workflow in PyCharm:
 
-1. Right‑click `COM4402` in Project panel → **New → Python File**
-2. Name it: `hello.py`
-3. Type:
-
-```python
-print("Hello, COM4402!")
-name = input("What is your name? ")
-print("Nice to meet you,", name)
-```
-
-4. Right‑click the file → **Run 'hello'**
-5. Enter your name when asked
-
-Pause once you see the output.
+1. Modify `hello.py` slightly (e.g. add a second print statement)
+2. Click **Git → Commit…**
+3. Tick `hello.py` in the file list
+4. Commit message: `Second COM4402 Python program`
+5. Click **Commit**
+6. Click **Git → Push…** to sync to GitHub
 
 ---
 
 <!-- _class: heading-formal -->
 
-# Part 3–5
+# Part 5–6
 
 ## Git, GitHub, and Your First Commit
 
@@ -296,7 +319,7 @@ Git is:
 - Lets you:
   - Go back to previous versions
   - See what changed and when
-  - Work safely without fear of “breaking everything”
+  - Work safely without fear of "breaking everything"
 
 Think of it like an **infinite undo history** you control.
 
@@ -313,7 +336,7 @@ Because it:
 - Is a standard tool in software jobs
 - Gives you a **history** of your thinking and changes
 
-We want to see **continuous commits**, not just one big “final” commit.
+We want to see **continuous commits**, not just one big "final" commit.
 
 ---
 
@@ -334,56 +357,9 @@ GitHub lets you:
 
 <!-- _class: invert -->
 
-![bg right](./images/03-bgGitHubAccountCreation.png)
-
-# Part 3
-
-## Setup GitHub Account
-
----
-
-<!-- _class: default -->
-
-# Part 3 – GitHub Account (Personal Email)
-
-Important:
-
-- Use a **personal email** for GitHub
-  (university email disappears after graduation)
-- Choose:
-  - A **username** you’re happy to keep
-  - A **password** you can remember
-
-Save your password:
-
-- Password manager, or
-- Note in a safe place, or
-- Stored securely on your phone
-
----
-
-<!-- _class: default -->
-
-# Activity: Part 3 (Worksheet)
-
-If you don’t already have a GitHub account:
-
-1. Go to: https://github.com/
-2. Click **Sign up**
-3. Use a **personal email**
-4. Complete the signup + email verification
-5. Store your password safely
-
-If you already have an account:
-Make sure you know your password.
-
----
-
-<!-- _class: invert -->
-
 ![bg right](./images/04-bgGitInitialization.png)
 
-# Part 4
+# Part 5
 
 ## Enable Git
 
@@ -391,11 +367,11 @@ Make sure you know your password.
 
 <!-- _class: default -->
 
-# Part 4 – Enable Git in Your Project
+# Part 5 – Enable Git in Your Project
 
 We now tell PyCharm:
 
-> “Track this project with Git.”
+> "Track this project with Git."
 
 This:
 
@@ -406,7 +382,7 @@ This:
 
 <!-- _class: default -->
 
-# Activity: Part 4 (Worksheet)
+# Activity: Part 5 (Worksheet)
 
 In PyCharm, with COM4402 open:
 
@@ -422,7 +398,7 @@ You might notice small colour markers on files (Git tracking).
 
 ![bg right](./images/05-bg-GitCommit.png)
 
-# Part 5
+# Part 6
 
 ## Git Commits
 
@@ -449,9 +425,9 @@ We want **many small commits**, not one big one.
 
 <!-- _class: default -->
 
-# Part 5 – First Commit
+# Part 6 – First Commit
 
-We’ll record our first snapshot:
+We'll record our first snapshot:
 
 - Just `hello.py` to start
 - With a simple message
@@ -460,7 +436,7 @@ We’ll record our first snapshot:
 
 <!-- _class: default -->
 
-# Activity: Part 5 (Worksheet)
+# Activity: Part 6 (Worksheet)
 
 In PyCharm:
 
@@ -477,7 +453,7 @@ If PyCharm shows warnings, read them; for now, you can still commit.
 
 <!-- _class: heading-funky -->
 
-# Part 6–7
+# Part 7–8
 
 ## Share to GitHub and Check It
 
@@ -487,9 +463,9 @@ If PyCharm shows warnings, read them; for now, you can still commit.
 
 ![bg right](./images/06-bg-PushToRemote.png)
 
-# Part 6 – Share to GitHub
+# Part 7 – Share to GitHub
 
-Now we’ll create a **remote copy** of your Git repository on GitHub.
+Now we'll create a **remote copy** of your Git repository on GitHub.
 
 - Local: `M:\code\COM4402` on University machines
 - Remote: `https://github.com/your-username/COM4402` on GitHub
@@ -498,7 +474,7 @@ Now we’ll create a **remote copy** of your Git repository on GitHub.
 
 <!-- _class: default -->
 
-# Activity: Part 6 (Worksheet)
+# Activity: Part 7 (Worksheet)
 
 In PyCharm:
 
@@ -516,7 +492,7 @@ All code for this module should be saved in this **COM4402 repository**.
 
 <!-- _class: invert -->
 
-# Part 7
+# Part 8
 
 ## Verify Commit
 
@@ -524,9 +500,9 @@ All code for this module should be saved in this **COM4402 repository**.
 
 <!-- _class: default -->
 
-# Part 7 – Check on GitHub
+# Part 8 – Check on GitHub
 
-Let’s make sure it worked.
+Let's make sure it worked.
 
 You should now have:
 
@@ -537,7 +513,7 @@ You should now have:
 
 <!-- _class: default -->
 
-# Activity: Part 7 (Worksheet)
+# Activity: Part 8 (Worksheet)
 
 In a browser:
 
@@ -594,7 +570,7 @@ You may need:
 
 ![bg right](./images/07-bgGitCloneAtHome.png)
 
-# Part 8
+# Part 9
 
 ## Cloning
 
@@ -602,11 +578,11 @@ You may need:
 
 <!-- _class: default -->
 
-# Part 8 – Clone at Home
+# Part 9 – Clone at Home
 
 Cloning means:
 
-> “Download a full copy of this Git repo onto this computer.”
+> "Download a full copy of this Git repo onto this computer."
 
 You can then:
 
@@ -618,7 +594,7 @@ You can then:
 
 <!-- _class: default -->
 
-# Activity: Part 8 (Worksheet)
+# Activity: Part 9 (Worksheet)
 
 On your home machine:
 
@@ -636,11 +612,11 @@ You now have a local copy to work on at home.
 
 <!-- _class: default -->
 
-# Part 9 – Keep Working and Syncing
+# Part 10 – Keep Working and Syncing
 
 Your habit for this module:
 
-1. Edit code in PyCharm (uni or home)
+1. Edit code in PyCharm (uni or home) or Replit (browser)
 2. **Commit** with a meaningful message
 3. **Push** to GitHub
 
@@ -658,11 +634,11 @@ We will see:
 
 Today you:
 
-- Created a **COM4402** project on `M:\code\`
-- Wrote and ran your first Python file
-- Enabled **Git** and made a **commit**
-- Shared to **GitHub**
+- Wrote your first Python program in **Replit**
+- Backed it up to **GitHub**
+- Connected it to **PyCharm** on `M:\code\`
+- Made a **commit** and **pushed** to GitHub
 - Learned how to **clone** at home
 
 **Reflection question:**
-Why is it helpful for you (and your lecturers) to see a history of many small commits instead of one big “final” commit?
+Why is it helpful for you (and your lecturers) to see a history of many small commits instead of one big "final" commit?
