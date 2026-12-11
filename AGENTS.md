@@ -261,3 +261,36 @@ Changes made during the import, all deliberate:
     arrives it becomes `themes/<name>.css` + a shared core via `@import-theme`.
   - `university/open-day/test.md` is a throwaway CSS probe, kept on purpose for
     now; decide whether it stays.
+
+---
+
+## 10. Content rules: single source of truth
+
+Everything that decides how content is written, and that instructs agents, lives
+on `main` and is edited there only:
+
+  AGENTS.md                                      structure, theme, conventions
+  CLAUDE.md                                      points agents at AGENTS.md
+  content-rules/PEDAGOGY.md                      how we think about learners and introduce concepts
+  content-rules/CONTENT-WRITING.md               how decks, code files, sheets and activities are written
+  content-rules/CURRICULUM-DESIGN-FRAMEWORK.md   module, week and day plan structure, plus the quality rubric
+  style-guide/                                   slide layouts
+
+Read order before generating content: AGENTS.md, PEDAGOGY.md, CONTENT-WRITING.md,
+then the framework.
+
+Workflow:
+
+  - Edit these files on `main`, commit and push.
+  - Module branches pull them with `git checkout <branch> && git merge main`.
+  - Never edit them on a module branch. A copy edited on a branch will conflict
+    or be overwritten.
+  - An agent that finds a gap while working on a module branch reports it to the
+    owner instead of patching it locally.
+
+Hard rules (details in content-rules/):
+
+  - Never use em dashes in generated content.
+  - Provided code files are numbered `NN_name.py` in the order they are used.
+  - Run every code sample and quote real output.
+  - No placeholders in student-facing files unless the owner is told.
