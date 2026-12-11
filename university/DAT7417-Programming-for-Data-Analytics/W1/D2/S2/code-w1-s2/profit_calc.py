@@ -1,10 +1,8 @@
-"""Walkthrough 2B: Interactive product profit and margin calculator."""
-
-product_name = input("Enter product name: ").strip().title()
-revenue = float(input("Enter total revenue (£): "))
-cost = float(input("Enter total cost (£): "))
+product_name = input("Product name: ").strip().title()
+revenue = float(input("Total revenue (£): "))
+cost = float(input("Total cost (£): "))
 
 profit = revenue - cost
-margin_pct = (profit / revenue) * 100
+margin_pct = profit / revenue * 100
 
-print(f"\n{product_name}: Profit = £{profit:,.2f} ({margin_pct:.1f}% margin)")
+print(f"{product_name}: profit £{profit:,.2f} ({margin_pct:.1f}% margin)")
