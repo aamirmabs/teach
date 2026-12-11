@@ -332,3 +332,9 @@ docker-compose.override.yml
 *.gcda
 *.gcno
 *.gcov
+
+# Teaching artefacts — exported slides are regenerated from the .md source
+# and are never edited, so they stay out of git. Un-ignore deliberately if a
+# handout must ship.
+*.html
+*.pdf
