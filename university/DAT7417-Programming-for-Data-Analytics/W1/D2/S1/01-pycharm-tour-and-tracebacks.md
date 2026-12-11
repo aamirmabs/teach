@@ -115,10 +115,17 @@ You only need four parts of it today.
 ## The PyCharm Window: Four Areas
 
 <div class="cols cols-2-eq">
-<div class="card">
+<div>
 
-<!-- [IMAGE PLACEHOLDER: images/pycharm-window-annotated.png - PyCharm window with the four areas numbered 1 to 4] -->
-*[Screenshot placeholder: PyCharm window with four numbered areas]*
+```text
++----------------+-------------------------------+
+| 1 PROJECT      | 2 EDITOR            [4 RUN >] |
+| your files     | type your code here           |
+|                |                               |
++----------------+-------------------------------+
+| 3 RUN PANEL: results and error messages        |
++------------------------------------------------+
+```
 
 </div>
 <div>
