@@ -127,7 +127,7 @@ Run them and compare. Post line C in the chat.
 
 The output should be: `Desk Lamp sold for £1,250.50`
 
-1. Open `fixit_05_fstring.py`
+1. Open `03_fixit_fstring.py`
 2. Run it. What does it print?
 3. Fix one problem at a time. There are two.
 4. Type `fixed it` in the chat
@@ -256,6 +256,8 @@ Desk Lamp: profit £1,250.50 (50.0% margin)
 ```
 
 `:.1f` is the same idea as `:.2f` with one decimal place.
+
+Behind? Open `04_profit_calc.py`.
 
 ---
 

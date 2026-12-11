@@ -203,7 +203,7 @@ print(type("18"))
 
 ## Your Turn 3: Fix-It 2 (4 min)
 
-1. Open `fixit_02_names.py`
+1. Open `04_fixit_names.py`
 2. Run it. Read the red text using the three steps
 3. Fix one problem at a time and run again. There are three.
 4. Type `fixed it` in the chat
@@ -240,7 +240,7 @@ print("Fee per patient:", fee_per_patient)
 print("Open today:", is_open)
 ```
 
-Behind? Open `checkpoint_02_variables.py`.
+Behind? Open `05_checkpoint_variables.py`.
 
 Notice Python prints `45.5`, not `45.50`. We will fix how numbers look later today.
 

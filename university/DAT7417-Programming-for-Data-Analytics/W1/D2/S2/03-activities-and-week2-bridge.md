@@ -47,7 +47,7 @@ Start from a blank file and use the support sheets.
 </div>
 </div>
 
-All starter files are in `code-w1-s2/activities/`. Use the chat: `ran it`, `stuck`, `fixed it`.
+All starter files are in `code-w1-s2/activities/`, numbered 01 to 06 in the order of the tasks below. Use the chat: `ran it`, `stuck`, `fixed it`.
 
 ---
 
@@ -55,9 +55,9 @@ All starter files are in `code-w1-s2/activities/`. Use the chat: `ran it`, `stuc
 
 ## Easy Tasks
 
-- **E1 Profile Card** (`e1_profile_card.py`): change the values to your own details and add a fourth line
-- **E2 Appointment Confirmation** (`e2_appt_confirm.py`): replace each `____` with the right variable name
-- **E3 Currency Converter** (`e3_gbp_to_eur.py`): fill in the blank so `100` pounds gives `£100.00 = €117.00`
+- **E1 Profile Card** (`01_e1_profile_card.py`): change the values to your own details and add a fourth line
+- **E2 Appointment Confirmation** (`02_e2_appt_confirm.py`): replace each `____` with the right variable name
+- **E3 Currency Converter** (`03_e3_gbp_to_eur.py`): fill in the blank so `100` pounds gives `£100.00 = €117.00`
 
 ---
 
@@ -65,9 +65,9 @@ All starter files are in `code-w1-s2/activities/`. Use the chat: `ran it`, `stuc
 
 ## Medium Tasks: Fix-It
 
-- **M1 Temperature** (`m1_temperature_fix.py`): 3 bugs. Check: `0` should give `32.0F` and `100` should give `212.0F`
-- **M2 Unit Cost** (`m2_unit_cost_fix.py`): 3 bugs. Check: `500`, `100`, `8` should give a profit of `£300.00`
-- **M3 Bottle Packer** (`m3_bottle_packer_fix.py`): 2 bugs. Check: `3200` should give `6 full bottles, 200 ml left over`
+- **M1 Temperature** (`04_m1_temperature_fix.py`): 3 bugs. Check: `0` should give `32.0F` and `100` should give `212.0F`
+- **M2 Unit Cost** (`05_m2_unit_cost_fix.py`): 3 bugs. Check: `500`, `100`, `8` should give a profit of `£300.00`
+- **M3 Bottle Packer** (`06_m3_bottle_packer_fix.py`): 2 bugs. Check: `3200` should give `6 full bottles, 200 ml left over`
 
 Remember: read the last line of the red text first. Some bugs print wrong answers with **no** red text at all, so check your output against the numbers above.
 

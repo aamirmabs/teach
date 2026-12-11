@@ -26,7 +26,7 @@ size: 16:9
 4. Break it on purpose and **read the error**
 5. Start the **profit calculator**
 
-Same chat signals as before: `ran it`, `stuck`, `fixed it`.
+Same chat signals as before: `ran it`, `stuck`, `fixed it`. Files in the `code-w1-s2` folder are numbered in the order we open them.
 
 ---
 
@@ -175,7 +175,7 @@ In Week 3 you will learn to handle bad input politely. For now, type numbers.
 
 ## Your Turn 3: Fix-It 4 (3 min)
 
-1. Open `fixit_04_casting.py`
+1. Open `01_fixit_casting.py`
 2. Run it. Read the red text using the three steps
 3. Fix one problem at a time. There are two.
 4. Type `fixed it` in the chat
@@ -197,7 +197,7 @@ print("Profit:", profit)
 
 Run it with `2500` and `1249.5`. Expected: `Profit: 1250.5`
 
-Behind? Open `checkpoint_04_input.py`.
+Behind? Open `02_checkpoint_input.py`.
 
 ---
 

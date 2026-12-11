@@ -117,7 +117,7 @@ Revenue: 819.0
 Average per hour: 102.375
 ```
 
-The same file is saved as `clinic_stats.py` in the code folder if you need it.
+Behind? The finished file is `06_clinic_stats.py` in the code folder.
 
 ---
 
@@ -194,7 +194,7 @@ With numbers, `+` adds. With text, `+` **joins** the pieces together. Quotes cha
 
 ## Your Turn 3: Fix-It 3 (3 min)
 
-1. Open `fixit_03_revenue.py`
+1. Open `07_fixit_revenue.py`
 2. Run it and read the red text
 3. Fix it and run again
 4. Type `fixed it` in the chat

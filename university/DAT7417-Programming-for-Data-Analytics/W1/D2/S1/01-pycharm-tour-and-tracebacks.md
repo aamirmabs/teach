@@ -27,6 +27,8 @@ size: 16:9
 
 You will type something in every section. Use the chat: type `ran it` when your code runs and `stuck` if it does not.
 
+Files in the `code-w1-s1` folder are numbered in the order we open them today.
+
 ---
 
 <!-- _class: default -->
@@ -221,7 +223,7 @@ If the Run panel shows red text instead, type `stuck`. That is normal, and we ar
 3. **Predict:** how many lines will appear in the Run panel?
 4. Run it and check
 
-Behind? Open `checkpoint_01_hello.py` to see the finished version.
+Behind? Open `02_checkpoint_hello.py` to see the finished version.
 
 ---
 
@@ -272,7 +274,7 @@ NameError: name 'prnt' is not defined. Did you mean: 'print'?
 
 ## Your Turn 5: Fix-It 1 (4 min)
 
-1. Open `fixit_01_hello.py`
+1. Open `03_fixit_hello.py`
 2. Run it and read the red text using the three steps
 3. Fix the problem and run it again
 4. A **second** problem may appear once the first is fixed. That is normal. Fix that one too.
