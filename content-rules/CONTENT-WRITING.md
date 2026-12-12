@@ -1,6 +1,6 @@
 # CONTENT-WRITING.md: how content is written
 
-This is the single source of truth for the mechanics of writing decks, code files, support sheets and activities. It lives on `main` and is edited there only (see AGENTS.md section 10). Read `PEDAGOGY.md` first for the thinking behind these rules.
+This is the single source of truth for the mechanics of writing decks, code files, support sheets and activities. It lives on the `soul` branch and is edited there only (see AGENTS.md section 10). Read `PEDAGOGY.md` first for the thinking behind these rules. Check `SLIDE-CAPACITY.md` for slide density limits before writing decks.
 
 ---
 
@@ -46,6 +46,8 @@ One concept per two slides at most. Code on a slide is short enough to read on a
 ## 4. Code files
 
 Code that students open lives in `code-w<week>-s<session>/` inside the session folder.
+
+**Early sessions (before students meet pytest):** use numbered standalone files as described below. Move to the downloadable `.zip` + `pytest` pack (see CURRICULUM-DESIGN-FRAMEWORK.md section 5) from the first session that needs automated checks. The transition point is when the session's learning objectives include writing or running tests.
 
 - **Numbering:** every provided file is named `NN_name.py` with a two-digit prefix, in the order the files are opened in class. Example: `01_opener_read_me.py`, `02_checkpoint_hello.py`, `03_fixit_hello.py`.
 - **One sequence per folder.** Numbers run across the whole folder in order of use, not per deck. A subfolder such as `activities/` has its own sequence starting at `01`.
