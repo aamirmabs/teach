@@ -277,7 +277,7 @@ on `main` and is edited on the `soul` branch only:
   style-guide/                                   slide layouts
 
 Read order before generating content: AGENTS.md, PEDAGOGY.md, CONTENT-WRITING.md,
-then the framework.
+SLIDE-CAPACITY.md, then the framework.
 
 Branches:
 
