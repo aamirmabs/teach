@@ -267,7 +267,7 @@ Changes made during the import, all deliberate:
 ## 10. Content rules: single source of truth
 
 Everything that decides how content is written, and that instructs agents, lives
-on `main` and is edited there only:
+on `main` and is edited on the `soul` branch only:
 
   AGENTS.md                                      structure, theme, conventions
   CLAUDE.md                                      points agents at AGENTS.md
@@ -279,14 +279,26 @@ on `main` and is edited there only:
 Read order before generating content: AGENTS.md, PEDAGOGY.md, CONTENT-WRITING.md,
 then the framework.
 
+Branches:
+
+  main        clean. Receives only completed module merges and completed soul
+              updates. Never edited directly.
+  soul        the only branch where AGENTS.md, CLAUDE.md and content-rules/
+              are edited. When a soul update is complete, merge soul -> main.
+  COM4402     module content. Pulls soul updates via git merge main.
+  DAT7417     module content. Pulls soul updates via git merge main.
+
 Workflow:
 
-  - Edit these files on `main`, commit and push.
-  - Module branches pull them with `git checkout <branch> && git merge main`.
-  - Never edit them on a module branch. A copy edited on a branch will conflict
-    or be overwritten.
-  - An agent that finds a gap while working on a module branch reports it to the
-    owner instead of patching it locally.
+  - Soul work: switch to soul, edit, commit, push. When complete, merge
+    soul -> main and push. Module branches then pull main.
+  - Module work: switch to COM4402 or DAT7417, edit content, commit, push.
+    When a module is complete, merge module -> main and push.
+  - Module branches pull soul updates with git checkout <branch> && git merge main.
+  - Never edit content rules on a module branch. A copy edited on a branch will
+    conflict or be overwritten.
+  - An agent that finds a gap while working on a module branch reports it to
+    the owner instead of patching it locally.
 
 Hard rules (details in content-rules/):
 
