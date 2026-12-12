@@ -57,12 +57,13 @@ COM4402-Programming/
         02-why-python.md
         03-tutorial-guide.md
         images/
-        code-w1-s1/
       S2/
-        01-flowcharts-practice.md
+        01-flowcharts-intro.md
+        02-flowcharts-practice.md
+        images/
     D2/
       S1/
-        01-pycharm-plugin.md
+        01-flowchart-tools.md
         02-flowcharts-continued.md
 ```
 
@@ -86,7 +87,7 @@ COM4402-Programming/
 `.vscode/ugm.css`, hooked in by `.vscode/settings.json`:
 
 ```json
-{ "markdown.marp.themes": [".vscode/ugm.css"] }
+{ "markdown.marp.themes": [".vscode/core.css", ".vscode/ugm.css", ".vscode/themes/midnight-console.css"] }
 ```
 
 `/* @theme ugm */` → imports Marp `default` → imports Fraunces + Lexend Deca
@@ -94,11 +95,14 @@ from Google Fonts (so a first offline render falls back to Georgia/Arial).
 
 Tokens (the `:root` band at the top of the file):
 
-  --ox-blue #1d263b  --electric-blue #00dcf9  --azul #106fbd
-  --cambridge #82ac9f  --naples #fecb68
-  --grey-light #f5f5f5  --grey-medium #cccccc  --grey-dark #666666
+  Colour roles (7): --color-ground --color-surface --color-ink --color-primary
+  --color-deep --color-highlight --color-accent
+  Supporting: --color-accent-1 --color-accent-2
+  Numeric grey scale: --grey-50 .. --grey-900
+  Legacy aliases: --color-black --color-white
+  Font tokens: --font-heading --font-body --font-mono --font-display --font-script
 
-Slide classes: `title`, `ugm-default`, `ugm-invert`, `ugm-gradient`, `ugm-funky`,
+Slide classes: `title`, `default`, `invert`, `gradient`, `funky`,
 `split`, `heading-minimal`, `heading-funky`, `heading-formal`, `heading-modern`.
 (`lead` comes from Marp default, not from this file.)
 
@@ -108,6 +112,22 @@ Atoms: `.card` (+ `accent-cambridge` / `accent-naples` / `accent-azul`),
 Image sizing by alt-text keyword, no class needed:
 `center` `left` `right` `top-right` `bottom-center`
 `small` 200px · `medium` 400px · `large` 80% max 800px · `square` 300×300 cover
+
+---
+
+## 3b. Theme architecture (core + palettes)
+
+Layout core lives in `.vscode/core.css` (`@theme core`). Theme files
+(`.vscode/ugm.css`, `.vscode/themes/*.css`) declare `@theme <name>`,
+`@import-theme "core"`, Google Fonts, and a `:root` token band. One-line
+theme swap: change `theme: <name>` in the deck front matter.
+
+Registered themes (in `.vscode/settings.json`):
+  - `ugm` — University of Greater Manchester (Ox Blue palette)
+  - `midnight-console` — dark, technical (cyan/amber on navy)
+
+To add a new theme: copy `.vscode/themes/midnight-console.css`, change
+`@theme` name, fonts, and `:root` tokens. Layout core is shared.
 
 ---
 
@@ -187,7 +207,7 @@ Imported 2026-12-05. Source repositories untouched and frozen:
   C:\Code\uni\COM4402-Sessions  →  university/COM4402-Programming
     32 session decks → W1-W4 / D1-D2 / S1-S2
     18 images → their session `images/` folders
-    code → W1/D1/S1/code-w1-s1, W2/D1/S1/code-w2-s1
+    code → W2/D1/S1/code-w2-s1
     W2/errors.md (plain markdown handout, no Marp front matter) → references/
     assignments/ (md + docx + txt templates)
     NOT copied: .venv, .idea, __pycache__, .pytest_cache, *.pdf, *.html, *.zip
@@ -208,7 +228,7 @@ Changes made during the import, all deliberate:
     converted to `class="cols cols-2-eq"`.
   - master-layout.md converted, plus a "Column Grid" reference slide.
   - `.bg-naples` regained its missing leading dot.
-  - `pre` and `section.ugm-invert pre` text colour aligned with their `pre code`
+  - `pre` and `section.invert pre` text colour aligned with their `pre code`
     colour, so bare text in a `<pre>` is no longer near-invisible.
   - DAT7307 welcome deck: mailto corrected from A.Stephenson to A.Abbas.
   - COM4402's two uncommitted .py files committed in the source repo first
@@ -241,3 +261,36 @@ Changes made during the import, all deliberate:
     arrives it becomes `themes/<name>.css` + a shared core via `@import-theme`.
   - `university/open-day/test.md` is a throwaway CSS probe, kept on purpose for
     now; decide whether it stays.
+
+---
+
+## 10. Content rules: single source of truth
+
+Everything that decides how content is written, and that instructs agents, lives
+on `main` and is edited there only:
+
+  AGENTS.md                                      structure, theme, conventions
+  CLAUDE.md                                      points agents at AGENTS.md
+  content-rules/PEDAGOGY.md                      how we think about learners and introduce concepts
+  content-rules/CONTENT-WRITING.md               how decks, code files, sheets and activities are written
+  content-rules/CURRICULUM-DESIGN-FRAMEWORK.md   module, week and day plan structure, plus the quality rubric
+  style-guide/                                   slide layouts
+
+Read order before generating content: AGENTS.md, PEDAGOGY.md, CONTENT-WRITING.md,
+then the framework.
+
+Workflow:
+
+  - Edit these files on `main`, commit and push.
+  - Module branches pull them with `git checkout <branch> && git merge main`.
+  - Never edit them on a module branch. A copy edited on a branch will conflict
+    or be overwritten.
+  - An agent that finds a gap while working on a module branch reports it to the
+    owner instead of patching it locally.
+
+Hard rules (details in content-rules/):
+
+  - Never use em dashes in generated content.
+  - Provided code files are numbered `NN_name.py` in the order they are used.
+  - Run every code sample and quote real output.
+  - No placeholders in student-facing files unless the owner is told.
