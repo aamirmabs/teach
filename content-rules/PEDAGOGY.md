@@ -1,6 +1,6 @@
 # PEDAGOGY.md: how we decide what to teach and in what order
 
-This is the single source of truth for how we think about learners and introduce concepts. It lives on `main` and is edited there only (see AGENTS.md section 10). Read it before writing any session. Pair it with `CONTENT-WRITING.md` (how to write it) and `CURRICULUM-DESIGN-FRAMEWORK.md` (module, week and day structure).
+This is the single source of truth for how we think about learners and introduce concepts. It lives on the `soul` branch and is edited there only (see AGENTS.md section 10). Read it before writing any session. Pair it with `CONTENT-WRITING.md` (how to write it) and `CURRICULUM-DESIGN-FRAMEWORK.md` (module, week and day structure).
 
 ---
 

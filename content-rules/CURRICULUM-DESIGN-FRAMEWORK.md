@@ -2,7 +2,7 @@
 
 **Purpose:** This is a **module-, subject-, and delivery-mode-agnostic** reference specification for designing university computing modules, weekly plans, and granular daily lesson plans (applicable to in-person campus, hybrid, block-taught, or online/FDL delivery).
 
-This file lives on `main` and is edited there only (see AGENTS.md section 10). Module branches pull it with `git merge main`.
+This file lives on the `soul` branch and is edited there only (see AGENTS.md section 10). Module branches pull it with `git merge main`.
 
 ## Instructions for Future Agents
 Before creating any new module plan, weekly syllabus, daily lesson plan, or student activity sheet in this repository:
@@ -81,7 +81,7 @@ Every daily plan (`W<n>_D<n>_Granular_Lesson_Plan.md`) must contain these exact 
 ## 5. De Facto Standard: Downloadable Starter `.zip` Packs with `pytest`
 Because students may not yet be proficient with GitHub, coding sessions use **downloadable starter `.zip` folders** for in-session and take-home practice.
 
-*Note:* in the first sessions, before students meet `pytest`, in-class code is provided as **numbered standalone files** in the session's `code-w<week>-s<session>/` folder (see CONTENT-WRITING.md section 4). Move to the `.zip` + `pytest` pack from the first session that needs automated checks.
+*Note (transition rule):* In the first sessions, before students meet `pytest`, in-class code is provided as **numbered standalone files** in the session's `code-w<week>-s<session>/` folder (see CONTENT-WRITING.md section 4). Move to the `.zip` + `pytest` pack from the first session that needs automated checks. The transition point is when the session's learning objectives include writing or running tests. If a plan uses `.zip` + `pytest` before students have been introduced to pytest, that is a conflict — fix the plan to use numbered standalone files instead.
 
 ### Required `.zip` Structure
 - `requirements.txt` - Contains `pytest` (and any session-specific packages).
@@ -143,7 +143,7 @@ A plan for a first-time-coder cohort must score at least the High Bar **and** pa
 3. **Move by copy, verify, then delete.** To rename or move a folder: create the copies in the new location, confirm unchanged files have identical blob SHAs, and only then delete the originals.
 4. **Match the validated module code.** Confirm the module code against the validated module specification (DAT7417, not DAT7317) and keep folder and file names consistent with it.
 5. **Keep plans in sync.** The Moodle copy-paste plan and the granular daily plans describe the same sessions. When a topic, Part, bridge, or document name changes in one, change it in the other in the same commit.
-6. **Protect `main`, and treat it as the single source of truth for rules.** Module branches never push to `main`; the owner merges. The rule documents (`AGENTS.md`, `CLAUDE.md`, everything in `content-rules/`, and `style-guide/`) are edited on `main` only and pulled into module branches with `git merge main`. Never edit a copy of them on a module branch.
+6. **Protect `main`, and treat it as the single source of truth for rules.** Module branches never push to `main`; the owner merges. The rule documents (`AGENTS.md`, `CLAUDE.md`, everything in `content-rules/`, and `style-guide/`) are edited on the `soul` branch only and pulled into module branches with `git merge main`. Never edit a copy of them on a module branch.
 7. **No unexplained placeholders.** Do not commit a placeholder for an image or link that does not exist. Use a text alternative, or list the item as an owner TODO in the commit summary.
 8. **Run before you write.** Run every code sample and quote real output and real error messages.
 9. **Renames with limited tools.** When a tool cannot rename or delete in bulk, push the new files and the updated references in one commit, then give the owner a `git rm` script for the old files.
