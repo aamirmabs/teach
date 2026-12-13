@@ -20,7 +20,7 @@ size: 16:9
 
 ## Where We Are Going (about 30 minutes)
 
-1. Read the decision in Saturday's program (3 min)
+1. Read the decision in the clinic program (3 min)
 2. The parts of an `if` and an `else` (5 min)
 3. Type one and break it on purpose (8 min)
 4. More than two outcomes with `elif` (5 min)
@@ -32,7 +32,7 @@ Chat signals: `ran it`, `stuck`, `fixed it`.
 
 <!-- _class: default -->
 
-## Saturday's Decision, Now Named
+## The Clinic Decision, Now Named
 
 ```python
 if total_revenue > 500:

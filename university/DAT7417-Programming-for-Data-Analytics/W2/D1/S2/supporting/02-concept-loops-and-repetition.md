@@ -77,7 +77,7 @@ With inputs `0`, `3`, `120`, `150`, `141` the last line is `Logged 3 patients | 
 
 ---
 
-## Practice (answers are in the Day 1 solutions file)
+## Practice (answers are in the solutions sheet)
 
 1. **Predict.** What does `for i in range(2, 10, 3): print(i)` print?
 

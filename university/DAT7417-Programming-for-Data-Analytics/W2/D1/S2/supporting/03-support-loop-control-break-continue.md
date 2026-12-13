@@ -92,7 +92,7 @@ print("Bye")
 
 ---
 
-## 4. Practice (answers are in the Day 1 solutions file)
+## 4. Practice (answers are in the solutions sheet)
 
 1. **Predict.** What does this print?
 

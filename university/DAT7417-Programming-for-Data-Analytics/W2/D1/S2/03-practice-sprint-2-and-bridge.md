@@ -93,7 +93,7 @@ Finished early? Build one of these in a new file, using the cheat sheets:
 - **H2 Triage Batch:** for N patients, count Urgent, Standard and Low Priority
 - **H3 Savings Simulator:** how many years to reach a target balance
 
-The full instructions and check values are in the Day 1 activities sheet.
+The full instructions and check values are in the activities sheet.
 
 ---
 
@@ -114,7 +114,7 @@ Use the 5-minute buffer after this deck to catch up.
 
 ## Wrap-Up
 
-- Solutions for every task are released now in the Day 1 solutions sheet
+- Solutions for every task are released now in the solutions sheet
 - Take-home: FizzBuzz, leap year, bug hunt and the fraud screener are in the activities sheet
 - **Assessment 001:** keep working on your design. Think about where a **decision** and a **loop** will sit in your prototype. For example, a menu that repeats with input validation
 
@@ -124,13 +124,13 @@ Support sheets: **Loops Syntax**, **Loops Concept** and **Loop Control** (`break
 
 <!-- _class: default -->
 
-## Bridge to Day 2
+## Bridge to Functions
 
-Saturday, 9:00 AM: **functions**.
+Next class: **functions**.
 
 - Read `W2_D2_PreRead_Functions.md` (5 minutes)
 - A function is a named block of code you write once and use many times
-- Day 2 also introduces `pytest`, so your code can check itself
+- The next class also introduces `pytest`, so your code can check itself
 
 You already use functions: `print()`, `input()` and `int()` are all functions.
 
@@ -145,4 +145,4 @@ You already use functions: `print()`, `input()` and `int()` are all functions.
 - Validate input with `while`
 - Read the last line of any red error first
 
-See you on Saturday.
+See you in the next class.

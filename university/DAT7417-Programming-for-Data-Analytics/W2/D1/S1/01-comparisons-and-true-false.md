@@ -20,7 +20,7 @@ size: 16:9
 
 ## Where We Are Going (about 20 minutes)
 
-1. **Run** Saturday's program again (2 min)
+1. **Run** the clinic program again (2 min)
 2. Two tools we used quickly: `//` and `%` (4 min)
 3. **Comparisons**: questions with a True or False answer (6 min)
 4. `and`, `or` and `not` (4 min)
@@ -75,7 +75,7 @@ Share 17 sweets between 5 children.
 - `17 // 5` gives `3`: how many whole times it fits
 - `17 % 5` gives `2`: what is left over
 
-Saturday's bottle packer: `3200 // 500` is **6** full bottles and `3200 % 500` is **200** ml left over.
+The bottle packer from the design session: `3200 // 500` is **6** full bottles and `3200 % 500` is **200** ml left over.
 
 Names: `//` gives the **quotient**. `%` gives the **remainder** and is called **modulo**.
 
@@ -127,7 +127,7 @@ We use this in a task later today.
 
 ## Questions with a True or False Answer
 
-In a spreadsheet, `=B2>=18` shows TRUE or FALSE. A **comparison** in Python is the same question. The answer is a **boolean**: `True` or `False` (the `bool` type from Saturday).
+In a spreadsheet, `=B2>=18` shows TRUE or FALSE. A **comparison** in Python is the same question. The answer is a **boolean**: `True` or `False` (the `bool` type from Week 1).
 
 | Symbol | Asks | Example | Answer |
 | --- | --- | --- | --- |
