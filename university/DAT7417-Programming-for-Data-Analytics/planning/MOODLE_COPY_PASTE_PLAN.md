@@ -1,6 +1,6 @@
-﻿# DAT7417: Programming for Data Analytics (FDL) - Moodle Copy-Paste & Session Plan
+# DAT7417: Programming for Data Analytics (FDL) - Moodle Copy-Paste & Session Plan
 
-**How to Use This Document:** Every section below is formatted for direct copy-paste into your Moodle course editor. Each of the **5 weeks** is structured into **2 Online Teaching Days** (**Day 1: Mondays at 5:00 PM**; **Day 2: Saturdays at 9:00 AM**, extendable by 60 minutes for individualised support), with each day split into **Part 1** and **Part 2**. Quizzes are omitted; all hands-on work is supported by downloadable **PDF** cheat sheets, starter `.zip` packs (with automated `pytest` tests in Weeks 2–3), tiered problem statements (**Easy / Medium / Hard**), and end-of-session solution documents. Detailed lesson plans for each session live in the matching `W<n>_D<n>_Granular_Lesson_Plan.md` files.
+**How to Use This Document:** Every section below is formatted for direct copy-paste into your Moodle course editor. Each of the **5 weeks** is structured into **2 Online Teaching Days** (**Day 1: Mondays at 5:00 PM**; **Day 2: Saturdays at 9:00 AM**, extendable by 60 minutes for individualised support), with each day split into **Part 1** and **Part 2**. Quizzes are omitted; all hands-on work is supported by downloadable **PDF** cheat sheets, numbered code files, starter `.zip` packs (with automated `pytest` tests in Weeks 2–3), tiered problem statements (**Easy / Medium / Hard**), and end-of-session solution documents. Detailed lesson plans for each session live in the matching `W<n>_D<n>_Granular_Lesson_Plan.md` files.
 
 ---
 
@@ -34,9 +34,10 @@ Welcome to **DAT7417: Programming for Data Analytics**, a 5-week purely online F
 
 ### How Supporting Activities Work
 - Every session provides atomic, topic-specific **Cheat Sheets / Quick References (PDF)**, each with real-life analogies, progressive Simple-to-Complex examples and a *Common Drawbacks* section, plus a **Problem Statement & Tiered Activities (PDF)** sheet structured across **Easy**, **Medium**, and **Hard** levels.
-- From **Week 2, Day 1 (Part 2)** onward, Python coding activities come as a downloadable **Starter `.zip`** (function stubs, pre-written `test_*.py` files, `requirements.txt` and sample data). Unzip it, open the folder in PyCharm, click **Install requirements**, and use the green **Play** button next to a test file to check your work. No GitHub knowledge is needed. In Weeks 4–5 the starter packs contain databases (opened in DB Browser for SQLite) or Colab notebooks with built-in self-check cells.
+- In **Week 1 and Week 2, Day 1**, Python activities use **numbered code files** that you open one at a time in PyCharm, run, and compare with the check values on the slide or in the file. There is nothing to unzip.
+- From **Week 2, Day 2 (Part 2)** onward, Python coding activities come as a downloadable **Starter `.zip`** (function stubs, pre-written `test_*.py` files, `requirements.txt` and sample data). Unzip it, open the folder in PyCharm, click **Install requirements**, and use the green **Play** button next to a test file to check your work. No GitHub knowledge is needed. In Weeks 4–5 the starter packs contain databases (opened in DB Browser for SQLite) or Colab notebooks with built-in self-check cells.
 - **Solution Documents (PDF / `.ipynb`)** are released **after** you complete the activities - typically at the end of each session - so you can self-check your work.
-- **Self-Study Support Packs:** Some topics are not taught live, for example further joins, table constraints, NumPy next steps, extra chart types, NoSQL and data ethics, and an optional Python-to-SQLite extension. They are still part of the module. Each has its own handout with worked examples and practice tasks with answers, so you can learn it on your own time.
+- **Self-Study Support Packs:** Some topics are not taught live, for example loop control (`break` and `continue`), further joins, table constraints, NumPy next steps, extra chart types, NoSQL and data ethics, and an optional Python-to-SQLite extension. They are still part of the module. Each has its own handout with worked examples and practice tasks with answers, so you can learn it on your own time.
 - **Graduated Independence:** Week 1 features heavy walkthroughs and guided handholding (~70% guided). Scaffolding steps back in Week 2 (~50%), and Weeks 3–5 flip toward independent, self-managed working time (~30% instruction, 70% practice). Week 5 Day 2 is a support session with no new content.
 
 ### Generative AI Policy (Category B)
@@ -115,23 +116,28 @@ By the end of this session, you will be able to:
 ---
 
 ## WEEK 2: CONTROL FLOW, FUNCTIONS & FIRST TESTS
-**Week 2 Introduction:** This week introduces decision-making, loops, modular functions and your first automated tests in **PyCharm**. Guided walkthroughs begin to **step back** (~50% guided instruction, 50% hands-on practice). From Part 2 of Day 1 you will work from downloadable **Starter `.zip`** packs with built-in `pytest` checks.
+**Week 2 Introduction:** This week introduces decision-making, loops, modular functions and your first automated tests in **PyCharm**. Guided walkthroughs begin to **step back** (~50% guided instruction, 50% hands-on practice). Day 1 uses numbered code files with check values. From Part 2 of Day 2 you will work from downloadable **Starter `.zip`** packs with built-in `pytest` checks.
 
 ### Week 2, Day 1 (Monday, 5:00 PM): Decision Making, Boolean Logic & Loops
 By the end of this session, you will be able to:
 1. Construct boolean expressions using comparison and logical operators (`and`, `or`, `not`).
 2. Implement branching logic using `if`, `elif`, and `else` for health, retail and finance classification scenarios.
-3. Automate repetitive tasks using `for` loops with `range()` and `while` loops with validation, `break` and `continue`.
-4. Trace and debug common logic errors such as unreachable `elif` branches and infinite loops.
+3. Automate repetitive tasks using `for` loops with `range()` and `while` loops with input validation.
+4. Trace and debug common logic errors such as unreachable `elif` branches, off-by-one ranges and infinite loops.
+
+(`break`, `continue` and sentinel loops are covered in a self-study support sheet, listed below.)
 
 - **Part 1:** Comparison/logical operators, `if`/`elif`/`else`, and progressive branching examples (Walkthrough: BMI classifier with a deliberate `elif` ordering bug).
-- **Part 2:** `for`/`while` loops, accumulators, input validation and sentinel loops; opening a Starter `.zip` in PyCharm and running automated tests (Walkthrough: clinic batch intake).
+- **Part 2:** `for`/`while` loops, accumulators and input validation (Walkthrough: clinic batch intake); fix-it tasks for infinite loops and off-by-one ranges.
 - **Presentations & Recording:** Week 2 Day 1 Slides + `[INSERT SESSION RECORDING LINK]`
 - **Tutorials & Walkthroughs:** Two walkthroughs, each with a deliberate bug to find, then independent practice sprints.
 - **Supporting Handouts (PDF):**
-  - `W2_D1_CheatSheet_Conditionals_and_Booleans.md`
-  - `W2_D1_CheatSheet_Loops_and_Range.md`
-  - `W2_D1_Part2_Starter.zip`
+  - `W2_D1_CheatSheet_Conditionals_Syntax.md`
+  - `W2_D1_Concept_Conditionals_and_Booleans.md`
+  - `W2_D1_CheatSheet_Loops_Syntax.md`
+  - `W2_D1_Concept_Loops_and_Repetition.md`
+  - `W2_D1_Support_Loop_Control_Break_Continue.md` *(self-study: `break`, `continue`, sentinel loops and menus)*
+  - Numbered code files in `code-w2-s1/` (Part 1) and `code-w2-s2/` (Part 2); no `.zip` today
   - `W2_D1_Activities_Control_Flow.md` (Problem statements: Easy / Medium / Hard + self-study bank)
   - `W2_D1_Solutions_Control_Flow.md` *(Released at end of session)*
   - `W2_D2_PreRead_Functions.md` *(Bridge to Day 2)*
@@ -144,14 +150,14 @@ By the end of this session, you will be able to:
 3. Write and run automated `assert` and `pytest` tests covering normal and boundary cases.
 4. Record a 60-second practice screencast showing a passing test run, as preparation for the Part 4 screencast.
 
-- **Part 1:** `def`, parameters, `return` vs. `print()`, scope, and refactoring a script into functions (Walkthrough: modular BMI with a deliberate `NoneType` bug).
-- **Part 2:** Default arguments, docstrings, `assert` and `pytest` in PyCharm (Walkthrough: retail utilities and tests), then a short **screencast primer**: what a good 3–5 minute screencast shows and how to record one.
+- **Part 1:** `def`, parameters, `return` vs. `print()`, scope, and refactoring a script into functions, using numbered code files as on Day 1 (Walkthrough: modular BMI with a deliberate `NoneType` bug).
+- **Part 2:** Default arguments, docstrings, and your first **Starter `.zip`**: unzip it, open the folder in PyCharm, then write `assert` and `pytest` tests (Walkthrough: retail utilities and tests), followed by a short **screencast primer**: what a good 3–5 minute screencast shows and how to record one.
 - **Presentations & Recording:** Week 2 Day 2 Slides + `[INSERT SESSION RECORDING LINK]`
 - **Tutorials & Walkthroughs:** Two walkthroughs plus a 5-minute screencast demonstration; independent sprints and optional 60-min Saturday clinic.
 - **Supporting Handouts (PDF):**
   - `W2_D2_CheatSheet_Functions_and_Scope.md`
   - `W2_D2_CheatSheet_Basic_Testing.md`
-  - `W2_D2_Starter.zip`
+  - `W2_D2_Starter.zip` *(the first `.zip` of the module; used from Part 2)*
   - `W2_D2_Screencast_Primer.md`
   - `W2_D2_Activities_Functions_and_Testing.md` (Problem statements: Easy / Medium / Hard + self-study bank)
   - `W2_D2_Solutions_Functions_and_Testing.md` *(Released at end of session)*
