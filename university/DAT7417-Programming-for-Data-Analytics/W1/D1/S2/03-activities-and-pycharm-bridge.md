@@ -1,4 +1,4 @@
-﻿---
+---
 marp: true
 header: "**University of Greater Manchester** (DAT7417: Programming for Data Analytics)"
 footer: "W1 · D1 · S2 - Activities & PyCharm Bridge"
@@ -9,7 +9,7 @@ size: 16:9
 
 <!-- _class: title -->
 
-# Tiered Activities & Bridge to Day 2
+# Tiered Activities & PyCharm Bridge
 ## Putting Today's Design Toolkit into Practice
 
 **Week 1, Day 1 · Part 2**
@@ -66,10 +66,10 @@ Start with **Easy** to build speed, then move to **Medium** and **Hard**.
 
 <!-- _class: default -->
 
-## Portfolio Part 1 Milestone (Revised Dates)
+## Portfolio Part 1 Milestone
 
-- **Released:** Saturday, **12 December 2026** (end of Week 1)
-- **Submitted:** Saturday, **19 December 2026** (end of Week 2)
+- **Released:** at the end of Week 1
+- **Submitted:** the due date is in the Part 1 brief on Moodle
 - **Weight:** 15% (LO1 - Flowchart/Pseudocode + 250–300 word design justification)
 
 You will receive formative feedback after submission so you can strengthen your design before building Part 2.
@@ -78,12 +78,12 @@ You will receive formative feedback after submission so you can strengthen your 
 
 <!-- _class: invert -->
 
-## Bridge to Saturday (12 Dec 2026, 9:00 AM)
+## Bridge to the Next Class
 
-Before Saturday's live coding session, complete the **PyCharm Setup Guide** PDF:
+Before the next live coding class, complete the **PyCharm Setup Guide** PDF:
 
 1. Install **Python 3.11+** (Windows users: tick **"Add python.exe to PATH"**)
 2. Install **PyCharm Community Edition** (free)
 3. Create a project named `DAT7417_W1` and run `print("Hello DAT7417")`
 
-> Stuck on installation? Bring your laptop to the start of Saturday's session or stay for the **+60-minute support hour**.
+> Stuck on installation? Bring your laptop to the start of the next class or stay for the optional **+60-minute support hour**.

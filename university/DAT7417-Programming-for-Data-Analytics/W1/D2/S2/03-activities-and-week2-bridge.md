@@ -83,7 +83,7 @@ Start from a blank file. Use the support sheets for anything new.
 - **H2 Messy Survey Cleaner:** turn `"  £1,250.50  "` into a number and add a 15% service fee
 - **H3 Trip Cost:** ask for miles, MPG and price per litre. 1 UK gallon is 4.54609 litres. Print litres, trip cost and cost per mile
 
-Plan each one first with an IPO table, as on Day 1.
+Plan each one first with an IPO table, as in the design session.
 
 ---
 
@@ -115,25 +115,23 @@ That is a **real program**, and you wrote it.
 
 <!-- _class: default -->
 
-## Portfolio Part 1 Is Released Today
+## Portfolio Part 1
 
 - **Part 1: Design Specification** (15%, LO1)
-- **Released:** today, Saturday 12 December 2026
-- **Due:** Saturday 19 December 2026
-- Use your Day 1 toolkit: IPO table, flowchart, pseudocode and design justification
+- The brief, the release date and the due date are in the Part 1 section on Moodle
+- Use your design toolkit: IPO table, flowchart, pseudocode and design justification
 
-The brief is in the Part 1 section on Moodle: [Moodle link to Part 1 brief]
+The brief is on Moodle: [Moodle link to Part 1 brief]
 
 ---
 
 <!-- _class: default -->
 
-## Before Monday
+## Before the Next Class
 
-- **Solutions** for today's tasks are released after this session
-- **Four take-home tasks** are in the activities sheet, including turning Day 1's BMI pseudocode into Python
-- **5-minute pre-read** for Monday: *Comparison Operators* (`==`, `!=`, `<`, `>`)
-- **Next session:** Monday 14 December 2026, 5:00 PM
+- **Solutions** for this session's tasks are released after the session
+- **Four take-home tasks** are in the activities sheet, including turning the BMI pseudocode from the design session into Python
+- **5-minute pre-read** for the next class: *Comparison Operators* (`==`, `!=`, `<`, `>`)
 
 ---
 
@@ -147,4 +145,4 @@ Stay on Zoom if you want one-to-one help with:
 - A fix-it task that will not budge
 - Portfolio Part 1 questions
 
-Thank you for today. Everything you typed is saved. See you Monday.
+Thank you for today. Everything you typed is saved. See you in the next class.

@@ -44,7 +44,7 @@ END
 ```
 
 ## LO1 Design Justification Template (250-300 Words)
-For **Portfolio Part 1** (Released Sat, 12 Dec 2026 -> Due Sat, 19 Dec 2026), cover three points:
+For **Portfolio Part 1** (the release and due dates are in the Part 1 brief on Moodle), cover three points:
 1. **Inputs & Abstraction:** Why these exact inputs were chosen and what was left out.
 2. **Control Flow:** Why your flowchart/pseudocode uses specific branches (`IF / ELSE`) and variable names.
 3. **Edge Cases:** How your design behaves for `0`, negative numbers, or boundary values.

@@ -32,7 +32,7 @@ Same chat signals as before: `ran it`, `stuck`, `fixed it`. Files in the `code-w
 
 <!-- _class: default -->
 
-## Recall: The Input Column From Day 1
+## Recall: The Input Column From the Design Session
 
 Your IPO tables had an **Input** column. So far, our programs had the values typed into the file itself.
 

@@ -1,5 +1,5 @@
 # Setup Guide: Installing Python & PyCharm Community Edition
-**Module:** DAT7417 | **Complete Before:** Saturday, 12 December 2026 (9:00 AM)
+**Module:** DAT7417 | **Complete Before:** the next live coding class
 
 We use **PyCharm Community Edition** (100% free) for Weeks 1-3 of DAT7417. Follow the steps for your operating system below.
 
@@ -36,7 +36,7 @@ We use **PyCharm Community Edition** (100% free) for Weeks 1-3 of DAT7417. Follo
 4. Right-click the `DAT7417_W1` folder in the left panel -> **New -> Python File** -> name it `hello` (`hello.py`).
 5. Type:
    ```python
-   print("Hello DAT7417 - Ready for Saturday!")
+   print("Hello DAT7417 - Ready for the next class!")
    ```
 6. Run the file:
    - **Windows / Linux:** press `Shift + F10` (or click the green **Play** icon).
@@ -48,4 +48,4 @@ We use **PyCharm Community Edition** (100% free) for Weeks 1-3 of DAT7417. Follo
 ## Common Troubleshooting
 - **"No Python interpreter configured":** Go to **Settings / Preferences -> Project -> Python Interpreter -> Add Interpreter -> Add Local Interpreter** and select your Python 3 installation.
 - **Forgot to tick "Add python.exe to PATH" (Windows):** Re-run the Python installer, click **Modify**, and tick **Add Python to environment variables**.
-- **Still stuck?** Join Saturday's session 10 minutes early or stay for the optional **+60-minute support hour** for one-to-one setup help.
+- **Still stuck?** Join the next live session 10 minutes early or stay for the optional **+60-minute support hour** for one-to-one setup help.

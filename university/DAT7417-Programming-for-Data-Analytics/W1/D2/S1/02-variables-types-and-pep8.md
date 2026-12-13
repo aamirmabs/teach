@@ -33,9 +33,9 @@ You will type in every section. Chat signals: `ran it`, `stuck`, `fixed it`.
 
 <!-- _class: default -->
 
-## Recall: Names From Day 1
+## Recall: Names From the Design Session
 
-On Day 1 you wrote names like `total_ml`, `visits` and `fee` in your IPO tables. Those names were **variables**.
+In the design session you wrote names like `total_ml`, `visits` and `fee` in your IPO tables. Those names were **variables**.
 
 **Spreadsheet link:** if cell B2 holds `18`, you can name it `patients_seen` and write formulas that read like sentences.
 

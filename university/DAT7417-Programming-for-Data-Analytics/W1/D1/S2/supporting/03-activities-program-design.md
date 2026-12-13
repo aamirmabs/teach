@@ -1,5 +1,5 @@
 # Week 1, Day 1 - Activities: Program Design Toolkit
-**Module:** DAT7417 | **Monday, 7 December 2026** | **Tools:** Pen & paper, Draw.io (`app.diagrams.net`), or FlowRun
+**Module:** DAT7417 | **Tools:** Pen & paper, Draw.io (`app.diagrams.net`), or FlowRun
 
 Follow the 4-step workflow (**IPO Table -> Execution Sheet -> Flowchart -> Pseudocode**) where requested. Start with **Easy**, then progress to **Medium** and **Hard**. Solutions are provided in the accompanying Solutions PDF.
 
@@ -25,7 +25,7 @@ Design an algorithm that takes `live_hours` and `self_study_hours` for a week, c
 ## Medium Tier (Multi-Step Calculations & Branching)
 
 ### M1 - Clinic Discount & VAT (Flowchart + Execution Sheet)
-Using our Day 1 Clinic Invoice rule (10% discount if `visits >= 3`, then 20% VAT):
+Using our Clinic Invoice rule (10% discount if `visits >= 3`, then 20% VAT):
 - **Deliverables:** Complete flowchart + Execution Sheet for `visits = 2, fee = 60.00` (no discount branch).
 
 ### M2 - Student Grade Classifier (IPO + Pseudocode)
@@ -59,8 +59,8 @@ Pick **H1** or **H2** and write a 250-word justification covering: (1) chosen in
 
 ---
 
-## Independent Practice Bank (Before Saturday, 12 Dec 2026)
-1. **Self-Study 1 - BMI Pseudocode:** Write the complete pseudocode for our Day 1 BMI Check (`weight_kg`, `height_m`, `bmi >= 25`).
+## Independent Practice Bank (Before the Next Class)
+1. **Self-Study 1 - BMI Pseudocode:** Write the complete pseudocode for our BMI Check (`weight_kg`, `height_m`, `bmi >= 25`).
 2. **Self-Study 2 - Delivery Fee Rule:** Free delivery if `order_total >= 50`, otherwise `£4.99`. Write the IPO table and pseudocode.
 3. **Self-Study 3 - Spot the Bug:** A student wrote `IF score >= 50 THEN OUTPUT "Pass" ELSE IF score >= 70 THEN OUTPUT "Distinction"`. Explain why `"Distinction"` will **never** be printed!
-4. **Self-Study 4 - PyCharm Setup:** Complete the **PyCharm Setup Guide** PDF before Saturday's live session.
+4. **Self-Study 4 - PyCharm Setup:** Complete the **PyCharm Setup Guide** PDF before the next live session.

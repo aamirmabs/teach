@@ -12,7 +12,7 @@ size: 16:9
 # First Look at Code & PyCharm
 ## Reading code, opening PyCharm, and running your first line
 
-**Week 1, Day 2 · Saturday, 12 December 2026 · Part 1**
+**Week 1, Day 2 · Part 1**
 
 ---
 
@@ -94,7 +94,7 @@ It printed `Welcome to Northside Health` and `Great day! Revenue was 819.0`. You
 - **Code** is a list of instructions for a computer, like a recipe: steps in order.
 - **Python** is one language for writing those instructions. It reads close to English, which is why we use it.
 - **Running** a program means asking Python to follow your instructions from the top, one line at a time.
-- **Day 1 link:** your IPO tables, flowcharts and pseudocode were the plan. Python is how we make the computer carry it out.
+- **Design link:** your IPO tables, flowcharts and pseudocode were the plan. Python is how we make the computer carry it out.
 
 ---
 

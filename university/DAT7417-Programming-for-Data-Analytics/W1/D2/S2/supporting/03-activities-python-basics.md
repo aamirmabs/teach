@@ -1,5 +1,5 @@
-﻿# Week 1, Day 2 - Activities: Python Basics in PyCharm
-**Module:** DAT7417 | **Saturday, 12 December 2026** | **Tool:** PyCharm (`DAT7417_W1` project)
+# Week 1, Day 2 - Activities: Python Basics in PyCharm
+**Module:** DAT7417 | **Tool:** PyCharm (`DAT7417_W1` project)
 
 Work through the tiers at your own pace. Start with **Easy** to build rhythm, then move to **Medium** and **Hard**. Solutions will be released at the end of the session.
 
@@ -38,7 +38,7 @@ Prompt for total batch cost (£), units produced (`int`), and selling price per 
 - Total batch profit (£, thousands comma + 2 decimals)
 
 ### M3 - Water Bottle Packer (`bottle_packer.py`)
-Translate Day 1's water bottle problem into Python: prompt for total water in millilitres (`int`), then use `//` and `%` to print how many full `500 ml` bottles are filled and how many millilitres remain.
+Translate the water bottle problem from the design session into Python: prompt for total water in millilitres (`int`), then use `//` and `%` to print how many full `500 ml` bottles are filled and how many millilitres remain.
 - *Check:* `3200 ml → 6 full bottles, 200 ml remaining`.
 
 ---
@@ -57,7 +57,7 @@ Prompt for distance (miles), car fuel efficiency (MPG), and fuel price per litre
 ---
 
 ## Additional Independent Practice Bank (Take-Home)
-1. **Self-Study 1 - BMI Calculator (`bmi_calc.py`):** Convert Day 1's BMI pseudocode into Python (calculation + formatted output to 1 decimal place).
+1. **Self-Study 1 - BMI Calculator (`bmi_calc.py`):** Convert the BMI pseudocode from the design session into Python (calculation + formatted output to 1 decimal place).
 2. **Self-Study 2 - Time Converter (`time_convert.py`):** Prompt for total minutes (e.g. `145`) and use `//` and `%` to print `"2 hours and 25 minutes"`.
 3. **Self-Study 3 - Split the Bill (`split_bill.py`):** Prompt for total bill (£), tip percentage, and number of diners; print each person's share to 2 decimal places.
 4. **Self-Study 4 - Debug Challenge:** Fix these 3 bugs in a new file:

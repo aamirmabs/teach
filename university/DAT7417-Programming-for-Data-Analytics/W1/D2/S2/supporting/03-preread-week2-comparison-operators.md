@@ -1,5 +1,5 @@
-﻿# Pre-Read: Comparison Operators & Booleans (Bridge to Week 2)
-**Module:** DAT7417 | **Reading Time:** 5 minutes | **Before:** Monday, 14 December 2026 (5:00 PM)
+# Pre-Read: Comparison Operators & Booleans (Bridge to Week 2)
+**Module:** DAT7417 | **Reading Time:** 5 minutes | **Before:** the next class
 
 ## Why Comparisons Matter
 In Week 1, every line of Python ran from top to bottom. In Week 2, your programs will **make decisions** (`if` / `elif` / `else`) based on whether a condition is `True` or `False`.

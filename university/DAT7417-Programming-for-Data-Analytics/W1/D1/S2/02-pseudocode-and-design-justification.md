@@ -89,7 +89,7 @@ START
 END
 ```
 
-Clean, readable, and ready to become 4 lines of Python on Saturday.
+Clean, readable, and ready to become 4 lines of Python in the next class.
 
 ---
 
@@ -149,4 +149,4 @@ For **Portfolio Part 1**, you don't just submit a diagram - you **justify** why 
 2. **Control Flow:** Why did you use a flowchart, pseudocode, and `IF / ELSE` branches here?
 3. **Edge Cases & Validation:** What happens if a user enters `0`, a negative number, or blank text?
 
-> Next deck: today's **Tiered Design Activities** and your **PyCharm Setup Bridge** to Saturday.
+> Next deck: the **Tiered Design Activities** and your **PyCharm Setup Bridge**.

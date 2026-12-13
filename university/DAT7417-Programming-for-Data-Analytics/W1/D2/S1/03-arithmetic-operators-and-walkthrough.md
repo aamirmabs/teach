@@ -24,7 +24,7 @@ size: 16:9
 2. Using **variables** in maths
 3. Finish the **clinic calculation**
 4. Break it on purpose and **read the error**
-5. Two extra tools from Day 1: `//` and `%`
+5. Two extra tools from the design session: `//` and `%`
 
 ---
 
@@ -203,7 +203,7 @@ With numbers, `+` adds. With text, `+` **joins** the pieces together. Quotes cha
 
 <!-- _class: default -->
 
-## Two More Tools From Day 1
+## Two More Tools From the Design Session
 
 Remember the water bottle packer with `3200 ml` and `500 ml` bottles?
 
