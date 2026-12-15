@@ -111,7 +111,7 @@ Each session's code is shipped as a single zip that students extract and open in
 - **Top-level folder name:** `DAT7417_W<week>_<session>` (e.g. `DAT7417_W2_D1_S1`).
 - **Contents:** all numbered code files, activities subfolder, supporting files, `requirements.txt` (pytest), and `00_README.txt` (under 15 lines).
 - **Exclude:** solutions, decks, plans, `.venv`, `__pycache__`, `.pytest_cache`, `.idea`, `.DS_Store`, `.zip` (nested).
-- **Build:** stdlib `zipfile`, deflate level 9, sorted entries, fixed timestamps for byte-identical output. Write to `dist/` (gitignored).
+- **Build:** stdlib `zipfile`, deflate level 9, sorted entries, fixed timestamps for byte-identical output. Write the zip into the session's code folder (not `dist/`).
 - **Verify:** every numbered file named in the decks/worksheets is present; every `.py` compiles except fix-it files (which fail as their headers state); `pytest --collect-only` passes on starter packs.
 
 ## 11. Pre-commit checklist
