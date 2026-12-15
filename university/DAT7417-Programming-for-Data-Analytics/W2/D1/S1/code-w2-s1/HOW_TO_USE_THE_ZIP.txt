@@ -1,0 +1,10 @@
+How to use this zip in PyCharm
+
+1. Download the zip file for this session.
+2. Extract it (Windows: right-click, Extract All; Mac: double-click).
+3. Open PyCharm and choose File > Open. Select the extracted folder.
+4. If a banner says requirements are missing, click Install requirements.
+5. Open a numbered file and run it with the green Play button.
+
+Fix-it files are meant to fail first. Read the header comment for the goal.
+
