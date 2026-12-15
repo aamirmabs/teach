@@ -2,74 +2,48 @@
 
 ## Overview
 
-This module provides several types of resources for each session. This guide explains what each file type is and how to use it.
-
-## Folder Structure
-
-Each week is organised by day and session:
-
-```
-W2/
-  D1/
-    S1/
-      code-w2-s1/          Code files for this session
-      01-introduction.md   Deck (Marp source)
-      01-introduction.html Exported deck (open in browser)
-      supporting/          Cheat sheets and concept notes
-    S2/
-      code-w2-s2/
-      ...
-  D2/
-    S1/
-      ...
-    S2/
-      ...
-```
+This module provides several types of resources for each session. This guide explains what each resource is and how to use it. You will find these resources on Moodle in your module section.
 
 ## Resource Types
 
 ### 1. Code Files (numbered .py files)
 
-- Located in `code-w<week>-s<session>/` folders.
-- Numbered in the order they are used in class (e.g. `01_opener_decision.py`, `02_checkpoint_comparisons.py`).
+- Files with names like `01_opener_decision.py`, `02_checkpoint_comparisons.py`.
 - **How to use:** Download the session zip, extract it, open the folder in PyCharm. Run files with the green Play button.
 - **Fix-it files** (e.g. `03_fixit_equals.py`) contain intentional bugs. Read the header comment for the goal. They should fail when you first run them; your job is to fix them.
-- **Activities** (in the `activities/` subfolder) are exercises for you to complete. Some have TODO comments; some have matching `test_` files.
+- **Activities** (files starting with `e`, `m`, or `h`) are exercises for you to complete. Some have TODO comments; some have matching `test_` files.
 
 ### 2. Session Zip Files
 
 - One zip per session (e.g. `DAT7417_W2_D1_S1.zip`).
-- Located inside the session's code folder.
 - **How to use:**
-  1. Download the zip.
+  1. Download the zip from Moodle.
   2. Extract it (Windows: right-click, Extract All; Mac: double-click).
   3. Open PyCharm, choose File > Open, and select the extracted folder.
   4. If a banner says requirements are missing, click Install requirements.
-  5. Run files with the green Play button.
+  5. Open a numbered file and run it with the green Play button.
 
-### 3. Decks (Marp presentations)
+### 3. Decks (presentation slides)
 
-- Source files are `.md` (Markdown). Exported versions are `.html`.
-- Open the `.html` file in any browser to view the slides.
+- Files ending in `.html`. Open them in any browser to view the slides.
 - Decks name the code files you should open (e.g. "Open `02_checkpoint_comparisons.py`").
+- Some decks have a matching `.md` file (source). You do not need the `.md` file; just open the `.html`.
 
 ### 4. Support Sheets
 
-- Located in the `supporting/` folder for each session.
-- Include cheat sheets (syntax reference) and concept notes (explanations).
+- Short reference documents (cheat sheets and concept notes).
 - Read these before or during the session to reinforce your understanding.
+- They are available as separate files on Moodle.
 
 ### 5. Activities and Solutions
 
-- Activity files are in the `activities/` subfolder inside each code folder.
-- Solution files (where provided) are separate documents in the week folder (e.g. `W2_D1_Activities_Control_Flow.md`).
-- Try the activity first, then check the solution if you are stuck.
+- Activity files are exercises for you to complete.
+- Solution files (where provided) are separate documents. Try the activity first, then check the solution if you are stuck.
 
-### 6. Starter Packs (D2 S2 only)
+### 6. Starter Packs (Week 2, Session 2 only)
 
-- The D2 S2 code folder includes a `pytest` starter pack.
-- Each activity has a module file (e.g. `bmi_utils.py`) and a test file (e.g. `test_bmi_utils.py`).
-- Write your functions in the module file, then run the test file to check your work.
+- Includes a `pytest` starter pack with module files and test files.
+- Write your functions in the module file (e.g. `bmi_utils.py`), then run the test file (e.g. `test_bmi_utils.py`) to check your work.
 - Run `pytest` in the terminal or use the green Play button next to a test.
 
 ## Tips
