@@ -2,19 +2,45 @@
 
 **Module:** DAT7417 Programming for Data Analytics
 **Total marks:** 100
-**Learning outcomes:** LO1, LO2, LO3
 
 ---
 
-### Learning Outcomes
+## Learning outcomes assessed
 
-- **LO1:** Formulate and justify design specifications using appropriate programming methodologies to address complex computational and analytical problems.
-- **LO2:** Demonstrate a comprehensive and systematic understanding of programming and testing techniques through the design, implementation, and evaluation of software solutions using a high-level programming language.
-- **LO3:** Apply programming and database query techniques to extract, manipulate, and interpret data from relational and document databases, critically evaluating insights derived from these processes.
+- **LO1** – Formulate and justify design specifications using appropriate programming methodologies to address complex computational and analytical problems.
+- **LO2** – Demonstrate a comprehensive and systematic understanding of programming and testing techniques through the design, implementation, and evaluation of software solutions using a high-level programming language.
+- **LO3** – Apply programming and database query techniques to extract, manipulate, and interpret data from relational and document databases, critically evaluating insights derived from these processes.
 
 ---
 
-## The scenario (used in every part)
+## Use of Generative Artificial Intelligence (GAI) Applications in this Assessment
+
+**Selected category: B** (GAI can be used to assist you with the assessment for specific tasks)
+
+| Part | What you may use AI for | What you must not use AI for |
+| --- | --- | --- |
+| Part 1 | Explain flowchart symbols, what pseudocode is, suggest a structure for your justification | Produce your requirements, flowchart, pseudocode or justification |
+| Part 2 | Explain error messages, Python or SQL ideas in general terms, library documentation | Write your functions, queries, cleaning code or explanations; edit the CSV files |
+| Part 3 | Suggest chart types, explain Pandas or Matplotlib documentation | Generate your plotting or cleaning code, write findings or conclusions |
+| Part 4 | Check grammar and clarity, suggest a structure for your reflection | Write reflective content, conclusions or interpretations |
+
+**Across all parts, you must not use AI to:**
+
+- Produce work that you present as your own without acknowledging it
+- Generate code, queries, cleaning logic, plots or reflective text that you submit as your own
+- Edit or generate CSV data files
+
+Grammar and/or spell checkers may be used to correct individual words and sentences in all parts.
+
+Reflections and screencasts must be your own.
+
+### AI declaration
+
+Declare any AI use at the end of your document: the tool, what you asked, and what you changed.
+
+---
+
+## Assessment Task
 
 **CityRide** is a city bike-share scheme. Riders unlock a bike at a station, ride, and return it. After each ride they can leave a rating from 1 to 5. CityRide exports ride records and a list of stations as CSV files, but the files are untidy: some names are misspelt, some numbers are missing or impossible, and some rides appear twice.
 
@@ -26,38 +52,7 @@ The manager has three hunches and no evidence:
 
 You are a junior data analyst. Over this module you will clean the data, store it in a database, answer the hunches and report what you found.
 
----
-
-## What you will do (overview)
-
-This assessment has 4 parts. Each part builds on the previous one. Here is what you will do, why, and what you will learn.
-
-| Step | What you do | Why | Learning objective |
-|---|---|---|---|
-| 1 | Write requirements (4 must-do, 2 must-not-do) | Know what the system should and should not do before coding | Translate a scenario into testable requirements |
-| 2 | Draw a flowchart | Visualise the process before writing code | Understand decisions and loops as structural elements |
-| 3 | Write pseudocode | Bridge design and code | Focus on logic, not syntax |
-| 4 | Justify your design (250-300 words) | Explain why, not just how | Articulate technical decisions in writing |
-| 5 | Run `generate_data.py` | Create the messy CSV files | Run a Python script; understand file I/O |
-| 6 | Finish 8 functions using tests | Clean the data step by step | TDD (red-green), handle invalid data, deduplicate |
-| 7 | Write `cityride_report.py` | Compose functions into a program | Pipeline pattern: input → process → output |
-| 8 | Clean the stations file in code | Apply cleaning to a second dataset | Cleaning is context-specific |
-| 9 | Build a SQLite database | Store clean data for querying | Relational databases, schema, keys |
-| 10 | Write 5 SQL queries | Answer the manager's hunches | Aggregation, filtering, joining |
-| 11 | Explain two decisions (150-200 words) | Reflect on data quality choices | Cleaning involves judgment |
-| 12 | Load data in a Colab notebook | Explore with Pandas | DataFrames, shape, dtypes |
-| 13 | Clean the feedback data | Fix a new dataset | Cleaning skills transfer to new data |
-| 14 | Explore with Pandas | Answer 3 questions | groupby, value_counts, basic operations |
-| 15 | Make 3-4 charts | Visualise findings | Choose chart types, communicate with visuals |
-| 16 | Write findings and a data limit | Summarise analysis | Acknowledge data limitations |
-| 17 | Record a screencast (10 min) | Demonstrate your work live | Communicate technical work verbally |
-| 18 | Write a reflection (1,000 words) | Reflect on learning | Reflection, comparison, ethics, AI honesty |
-
-**The progression:** design → implementation → analysis → reflection. This mirrors a real data analyst's workflow.
-
----
-
-## Part 1: Design Specification (15 marks)
+### Part 1: Design Specification (15 marks)
 
 Design the workflow before you code it. Submit one document with:
 
@@ -68,7 +63,7 @@ Design the workflow before you code it. Submit one document with:
 
 You do not need to run any code in this part.
 
-### Marking criteria (15 marks)
+#### Marking criteria (15 marks)
 
 | Criterion | Marks | What earns the marks |
 | --- | --- | --- |
@@ -79,11 +74,11 @@ You do not need to run any code in this part.
 
 ---
 
-## Part 2: Python and SQL (40 marks)
+### Part 2: Python and SQL (40 marks)
 
 This part continues the CityRide scenario from Part 1.
 
-### What you are given
+#### What you are given
 
 The `A001_Part2_Starter` folder contains:
 
@@ -92,7 +87,7 @@ The `A001_Part2_Starter` folder contains:
 - `test_cityride_tools.py`: ready-made tests with hints. **Do not edit this file**
 - `requirements.txt`: install it so `pytest` works
 
-### Your tasks
+#### Your tasks
 
 **A. Finish the functions.** Run the tests with the green Play button. Read the Hint under each red result, fix one function, run again. Work from the top. Your goal is to make all 14 tests green.
 
@@ -111,14 +106,14 @@ The `A001_Part2_Starter` folder contains:
 
 **F. Explain two decisions.** In 150 to 200 words, say why you removed the rows you removed, and what you would check next.
 
-### Evidence to include
+#### Evidence to include
 
 - A screenshot of the all-green test run
 - Screenshots of your key code with a short explanation
 - Screenshots of your queries and results
 - Your `.py` files and the `.db` file in a `DAT7417_<StudentID>_CodeAndDB.zip`
 
-### Marking criteria (40 marks)
+#### Marking criteria (40 marks)
 
 | Criterion | Marks | What earns the marks |
 | --- | --- | --- |
@@ -130,15 +125,15 @@ The `A001_Part2_Starter` folder contains:
 
 ---
 
-## Part 3: Analysis and Visualisation (25 marks)
+### Part 3: Analysis and Visualisation (25 marks)
 
 This part continues the CityRide scenario. You now work in a Google Colab notebook with NumPy and Pandas.
 
-### What you are given
+#### What you are given
 
 A third small file from CityRide: `cityride_feedback_messy.csv` (provided on Moodle). It holds rider comments with a ride ID, a date and a short category such as "Bike", "Station" or "App". Like the other files, it has untidy parts.
 
-### Your tasks
+#### Your tasks
 
 1. **Load and look.** Load the file with Pandas. Show its shape, the first rows and the column types.
 2. **Clean.** Fix the untidy parts with code: repeated rows, mixed capitalisation, extra spaces and blank values. Add a short text cell saying what you did and why.
@@ -146,7 +141,7 @@ A third small file from CityRide: `cityride_feedback_messy.csv` (provided on Moo
 4. **Chart.** Make 3 or 4 charts with Matplotlib or Seaborn. Every chart needs a title, axis labels and one sentence below it saying what it shows.
 5. **Wrap up.** End with 3 or 4 sentences of findings and one limit of the data.
 
-### Marking criteria (25 marks)
+#### Marking criteria (25 marks)
 
 | Criterion | Marks | What earns the marks |
 | --- | --- | --- |
@@ -157,9 +152,9 @@ A third small file from CityRide: `cityride_feedback_messy.csv` (provided on Moo
 
 ---
 
-## Part 4: Reflection and Screencast (20 marks)
+### Part 4: Reflection and Screencast (20 marks)
 
-### Your tasks
+#### Your tasks
 
 **A. Screencast (up to 10 minutes, MP4).** Record your screen, your face and your voice. Zoom or any recorder you like works. Show:
 
@@ -180,7 +175,7 @@ The Week 2 primer practised exactly this on a 60-second clip.
 
 Support any claim with evidence from your own work. Reference any sources you quote using the university's standard referencing requirement.
 
-### Marking criteria (20 marks)
+#### Marking criteria (20 marks)
 
 | Criterion | Marks | What earns the marks |
 | --- | --- | --- |
@@ -191,37 +186,15 @@ Support any claim with evidence from your own work. Reference any sources you qu
 
 ---
 
-## Use of Generative Artificial Intelligence (GAI) Applications in this Assessment
+## Declaration
 
-**Selected category: B** (GAI can be used to assist you with the assessment for specific tasks)
+At the end of the assessment you should also include a declaration of any software tools including Generative AI (GAI) applications that you used in developing and completing the assessment.
 
-| AI Status | Application | Notes |
-|---|---|---|
-| Category A | No GAI tool is permitted. | While grammar and/or spell checkers may be used to correct individual words and sentences, the use of GAI is not allowed. This is because the learning outcomes require you to produce original assessment work without any GAI assistance. Any GAI outputs which are presented as your own original work/skills and are not authorised and acknowledged will be assessed for academic misconduct. |
-| **Category B (selected)** | GAI can be used to assist you with the assessment. Specify tasks. | Grammar and/or spell checkers may be used to correct individual words and sentences. GAI can also be used for specific tasks, e.g. (1) to generate initial ideas which must then be subject to fact checking by authoritative sources, (2) to structure assessments, (3) to generate summary information which should then be put into your own words and referenced. Any GAI outputs which are presented as your own original work/skills and are not authorised and acknowledged will be assessed for academic misconduct. |
-| Category C | GAI is an integral part of the assessment and should be used. | Grammar and/or spell checkers may be used to correct individual words and sentences. Your skills in using and evaluating GAI generated content is part of the assessment task in question. GAI generated content should be clearly identified and acknowledged. Any GAI outputs which are presented as your own original work/skills and are not authorised and acknowledged will be assessed for academic misconduct. |
+---
 
-### What you may use AI for
+## Reading list
 
-- Explain flowchart symbols, what pseudocode is, error messages, Python or SQL ideas in general terms
-- Suggest chart types, explain library documentation
-- Check grammar and clarity, or suggest a structure for your reflection
-- Generate initial ideas (subject to fact checking)
-- Structure your assessment
-
-### What you must not use AI for
-
-- Produce your requirements, flowchart, pseudocode or justification
-- Write your functions, queries, cleaning code or explanations
-- Edit the CSV files
-- Generate your plotting or cleaning code
-- Write reflective content, conclusions or interpretations
-
-Reflections and screencasts must be your own.
-
-### AI declaration
-
-Declare any AI use at the end of your document: the tool, what you asked, and what you changed.
+Please list essential/recommended reading for the assessment.
 
 ---
 
