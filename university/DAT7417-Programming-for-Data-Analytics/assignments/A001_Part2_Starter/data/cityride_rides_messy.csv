@@ -1,0 +1,209 @@
+ride_id,station,rider_type,bike_type,day_type,duration_min,rating
+R1001, Rivrside ,Member,Standard,WEEKDAY,23,2
+R1002,University,Member,Electric,Weekday,35,2
+R1003,Harbour View,Member,Standard,Weekday,20,2
+R1004,Central,Member,Standard,Weekend,39,3
+R1005,Univesity,Casual,Electric,WEEKDAY,18,4
+R1006,University,Casual,Electric,Weekend,22,0
+R1007, Park Gate ,Member,Standard,Weekend,37,3
+R1008,,Member,Standard,Weekday,6,1
+R1009,,Member,Standard,Weekday,,2
+R1010,Harbour View,Member,Standard,Weekday,32,3
+R1011,Central,Member,Standard,Weekday,29,5
+R1012,Park Gate,Member,Electric,Weekday,28,5
+R1013,Riverside,Member,Standard,Weekend,abc,1
+R1014,Station Road,Member,Electric,Weekend,20,2
+R1015,station road,Member,Standard,Weekday,5,3
+R1016,University,Member,Standard,Weekend,30,3
+R1017,Station Road,Casual,Standard,Weekday,38,5
+R1018,Central,Casual,Electric,Weekday,38,0
+R1019,University,Member,Standard,Weekday,abc,3
+R1020,Park Gate,Casual,Electric,Weekday,10,5
+R1021,Central,Casual,Standard,Weekday,24,5
+R1022,University,Member,Standard,Weekday,13,1
+R1023, Harbour View ,Casual,Standard,WEEKEND,37,4
+R1024,Riverside,Member,Standard,Weekday,,3
+R1025,rivrside,Member,Standard,Weekday,8,2
+R1026,Station Road,Member,Electric,Weekday,6,5
+R1027,Harbour View,Casual,Standard,Weekday,-5,2
+R1028,University,Member,Standard,Weekend,21,1
+R1029,cental,Member,Standard,Weekend,23,3
+R1030,Riverside,Casual,Electric,Weekday,21,5
+R1031,univesity,Casual,Electric,Weekday,36,9
+R1032,Harbour View,Casual,Standard,Weekend,37,5
+R1033,Station Road,Member,Standard,Weekday,11,2
+R1034,University,Member,Standard,Weekend,17,3
+R1035,Station Road,Member,Standard,Weekend,47,3
+R1036,University,Member,Standard,Weekday,14,5
+R1037,Cental,Member,Electric,Weekend,29,3
+R1038,Harbour View,Member,Electric,Weekday,24,1
+R1039,University,Member,Standard,Weekday,5,2
+R1040,Harbour View,Member,Standard,Weekend,45,2
+R1041,Riverside,Member,Electric,Weekday,38,3
+R1042,Park Gate,Casual,Electric,WEEKEND,47,0
+R1043,Riverside,Member,Electric,WEEKDAY,38,2
+R1044,Park Gate,Casual,Electric,Weekday,6,1
+R1045,Central,Casual,Electric,Weekday,38,1
+R1046,harbour view,Casual,Standard,Weekday,abc,2
+R1047,Station Road,Casual,Standard,Weekday,8,3
+R1048,University,Member,Electric,Weekday,13,2
+R1049,Park Gate,Casual,Electric,Weekend,14,2
+R1050,University,Member,Standard,WEEKDAY,9,2
+R1051,Central,Member,Standard,Weekday,27,1
+R1052,Park Gate,Member,Electric,Weekday,abc,5
+R1053,Central,Member,Standard,Weekday,10,2
+R1054,Station Road,Member,Electric,Weekday,33,1
+R1055,Harbour View,Casual,Standard,Weekday,31,1
+R1056,Central,Member,Standard,Weekday,31,4
+R1140,,Casual,Standard,Weekday,37,4
+R1057,Harbour View,Casual,Standard,Weekday,22,2
+R1058,Harbour View,Casual,Standard,Weekday,31,1
+R1059,Central,Casual,Electric,Weekend,18,4
+R1060,Harbour View,Member,Electric,Weekday,17,
+R1061,,Member,Standard,WEEKDAY,22,5
+R1062,University,Member,Standard,Weekend,abc,1
+R1063,Univesity,Member,Electric,WEEKEND,abc,5
+R1064, Riverside ,Member,Standard,Weekday,abc,1
+R1065,Harbour View,Member,Standard,Weekday,13,1
+R1066,Station Road,Member,Electric,Weekday,14,2
+R1067,Park Gate,Casual,Electric,WEEKEND,-5,4
+R1068,central,Member,Standard,Weekend,35,4
+R1069,Riverside,Member,Standard,Weekend,41,9
+R1070,Riverside,Member,Electric,Weekday,16,5
+R1071,central,Casual,Standard,Weekday,12,4
+R1072,Riverside,Casual,Standard,Weekday,27,1
+R1073,Riverside,Casual,Standard,Weekday,35,2
+R1074,Park Gate,Casual,Standard,Weekday,21,5
+R1075,Riverside,Casual,Electric,Weekday,38,1
+R1076,Harbour View,Casual,Standard,Weekday,21,1
+R1077,harbour view,Casual,Electric,Weekday,20,2
+R1137,Park Gate,Member,Standard,Weekday,9,4
+R1078,station road,Member,Standard,Weekend,26,3
+R1079,University,Casual,Standard,Weekday,38,9
+R1080,Park Gate,Member,Electric,Weekday,14,2
+R1081,University,Member,Electric,Weekday,27,5
+R1082,Riverside,Member,Electric,Weekday,13,2
+R1083,Harbour View,Member,Standard,Weekday,38,4
+R1084,Harbour View,Casual,Electric,Weekend,42,1
+R1085,Central,Member,Standard,Weekday,35,
+R1086, University ,Casual,Electric,Weekday,39,3
+R1087,Park Gate,Member,Standard,Weekend,23,5
+R1088,harbour view,Member,Electric,Weekend,32,1
+R1089, University ,Casual,Standard,Weekend,29,4
+R1090,park gate,Member,Standard,Weekday,-5,1
+R1091, station road ,Member,Standard,Weekday,27,9
+R1092,Harbour View,Member,Electric,Weekday,6,
+R1093,Central,Member,Electric,Weekday,15,4
+R1094, University ,Member,Standard,Weekend,46,4
+R1095, Park Gate ,Casual,Standard,Weekend,34,5
+R1096,university,Member,Electric,Weekend,36,5
+R1097,Riverside,Casual,Electric,Weekday,8,5
+R1098,Park Gate,Member,Standard,Weekday,10,9
+R1099,Central,Casual,Electric,Weekday,24,2
+R1100,University,Casual,Standard,Weekend,44,1
+R1101,Station Road,Casual,Standard,Weekday,13,2
+R1102,Harbour View,Member,Standard,Weekend,-5,2
+R1103,station road,Member,Electric,Weekend,44,1
+R1104,Central,Casual,Standard,Weekday,35,2
+R1105,Station Road,Casual,Standard,Weekday,15,2
+R1106,Central,Casual,Standard,Weekday,5,5
+R1107,Central,Member,Standard,WEEKDAY,12,4
+R1108,Station Road,Member,Standard,Weekend,-5,5
+R1059,Central,Casual,Electric,Weekend,18,4
+R1109, Central ,Casual,Electric,Weekend,24,9
+R1110,station road,Member,Standard,WEEKDAY,13,5
+R1111,Central,Member,Standard,Weekday,14,1
+R1112,Station Road,Member,Standard,Weekend,40,2
+R1113, Riverside ,Member,Standard,Weekday,23,1
+R1114,University,Member,Electric,Weekday,23,5
+R1115,Riverside,Member,Standard,Weekday,9,1
+R1034,University,Member,Standard,Weekend,17,3
+R1116,Park Gate,Member,Standard,WEEKDAY,15,2
+R1117,Riverside,Casual,Standard,Weekday,35,3
+R1118,University,Casual,Electric,Weekday,-5,4
+R1119,Station Road,Member,Standard,Weekend,43,4
+R1120,Park Gate,Member,Standard,Weekday,25,9
+R1121,Central,Member,Standard,Weekend,40,3
+R1122,Park Gate,Member,Standard,Weekday,35,5
+R1123,Central,Casual,Electric,Weekend,47,5
+R1124,Central,Member,Electric,Weekday,29,1
+R1125,Park Gate,Member,Standard,Weekend,abc,1
+R1126,Park Gate,Member,Standard,Weekday,36,3
+R1127,Station Road,Member,Electric,Weekend,23,4
+R1128,Riverside,Member,Standard,WEEKEND,23,3
+R1129,Central,Member,Standard,Weekday,29,1
+R1130,Station Road,Member,Standard,Weekday,9,4
+R1131,Harbour View,Member,Standard,Weekday,15,2
+R1132,Riverside,Member,Electric,Wkend,19,5
+R1133,Riverside,Casual,Standard,WEEKDAY,11,1
+R1134, Riverside ,Casual,Standard,Weekend,21,3
+R1135,Harbour View,Member,Electric,Weekend,16,4
+R1136, Park Gate ,Member,Electric,Weekday,22,5
+R1137,Park Gate,Member,Standard,Weekday,9,4
+R1138,Harbour View,Member,Electric,Weekday,28,3
+R1139,Cental,Member,Standard,Weekday,10,1
+R1140,,Casual,Standard,Weekday,37,4
+R1141,Harbour View,Casual,Electric,Weekday,11,5
+R1142,Station Road,Member,Standard,Weekday,abc,3
+R1194,Riverside,Casual,Standard,Weekend,17,5
+R1143,Central,Casual,Electric,Weekend,27,2
+R1144,Park Gate,Member,Standard,Weekday,21,5
+R1145,Park Gate,Member,Standard,Weekday,35,1
+R1146,Riverside,Casual,Standard,Weekday,35,2
+R1147,Central,Member,Electric,Weekday,30,4
+R1148,Central,Member,Standard,Weekday,25,2
+R1149, Harbour View ,Casual,Electric,Weekday,18,4
+R1150,Park Gate,Casual,Standard,Weekday,5,1
+R1151,Cental,Member,Standard,Weekday,35,5
+R1152,Riverside,Member,Electric,Wkend,,1
+R1153,Central,Casual,Standard,WEEKDAY,22,2
+R1154,Riverside,Casual,Electric,Weekend,36,2
+R1155,Park Gate,Member,Standard,Weekday,9,1
+R1156,Park Gate,Casual,Standard,Weekday,11,3
+R1157,Riverside,Casual,Standard,Weekday,12,4
+R1158,University,Casual,Standard,Weekend,20,2
+R1159,Rivrside,Member,Standard,Weekend,32,5
+R1165,Station Road,Member,Electric,WEEKDAY,-5,5
+R1160,University,Member,Standard,Weekday,16,4
+R1161,,Member,Standard,Weekend,25,5
+R1131,Harbour View,Member,Standard,Weekday,15,2
+R1162,Riverside,Casual,Electric,Weekday,6,4
+R1163,University,Member,Electric,Weekday,24,3
+R1164,Station Road,Member,Standard,Weekday,35,5
+R1165,Station Road,Member,Electric,WEEKDAY,-5,5
+R1166,Central,Member,Electric,Weekday,16,5
+R1167,Central,Casual,Standard,Weekend,17,3
+R1168, riverside ,Casual,Electric,Weekend,-5,1
+R1169,University,Casual,Electric,Weekend,,2
+R1170, University ,Member,Standard,Weekday,9,9
+R1171,Harbour View,Casual,Standard,Weekday,39,2
+R1172,University,Member,Electric,Weekday,30,3
+R1173,University,Casual,Electric,Weekend,14,2
+R1174,Station Road,Casual,Standard,Weekday,,4
+R1175,Riverside,Casual,Standard,Weekday,13,5
+R1176,Riverside,Member,Standard,Weekend,25,2
+R1177,Park Gate,Casual,Electric,Weekday,25,3
+R1178,central,Casual,Standard,Weekend,39,1
+R1179,,Member,Standard,Weekend,41,5
+R1180, Park Gate ,Member,Standard,Weekend,41,5
+R1181,University,Member,Standard,Weekday,19,3
+R1182,Park Gate,Member,Standard,Weekend,15,3
+R1183,Riverside,Member,Standard,Weekend,46,3
+R1184,Riverside,Member,Standard,WEEKEND,24,5
+R1185,Park Gate,Casual,Standard,Weekend,17,5
+R1186, University ,Member,Standard,Weekday,36,5
+R1187,Harbour View,Member,Electric,Wkend,7,3
+R1188,Park Gate,Member,Standard,Weekday,37,2
+R1189,University,Member,Standard,Wkend,19,2
+R1190,Harbour View,Member,Standard,Weekday,18,3
+R1191, Central ,Member,Electric,Weekend,24,5
+R1192,Central,Member,Standard,Weekday,39,5
+R1193,Harbour View,Member,Standard,Weekend,36,4
+R1194,Riverside,Casual,Standard,Weekend,17,5
+R1195,Harbour View,Casual,Electric,Weekend,-5,0
+R1085,Central,Member,Standard,Weekday,35,
+R1196,Central,Casual,Standard,Weekday,21,2
+R1197,Harbour View,Member,Electric,Weekday,14,5
+R1198,Central,Member,Standard,Weekday,38,3
+R1199,University,Member,Electric,Weekday,28,4
+R1200,Harbour View,Casual,Electric,Weekend,14,2
