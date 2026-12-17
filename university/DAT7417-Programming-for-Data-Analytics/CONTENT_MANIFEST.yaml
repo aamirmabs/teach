@@ -1,0 +1,131 @@
+# Content Manifest for DAT7417 — Programming for Data Analytics
+# Tracks relationships between content pieces so edits propagate correctly.
+# Update this file whenever you add, remove, or rename content.
+
+module: DAT7417
+title: Programming for Data Analytics
+
+# ── Source files (canonical) ──
+sources:
+  - id: rides_generator
+    path: university/DAT7417-Programming-for-Data-Analytics/assignments/A001_Part2_Starter/generate_data.py
+    type: python
+    produces: [rides_messy_csv, stations_messy_csv]
+    description: Generates 500 messy ride rows + 8 station rows
+
+  - id: feedback_generator
+    path: university/DAT7417-Programming-for-Data-Analytics/assignments/A001_Part2_Starter/generate_feedback_data.py
+    type: python
+    produces: [feedback_messy_csv]
+    description: Generates 85 messy feedback rows
+
+  - id: combined_assessment_md
+    path: university/DAT7417-Programming-for-Data-Analytics/assignments/A001_Combined_Assessment.md
+    type: markdown
+    produces: [combined_assessment_docx]
+    description: Single source of truth for the combined assessment brief
+
+  - id: week2_summary_md
+    path: university/DAT7417-Programming-for-Data-Analytics/assignments/docs/Week2_Day1_Module_Summary.md
+    type: markdown
+    produces: [week2_summary_docx]
+    description: Week 2 Day 1 module summary from Zoom recording
+
+# ── Derived files (generated from sources) ──
+derived:
+  - id: rides_messy_csv
+    path: university/DAT7417-Programming-for-Data-Analytics/assignments/A001_Part2_Starter/data/cityride_rides_messy.csv
+    source: rides_generator
+    description: 508 messy ride rows (500 + 8 duplicates)
+
+  - id: stations_messy_csv
+    path: university/DAT7417-Programming-for-Data-Analytics/assignments/A001_Part2_Starter/data/cityride_stations_messy.csv
+    source: rides_generator
+    description: 8 messy station rows (6 real + 1 duplicate + 1 extra)
+
+  - id: feedback_messy_csv
+    path: university/DAT7417-Programming-for-Data-Analytics/assignments/A001_Part2_Starter/data/cityride_feedback_messy.csv
+    source: feedback_generator
+    description: 85 messy feedback rows
+
+  - id: combined_assessment_docx
+    path: university/DAT7417-Programming-for-Data-Analytics/assignments/docs/A001_Combined_Assessment.docx
+    source: combined_assessment_md
+    description: DOCX version of combined assessment (via md_to_docx.py)
+
+  - id: week2_summary_docx
+    path: university/DAT7417-Programming-for-Data-Analytics/assignments/docs/Week2_Day1_Module_Summary.docx
+    source: week2_summary_md
+    description: DOCX version of week 2 summary
+
+  - id: assessment_brief_docx
+    path: university/DAT7417-Programming-for-Data-Analytics/assignments/docs/DAT7417-B3-26-27-Assessment Brief.docx
+    source: null
+    description: University template assessment brief (edited directly in Word)
+
+# ── Zip packages (release artifacts) ──
+packages:
+  - id: starter_zip
+    path: university/DAT7417-Programming-for-Data-Analytics/assignments/A001_Part2_Starter.zip
+    must_contain:
+      - A001_Part2_Starter/00_README.txt
+      - A001_Part2_Starter/cityride_tools.py
+      - A001_Part2_Starter/test_cityride_tools.py
+      - A001_Part2_Starter/test_extra.py
+      - A001_Part2_Starter/cityride_report.py
+      - A001_Part2_Starter/generate_data.py
+      - A001_Part2_Starter/generate_feedback_data.py
+      - A001_Part2_Starter/requirements.txt
+      - A001_Part2_Starter/data/cityride_rides_messy.csv
+      - A001_Part2_Starter/data/cityride_stations_messy.csv
+      - A001_Part2_Starter/data/cityride_feedback_messy.csv
+    description: Student-facing starter code zip
+
+  - id: release_zip
+    path: university/DAT7417-Programming-for-Data-Analytics/assignments/DAT7417_A001_Release.zip
+    must_contain:
+      - docs/DAT7417-B3-26-27-Assessment Brief.docx
+      - docs/A001_Combined_Assessment.docx
+      - docs/Week2_Day1_Module_Summary.docx
+    description: Full release package (assessment brief + starter + docs)
+
+# ── Cross-references (where content is mentioned) ──
+references:
+  - content: feedback_messy_csv
+    mentioned_in:
+      - university/DAT7417-Programming-for-Data-Analytics/assignments/A001_Combined_Assessment.md
+      - university/DAT7417-Programming-for-Data-Analytics/assignments/docs/DAT7417-B3-26-27-Assessment Brief.docx
+      - university/DAT7417-Programming-for-Data-Analytics/assignments/A001_Part2_Starter/00_README.txt
+
+  - content: rides_messy_csv
+    mentioned_in:
+      - university/DAT7417-Programming-for-Data-Analytics/assignments/A001_Combined_Assessment.md
+      - university/DAT7417-Programming-for-Data-Analytics/assignments/A001_Part2_Starter/00_README.txt
+
+  - content: rides_generator
+    mentioned_in:
+      - university/DAT7417-Programming-for-Data-Analytics/assignments/A001_Combined_Assessment.md
+      - university/DAT7417-Programming-for-Data-Analytics/assignments/A001_Part2_Starter/00_README.txt
+
+  - content: feedback_generator
+    mentioned_in:
+      - university/DAT7417-Programming-for-Data-Analytics/assignments/A001_Combined_Assessment.md
+      - university/DAT7417-Programming-for-Data-Analytics/assignments/A001_Part2_Starter/00_README.txt
+
+# ── Verification rules ──
+rules:
+  - name: zip_contains_all_starter_files
+    description: Every file in A001_Part2_Starter/ must be in A001_Part2_Starter.zip
+    check: folder_to_zip_sync
+
+  - name: docx_matches_md
+    description: DOCX files must be regenerated after MD changes
+    check: md_to_docx_freshness
+
+  - name: referenced_files_exist
+    description: Every file mentioned in docs/assessments must exist on disk
+    check: reference_integrity
+
+  - name: no_orphaned_references
+    description: No file should be referenced in docs but missing from starter zip
+    check: orphan_check

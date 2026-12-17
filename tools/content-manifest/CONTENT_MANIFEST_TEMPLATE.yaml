@@ -1,0 +1,57 @@
+# Content Manifest Template — copy and customize for each module
+# Place at: <module_root>/CONTENT_MANIFEST.yaml
+# Run: python <tools_dir>/verify_content.py --manifest <path> --base <module_root>
+
+module: MODULE_CODE
+title: "Module Title"
+
+# ── Source files (canonical) ──
+sources:
+  - id: example_generator
+    path: assignments/starter/generate_data.py
+    type: python
+    produces: [example_messy_csv]
+    description: "Generates messy data for the assignment"
+
+  - id: combined_assessment_md
+    path: assignments/Combined_Assessment.md
+    type: markdown
+    produces: [combined_assessment_docx]
+    description: "Single source of truth for the combined assessment brief"
+
+# ── Derived files (generated from sources) ──
+derived:
+  - id: example_messy_csv
+    path: assignments/starter/data/example_messy.csv
+    source: example_generator
+    description: "Messy data file"
+
+  - id: combined_assessment_docx
+    path: assignments/docs/Combined_Assessment.docx
+    source: combined_assessment_md
+    description: "DOCX version of combined assessment"
+
+# ── Zip packages (release artifacts) ──
+packages:
+  - id: starter_zip
+    path: assignments/Starter.zip
+    must_contain:
+      - starter/00_README.txt
+      - starter/data/example_messy.csv
+    description: "Student-facing starter code zip"
+
+# ── Cross-references (where content is mentioned) ──
+references:
+  - content: example_messy_csv
+    mentioned_in:
+      - assignments/Combined_Assessment.md
+      - assignments/starter/00_README.txt
+
+# ── Verification rules ──
+rules:
+  - name: zip_contains_all_starter_files
+    description: Every file in starter/ must be in Starter.zip
+  - name: docx_matches_md
+    description: DOCX files must be regenerated after MD changes
+  - name: referenced_files_exist
+    description: Every file mentioned in docs must exist on disk
