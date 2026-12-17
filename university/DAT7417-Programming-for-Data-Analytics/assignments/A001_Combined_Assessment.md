@@ -137,7 +137,7 @@ This part continues the CityRide scenario. You now work in a Google Colab notebo
 
 #### What you are given
 
-A third small file from CityRide: `cityride_feedback_messy.csv` (provided on Moodle). It holds rider comments with a ride ID, a date and a short category such as "Bike", "Station" or "App". Like the other files, it has untidy parts.
+A third small file from CityRide: `cityride_feedback_messy.csv` (included in the `A001_Part2_Starter/data/` folder, or run `generate_feedback_data.py` to create it). It holds rider comments with a ride ID, a date and a short category such as "Bike", "Station" or "App". Like the other files, it has untidy parts.
 
 #### Your tasks
 
