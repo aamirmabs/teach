@@ -20,6 +20,35 @@ You are a junior data analyst. Over this module you will clean the data, store i
 
 ---
 
+## What you will do (overview)
+
+This assessment has 4 parts. Each part builds on the previous one. Here is what you will do, why, and what you will learn.
+
+| Step | What you do | Why | Learning objective |
+|---|---|---|---|
+| 1 | Write requirements (4 must-do, 2 must-not-do) | Know what the system should and should not do before coding | Translate a scenario into testable requirements |
+| 2 | Draw a flowchart | Visualise the process before writing code | Understand decisions and loops as structural elements |
+| 3 | Write pseudocode | Bridge design and code | Focus on logic, not syntax |
+| 4 | Justify your design (250-300 words) | Explain why, not just how | Articulate technical decisions in writing |
+| 5 | Run `generate_data.py` | Create the messy CSV files | Run a Python script; understand file I/O |
+| 6 | Finish 8 functions using tests | Clean the data step by step | TDD (red-green), handle invalid data, deduplicate |
+| 7 | Write `cityride_report.py` | Compose functions into a program | Pipeline pattern: input → process → output |
+| 8 | Clean the stations file in code | Apply cleaning to a second dataset | Cleaning is context-specific |
+| 9 | Build a SQLite database | Store clean data for querying | Relational databases, schema, keys |
+| 10 | Write 5 SQL queries | Answer the manager's hunches | Aggregation, filtering, joining |
+| 11 | Explain two decisions (150-200 words) | Reflect on data quality choices | Cleaning involves judgment |
+| 12 | Load data in a Colab notebook | Explore with Pandas | DataFrames, shape, dtypes |
+| 13 | Clean the feedback data | Fix a new dataset | Cleaning skills transfer to new data |
+| 14 | Explore with Pandas | Answer 3 questions | groupby, value_counts, basic operations |
+| 15 | Make 3-4 charts | Visualise findings | Choose chart types, communicate with visuals |
+| 16 | Write findings and a data limit | Summarise analysis | Acknowledge data limitations |
+| 17 | Record a screencast (10 min) | Demonstrate your work live | Communicate technical work verbally |
+| 18 | Write a reflection (1,000 words) | Reflect on learning | Reflection, comparison, ethics, AI honesty |
+
+**The progression:** design → implementation → analysis → reflection. This mirrors a real data analyst's workflow.
+
+---
+
 ## Part 1: Design Specification (15 marks)
 
 Design the workflow before you code it. Submit one document with:
