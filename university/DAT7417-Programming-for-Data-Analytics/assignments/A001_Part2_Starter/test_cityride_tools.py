@@ -99,8 +99,8 @@ def test_07_rating_valid_and_invalid():
 
 def test_08_load_rides_reads_every_row():
     rows = ct.load_rides(RIDES)
-    assert rows is not None and len(rows) == 208, (
-        f"Expected 208 rows. Hint: csv.DictReader(f) gives one dictionary "
+    assert rows is not None and len(rows) == 508, (
+        f"Expected 508 rows. Hint: csv.DictReader(f) gives one dictionary "
         "per row. Wrap it in list(...) and return it."
     )
     assert rows[0]["ride_id"] == "R1001", (
@@ -136,8 +136,8 @@ def test_09_clean_rides_small_example():
 
 def test_10_clean_rides_real_file():
     clean, removed = ct.clean_rides(ct.load_rides(RIDES))
-    assert (len(clean), removed) == (158, 50), (
-        f"Got {len(clean)} clean and {removed} removed; expected 158 and 50. "
+    assert (len(clean), removed) == (396, 112), (
+        f"Got {len(clean)} clean and {removed} removed; expected 396 and 112. "
         "Hint: a row is dropped for a repeated ride_id OR any invalid "
         "station, day type, duration or rating. Check each helper function "
         "passes its own test first."
@@ -165,9 +165,9 @@ def test_12_averages_on_real_data():
     clean, _ = ct.clean_rides(ct.load_rides(RIDES))
     weekday = ct.average_duration(clean, "Weekday")
     weekend = ct.average_duration(clean, "Weekend")
-    assert (weekday, weekend) == (21.5, 29.2), (
-        f"Got weekday {weekday} and weekend {weekend}; expected 21.5 and "
-        "29.2. If this is the only red test, your cleaning is slightly off."
+    assert (weekday, weekend) == (21.2, 28.6), (
+        f"Got weekday {weekday} and weekend {weekend}; expected 21.2 and "
+         "28.6. If this is the only red test, your cleaning is slightly off."
     )
 
 

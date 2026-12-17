@@ -275,11 +275,11 @@ with Path(csv_path).open("w", encoding="utf-8", newline="") as f:
 ## Summary: The cleaning pipeline
 
 ```
-generate_data.py  →  cityride_rides_messy.csv  (208 rows, 8 duplicates, 42 invalid)
-       ↓
-load_rides()     →  list of 208 dictionaries
-       ↓
-clean_rides()    →  158 clean rows, 50 removed
+generate_data.py  →  cityride_rides_messy.csv  (508 rows, 8 duplicates, 104 invalid)
+        ↓
+load_rides()     →  list of 508 dictionaries
+        ↓
+clean_rides()    →  396 clean rows, 112 removed
        ↓
 save_clean_csv() →  cityride_rides_clean.csv
        ↓

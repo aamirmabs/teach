@@ -8,6 +8,8 @@ generate_data.py      Run this once to create the messy CSV files.
 data/                 The messy CSV files (already included, or create them
                       by running generate_data.py).
 requirements.txt      Install this so pytest works.
+cityride_report.py    Write this yourself. The starter is in the folder.
+test_extra.py         Write 2 extra tests here (Task G).
 00_README.txt         This file.
 
 If the data/ folder is missing, right-click generate_data.py and choose Run.
@@ -30,7 +32,7 @@ STEP BY STEP
 1. Open this folder in PyCharm (File > Open).
 2. Click "Install requirements" if a banner appears at the top.
 3. Check that a data/ folder exists. If not, right-click generate_data.py
-   and choose Run. You should see "Wrote 208 ride rows and 8 station rows".
+   and choose Run. You should see "Wrote 508 ride rows and 8 station rows".
 4. Open test_cityride_tools.py and click the green Play button.
    You will see red (failing) tests. That is expected.
 5. Open cityride_tools.py. Read the first function and its TODO comment.

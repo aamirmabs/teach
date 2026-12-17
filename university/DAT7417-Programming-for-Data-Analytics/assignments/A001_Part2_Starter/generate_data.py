@@ -27,7 +27,7 @@ def pick(options):
 
 
 rides = []
-for number in range(1, 201):
+for number in range(1, 501):
     station = pick(STATIONS)[0]
     rider = pick(["Member", "Member", "Casual"])
     bike = pick(["Standard", "Standard", "Electric"])
