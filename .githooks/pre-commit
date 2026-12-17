@@ -1,0 +1,18 @@
+#!/bin/sh
+# Content consistency check before every commit
+# Finds all CONTENT_MANIFEST.yaml files and verifies each
+cd /mnt/c/Code/teaching
+FAILED=0
+for manifest in $(find . -name "CONTENT_MANIFEST.yaml" -not -path "*/tools/*"); do
+    echo "Checking: $manifest"
+    python3 tools/content-manifest/verify_content.py --manifest "$manifest" --base /mnt/c/Code/teaching
+    if [ $? -ne 0 ]; then
+        FAILED=1
+    fi
+    echo ""
+done
+if [ $FAILED -ne 0 ]; then
+    echo "COMMIT BLOCKED: Content consistency check failed. Fix errors before committing."
+    exit 1
+fi
+echo "All content consistency checks passed."
