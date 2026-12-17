@@ -6,6 +6,14 @@
 
 ---
 
+### Learning Outcomes
+
+- **LO1:** Formulate and justify design specifications using appropriate programming methodologies to address complex computational and analytical problems.
+- **LO2:** Demonstrate a comprehensive and systematic understanding of programming and testing techniques through the design, implementation, and evaluation of software solutions using a high-level programming language.
+- **LO3:** Apply programming and database query techniques to extract, manipulate, and interpret data from relational and document databases, critically evaluating insights derived from these processes.
+
+---
+
 ## The scenario (used in every part)
 
 **CityRide** is a city bike-share scheme. Riders unlock a bike at a station, ride, and return it. After each ride they can leave a rating from 1 to 5. CityRide exports ride records and a list of stations as CSV files, but the files are untidy: some names are misspelt, some numbers are missing or impossible, and some rides appear twice.
@@ -183,11 +191,35 @@ Support any claim with evidence from your own work. Reference any sources you qu
 
 ---
 
-## Using AI (Category B)
+## Use of Generative Artificial Intelligence (GAI) Applications in this Assessment
 
-You **may** ask AI to explain flowchart symbols, what pseudocode is, error messages, Python or SQL ideas in general terms, chart types, library documentation, grammar and clarity, or a structure for your reflection.
+**Selected category: B** (GAI can be used to assist you with the assessment for specific tasks)
 
-You **must not** use AI to produce your requirements, flowchart, pseudocode or justification, to write your functions, queries, cleaning code or explanations, to edit the CSV files, to generate your plotting or cleaning code, or to write reflective content, conclusions or interpretations. Reflections and screencasts must be your own.
+| AI Status | Application | Notes |
+|---|---|---|
+| Category A | No GAI tool is permitted. | While grammar and/or spell checkers may be used to correct individual words and sentences, the use of GAI is not allowed. This is because the learning outcomes require you to produce original assessment work without any GAI assistance. Any GAI outputs which are presented as your own original work/skills and are not authorised and acknowledged will be assessed for academic misconduct. |
+| **Category B (selected)** | GAI can be used to assist you with the assessment. Specify tasks. | Grammar and/or spell checkers may be used to correct individual words and sentences. GAI can also be used for specific tasks, e.g. (1) to generate initial ideas which must then be subject to fact checking by authoritative sources, (2) to structure assessments, (3) to generate summary information which should then be put into your own words and referenced. Any GAI outputs which are presented as your own original work/skills and are not authorised and acknowledged will be assessed for academic misconduct. |
+| Category C | GAI is an integral part of the assessment and should be used. | Grammar and/or spell checkers may be used to correct individual words and sentences. Your skills in using and evaluating GAI generated content is part of the assessment task in question. GAI generated content should be clearly identified and acknowledged. Any GAI outputs which are presented as your own original work/skills and are not authorised and acknowledged will be assessed for academic misconduct. |
+
+### What you may use AI for
+
+- Explain flowchart symbols, what pseudocode is, error messages, Python or SQL ideas in general terms
+- Suggest chart types, explain library documentation
+- Check grammar and clarity, or suggest a structure for your reflection
+- Generate initial ideas (subject to fact checking)
+- Structure your assessment
+
+### What you must not use AI for
+
+- Produce your requirements, flowchart, pseudocode or justification
+- Write your functions, queries, cleaning code or explanations
+- Edit the CSV files
+- Generate your plotting or cleaning code
+- Write reflective content, conclusions or interpretations
+
+Reflections and screencasts must be your own.
+
+### AI declaration
 
 Declare any AI use at the end of your document: the tool, what you asked, and what you changed.
 
