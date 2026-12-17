@@ -59,7 +59,7 @@ Design the workflow before you code it. Submit one document with:
 1. **Requirements (a short list).** At least 4 things the system must do and 2 things it must not do (for example, it must not change the original files).
 2. **A flowchart** of the workflow from "raw CSV" to "answers to the hunches".
 3. **Pseudocode** for the cleaning step: load the file, check each row, keep or drop it, save the clean rows.
-4. **A justification of 250 to 300 words** explaining your main design choices in your own words.
+4. **A justification of 250 to 300 words** explaining your main design choices in your own words. Include how your design handles invalid or missing data.
 
 You do not need to run any code in this part.
 
@@ -106,9 +106,15 @@ The `A001_Part2_Starter` folder contains:
 
 **F. Explain two decisions.** In 150 to 200 words, say why you removed the rows you removed, and what you would check next.
 
+**G. Write 2 additional tests** for edge cases not covered by the provided tests (for example, a row with a valid station but an invalid rating, or a duplicate with different data). Add them to a separate file called `test_extra.py`.
+
+**H. Add error handling** to your report script: what happens if the rides file is missing or empty? Print a clear message and exit gracefully.
+
+**I. Add docstrings** to all functions in `cityride_tools.py` describing what each function does, its parameters, and what it returns.
+
 #### Evidence to include
 
-- A screenshot of the all-green test run
+- A screenshot of the all-green test run (14 provided + 2 extra)
 - Screenshots of your key code with a short explanation
 - Screenshots of your queries and results
 - Your `.py` files and the `.db` file in a `DAT7417_<StudentID>_CodeAndDB.zip`
@@ -118,8 +124,8 @@ The `A001_Part2_Starter` folder contains:
 | Criterion | Marks | What earns the marks |
 | --- | --- | --- |
 | Python functions and structure | 10 | Functions work, names are clear, short docstrings, tidy layout (PEP 8) |
-| Cleaning and report script | 10 | Data cleaned in code, original files untouched, report prints correct figures, 150 to 200 word explanation is clear |
-| Testing and debugging | 6 | Tests run, evidence shown, you can describe one bug you found and how a hint helped you fix it |
+| Cleaning and report script | 10 | Data cleaned in code, original files untouched, report prints correct figures, error handling present, 150 to 200 word explanation is clear |
+| Testing and debugging | 6 | Tests run, evidence shown, you can describe one bug you found and how a hint helped you fix it, 2 extra tests written |
 | SQL database and queries | 10 | Clean import, schema sketch with keys, 5 working queries including an `INNER JOIN` |
 | Explaining the results | 4 | Each query has a plain-language sentence and the hunches are addressed |
 
@@ -138,7 +144,7 @@ A third small file from CityRide: `cityride_feedback_messy.csv` (provided on Moo
 1. **Load and look.** Load the file with Pandas. Show its shape, the first rows and the column types.
 2. **Clean.** Fix the untidy parts with code: repeated rows, mixed capitalisation, extra spaces and blank values. Add a short text cell saying what you did and why.
 3. **Explore.** Use Pandas to answer 3 simple questions, for example how many comments each category has and which category is most common.
-4. **Chart.** Make 3 or 4 charts with Matplotlib or Seaborn. Every chart needs a title, axis labels and one sentence below it saying what it shows.
+4. **Chart.** Make 3 or 4 charts with Matplotlib or Seaborn. Use at least 3 different chart types. Every chart needs a title, axis labels and one sentence below it saying what it shows.
 5. **Wrap up.** End with 3 or 4 sentences of findings and one limit of the data.
 
 #### Marking criteria (25 marks)
@@ -147,7 +153,7 @@ A third small file from CityRide: `cityride_feedback_messy.csv` (provided on Moo
 | --- | --- | --- |
 | Loading and cleaning | 6 | Data loaded, untidy parts fixed in code, short explanation of choices |
 | Exploration | 5 | 3 sensible questions answered with Pandas |
-| Charts | 8 | 3 or 4 charts, suitable type, titles and labels present, readable |
+| Charts | 8 | 3 or 4 charts, at least 3 different chart types, titles and labels present, readable |
 | Commentary and organisation | 6 | One sentence under each chart, findings and a limit stated, notebook runs from top to bottom with tidy headings |
 
 ---
