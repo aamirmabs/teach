@@ -1,0 +1,9 @@
+#!/bin/sh
+# Content consistency check before every commit
+cd /mnt/c/Code/teaching
+python3 tools/content-manifest/verify_content.py
+if [ $? -ne 0 ]; then
+    echo "COMMIT BLOCKED: Content consistency check failed. Fix errors before committing."
+    exit 1
+fi
+echo "Content consistency check passed."
